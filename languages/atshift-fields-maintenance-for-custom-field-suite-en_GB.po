@@ -1769,3 +1769,11 @@ msgstr "Failed to add category."
 #: includes/init.php
 msgid "You do not have permission to add categories."
 msgstr "You do not have permission to add categories."
+
+#: ../includes/fields/loop.php
+msgid "Move row up"
+msgstr "Move row up"
+
+#: ../includes/fields/loop.php
+msgid "Move row down"
+msgstr "Move row down"

@@ -1195,7 +1195,8 @@
     cursor: default;
 }
 
-.cfs_loop .cfs_loop_head .cfs_toggle_field {
+.cfs_loop .cfs_loop_head .cfs_toggle_field,
+.cfs_loop .cfs_loop_actions button {
     position: relative;
     display: inline-flex;
     align-items: center;
@@ -1209,15 +1210,45 @@
     background: rgba(255, 255, 255, 0.62);
     color: #687782;
     text-decoration: none;
+    padding: 0;
+    cursor: pointer;
     transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
 }
 
 .cfs_loop .cfs_loop_head .cfs_toggle_field:hover,
-.cfs_loop .cfs_loop_head .cfs_toggle_field:focus {
+.cfs_loop .cfs_loop_head .cfs_toggle_field:focus,
+.cfs_loop .cfs_loop_actions button:hover,
+.cfs_loop .cfs_loop_actions button:focus {
     border-color: var(--cfs-theme-border);
     background: #fff;
     color: var(--cfs-theme-border-strong);
     box-shadow: none;
+}
+
+.cfs_loop .cfs_loop_actions button:focus {
+    outline: 2px solid var(--cfs-theme-border-strong);
+    outline-offset: 1px;
+}
+
+.cfs_loop .cfs_loop_actions button[aria-disabled="true"] {
+    opacity: 0.4;
+    cursor: default;
+}
+
+@media (max-width: 782px), (pointer: coarse) {
+    .cfs_loop .cfs_loop_head {
+        flex-wrap: wrap;
+    }
+
+    .cfs_loop .cfs_loop_head .label {
+        flex-basis: 100px;
+    }
+
+    .cfs_loop .cfs_loop_head .cfs_toggle_field,
+    .cfs_loop .cfs_loop_actions button {
+        width: 44px;
+        height: 44px;
+    }
 }
 
 .cfs_loop .cfs_loop_head:before {

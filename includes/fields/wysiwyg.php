@@ -339,20 +339,23 @@ class Atshift_CFS_wysiwyg extends Atshift_CFS_field
             };
 
             $('.meta-box-sortables, .cfs_loop').on('sortstart', function(event, ui) {
+                // Only moved editors lose their iframe document; leave other fields untouched.
+                var $scope = ui && ui.item ? ui.item : $(this);
                 tinyMCE.settings.wpautop = false;
                 tinyMCE.settings.resize = 'vertical';
-                $(this).find('.wysiwyg').each(function() {
+                $scope.find('.wysiwyg').each(function() {
                     tinyMCE.execCommand('mceRemoveEditor', false, $(this).attr('id'));
                 });
             });
 
             $('.meta-box-sortables, .cfs_loop').on('sortstop', function(event, ui) {
-                $(this).find('.wysiwyg').each(function() {
+                var $scope = ui && ui.item ? ui.item : $(this);
+                $scope.find('.wysiwyg').each(function() {
                     tinyMCE.execCommand('mceAddEditor', false, $(this).attr('id'));
                 });
                 tinyMCE.settings.wpautop = wpautop;
                 tinyMCE.settings.resize = resize;
-                scheduleWysiwygRefresh($(this));
+                scheduleWysiwygRefresh($scope);
             });
         })(jQuery);
         <?php } ) ); ?>

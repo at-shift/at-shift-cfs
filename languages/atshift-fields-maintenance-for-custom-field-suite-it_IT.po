@@ -1994,3 +1994,11 @@ msgstr "Non hai i permessi per modificare il titolo nativo."
 #  @ cfs
 #~ msgid "Hide the content editor"
 #~ msgstr "Nascondi l'editor di contenuti"
+
+#: ../includes/fields/loop.php
+msgid "Move row up"
+msgstr "Sposta la riga in alto"
+
+#: ../includes/fields/loop.php
+msgid "Move row down"
+msgstr "Sposta la riga in basso"

@@ -1739,3 +1739,11 @@ msgstr "標準類別"
 #, fuzzy
 msgid "You do not have permission to add categories."
 msgstr "您無權更改原住民頭銜。"
+
+#: ../includes/fields/loop.php
+msgid "Move row up"
+msgstr "上移列"
+
+#: ../includes/fields/loop.php
+msgid "Move row down"
+msgstr "下移列"

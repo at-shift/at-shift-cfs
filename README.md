@@ -89,6 +89,13 @@ For field-specific examples and context-appropriate escaping, see the [field out
 
 ## Maintenance Release Notes
 
+### 3.0.7.5
+
+- Added accessible up/down buttons for Loop rows, including nested and collapsed rows.
+- Enabled touch dragging for Loop rows and enlarged controls on touch devices.
+- Avoided rebuilding unrelated rich-text editors when sorting other fields.
+- Preserved nested row data and unsaved rich-text content when reordering. No storage format or CFS API changes.
+
 ### 3.0.7.4
 
 - Fixed nested Loop rows being saved under the wrong parent after reordering and adding or inserting rows.

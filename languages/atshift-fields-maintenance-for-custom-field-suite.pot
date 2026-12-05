@@ -1743,3 +1743,11 @@ msgstr ""
 #: ../cfs.php:204
 msgid "Output Reference"
 msgstr ""
+
+#: ../includes/fields/loop.php
+msgid "Move row up"
+msgstr ""
+
+#: ../includes/fields/loop.php
+msgid "Move row down"
+msgstr ""

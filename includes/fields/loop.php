@@ -133,9 +133,7 @@ class Atshift_CFS_loop extends Atshift_CFS_field
         <div class="loop_wrapper">
             <div class="cfs_loop_head open">
                 <span class="label"><?php echo esc_attr( $row_label ); ?></span>
-                <span class="cfs_loop_actions">
-                    <a class="cfs_toggle_field" href="javascript:;" title="<?php esc_attr_e( 'Toggle row visibility', 'atshift-fields-maintenance-for-custom-field-suite' ); ?>" aria-label="<?php esc_attr_e( 'Toggle row visibility', 'atshift-fields-maintenance-for-custom-field-suite' ); ?>"></a>
-                </span>
+                <?php $this->render_row_controls(); ?>
             </div>
             <div class="cfs_loop_body open">
             <?php
@@ -195,9 +193,7 @@ class Atshift_CFS_loop extends Atshift_CFS_field
         <div class="loop_wrapper">
             <div class="cfs_loop_head<?php echo esc_attr( $css_class ); ?>">
                 <span class="label"><?php echo esc_attr( $this->dynamic_label( $row_label, $label_fields, $values[ $i ] ) ); ?>&nbsp;</span>
-                <span class="cfs_loop_actions">
-                    <a class="cfs_toggle_field" href="javascript:;" title="<?php esc_attr_e( 'Toggle row visibility', 'atshift-fields-maintenance-for-custom-field-suite' ); ?>" aria-label="<?php esc_attr_e( 'Toggle row visibility', 'atshift-fields-maintenance-for-custom-field-suite' ); ?>"></a>
-                </span>
+                <?php $this->render_row_controls(); ?>
             </div>
             <div class="cfs_loop_body<?php echo esc_attr( $css_class ); ?>">
             <?php
@@ -291,6 +287,17 @@ class Atshift_CFS_loop extends Atshift_CFS_field
         }
 
         echo '</div>';
+    }
+
+
+    private function render_row_controls() {
+    ?>
+        <span class="cfs_loop_actions">
+            <button type="button" class="cfs_loop_move_up" title="<?php esc_attr_e( 'Move row up', 'atshift-fields-maintenance-for-custom-field-suite' ); ?>" aria-label="<?php esc_attr_e( 'Move row up', 'atshift-fields-maintenance-for-custom-field-suite' ); ?>"><span class="dashicons dashicons-arrow-up-alt2" aria-hidden="true"></span></button>
+            <button type="button" class="cfs_loop_move_down" title="<?php esc_attr_e( 'Move row down', 'atshift-fields-maintenance-for-custom-field-suite' ); ?>" aria-label="<?php esc_attr_e( 'Move row down', 'atshift-fields-maintenance-for-custom-field-suite' ); ?>"><span class="dashicons dashicons-arrow-down-alt2" aria-hidden="true"></span></button>
+            <a class="cfs_toggle_field" href="javascript:;" title="<?php esc_attr_e( 'Toggle row visibility', 'atshift-fields-maintenance-for-custom-field-suite' ); ?>" aria-label="<?php esc_attr_e( 'Toggle row visibility', 'atshift-fields-maintenance-for-custom-field-suite' ); ?>"></a>
+        </span>
+    <?php
     }
 
 
@@ -458,12 +465,95 @@ class Atshift_CFS_loop extends Atshift_CFS_field
     ---------------------------------------------------------------------------------------------*/
 
     function input_head( $field = null ) {
+        wp_enqueue_style( 'dashicons' );
+        wp_register_script( 'atshift-cfs-loop', false, [ 'atshift-cfs-validation', 'jquery-touch-punch' ], ATSHIFT_CFS_VERSION, true );
+        wp_enqueue_script( 'atshift-cfs-loop' );
     ?>
-        <?php wp_add_inline_script( 'atshift-cfs-validation', atshift_cfs_capture_output( function() { ?>
+        <?php wp_add_inline_script( 'atshift-cfs-loop', atshift_cfs_capture_output( function() { ?>
         (function($) {
             $(function() {
                 var add_loop_row_message = <?php echo wp_json_encode( __( 'Add this row?', 'atshift-fields-maintenance-for-custom-field-suite' ) ); ?>;
                 var remove_loop_row_message = <?php echo wp_json_encode( __( 'Remove this row?', 'atshift-fields-maintenance-for-custom-field-suite' ) ); ?>;
+
+                function updateLoopButtons($loop) {
+                    var $rows = $loop.children('.loop_wrapper');
+                    $rows.each(function(index) {
+                        var $controls = $(this).children('.cfs_loop_head').children('.cfs_loop_actions');
+                        $controls.find('.cfs_loop_move_up').attr('aria-disabled', 0 === index ? 'true' : 'false');
+                        $controls.find('.cfs_loop_move_down').attr('aria-disabled', index === $rows.length - 1 ? 'true' : 'false');
+                    });
+                }
+
+                function syncLoopRows($loop) {
+                    var $rows = $loop.children('.loop_wrapper');
+                    var depth = $loop.parents('.cfs_loop').length;
+                    var array_element = 3 + (depth * 2);
+                    var tag_element = 2 + (depth * 2);
+
+                    // Include empty rows and keep nested add/insert paths in sync.
+                    $rows.each(function(index) {
+                        $(this).find('[name^="cfs[input]"]').each(function() {
+                            var name_attr = $(this).attr('name').split('[');
+                            name_attr[array_element] = index + ']';
+                            $(this).attr('name', name_attr.join('['));
+                        });
+                        $(this).find('.cfs_add_field[data-loop-tag]').each(function() {
+                            var loop_tag = $(this).attr('data-loop-tag').split('[');
+                            loop_tag[tag_element] = index + ']';
+                            $(this).attr('data-loop-tag', loop_tag.join('['));
+                        });
+                    });
+                    $loop.children('.table_footer').find('.cfs_add_field').attr('data-rows', $rows.length);
+                    updateLoopButtons($loop);
+                }
+
+                function initializeLoops() {
+                    $('.cfs_loop').each(function() {
+                        var $loop = $(this);
+                        if (!$loop.data('ui-sortable')) {
+                            $loop.sortable({
+                                axis: 'y',
+                                containment: 'parent',
+                                items: '> .loop_wrapper',
+                                handle: '.cfs_loop_head',
+                                cancel: '.cfs_loop_actions, .cfs_loop_actions *, .cfs_loop_row_actions, .cfs_loop_row_actions *',
+                                update: function() {
+                                    syncLoopRows($(this));
+                                }
+                            });
+                        }
+                        updateLoopButtons($loop);
+                    });
+                }
+
+                $(document).on('click', '.cfs_loop_move_up, .cfs_loop_move_down', function(event) {
+                    event.preventDefault();
+                    event.stopPropagation();
+                    var $button = $(this);
+                    var $row = $button.closest('.loop_wrapper');
+                    var $loop = $row.parent('.cfs_loop');
+                    var moving_up = $button.hasClass('cfs_loop_move_up');
+                    var $neighbor = moving_up ? $row.prev('.loop_wrapper') : $row.next('.loop_wrapper');
+                    if (!$neighbor.length) {
+                        return;
+                    }
+
+                    // Use the same editor lifecycle as dragging to preserve TinyMCE content.
+                    $loop.trigger('sortstart', [ { item: $row } ]);
+                    if (moving_up) {
+                        $row.insertBefore($neighbor);
+                    }
+                    else {
+                        $row.insertAfter($neighbor);
+                    }
+                    syncLoopRows($loop);
+                    $loop.trigger('sortstop', [ { item: $row } ]);
+                    $row.trigger('cfs/layout/changed');
+                    $loop.trigger('change');
+                    $button.trigger('focus');
+                });
+
+                $(document).on('cfs/ready', '.cfs_add_field', initializeLoops);
 
                 function triggerLoopLayoutChange($head) {
                     var $body = $head.siblings('.cfs_loop_body');
@@ -515,7 +605,9 @@ class Atshift_CFS_loop extends Atshift_CFS_field
                     event.preventDefault();
                     event.stopPropagation();
                     if (confirm(remove_loop_row_message)) {
+                        var $loop = $(this).closest('.cfs_loop');
                         $(this).closest('.loop_wrapper').remove();
+                        updateLoopButtons($loop);
                     }
                 });
 
@@ -553,36 +645,7 @@ class Atshift_CFS_loop extends Atshift_CFS_field
                     $(this).closest('.field').find('.cfs_loop_body.open').trigger('cfs/layout/changed');
                 });
 
-                $('.cfs_loop').sortable({
-                    axis: 'y',
-                    containment: 'parent',
-                    items: '> .loop_wrapper',
-                    handle: '.cfs_loop_head',
-                    cancel: '.cfs_loop_actions, .cfs_loop_actions *, .cfs_loop_row_actions, .cfs_loop_row_actions *',
-                    update: function(event, ui) {
-
-                        var $loop = $(this);
-                        var $rows = $loop.children('.loop_wrapper');
-                        var depth = $loop.parents('.cfs_loop').length;
-                        var array_element = 3 + (depth * 2);
-                        var tag_element = 2 + (depth * 2);
-
-                        // Include empty rows and keep nested add/insert paths in sync.
-                        $rows.each(function(index) {
-                            $(this).find('[name^="cfs[input]"]').each(function() {
-                                var name_attr = $(this).attr('name').split('[');
-                                name_attr[array_element] = index + ']';
-                                $(this).attr('name', name_attr.join('['));
-                            });
-                            $(this).find('.cfs_add_field[data-loop-tag]').each(function() {
-                                var loop_tag = $(this).attr('data-loop-tag').split('[');
-                                loop_tag[tag_element] = index + ']';
-                                $(this).attr('data-loop-tag', loop_tag.join('['));
-                            });
-                        });
-                        $loop.children('.table_footer').find('.cfs_add_field').attr('data-rows', $rows.length);
-                    }
-                });
+                initializeLoops();
             });
         })(jQuery);
         <?php } ) ); ?>

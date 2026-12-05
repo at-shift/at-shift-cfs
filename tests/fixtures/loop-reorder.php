@@ -52,6 +52,13 @@ foreach ( [
         'notes' => '', 'options' => [ 'row_display' => 1 ],
     ];
 }
+if ( 'reset-rich' === $action ) {
+    $fields[] = [
+        'id' => 13, 'name' => 'parent_body', 'label' => 'Parent body',
+        'type' => 'wysiwyg', 'parent_id' => 7, 'weight' => 8,
+        'notes' => '', 'options' => [ 'formatting' => 'none' ],
+    ];
+}
 update_option( ATSHIFT_CFS_NEXT_FIELD_ID_OPTION, max( 22, (int) get_option( ATSHIFT_CFS_NEXT_FIELD_ID_OPTION ) ) );
 update_post_meta( $fixture['group'], 'cfs_fields', $fields );
 update_post_meta( $fixture['group'], 'cfs_rules', [ 'post_ids' => [ 'operator' => [ '==' ], 'values' => [ $fixture['post'] ] ] ] );
@@ -68,6 +75,9 @@ foreach ( [ 'A', 'B' ] as $label ) {
         ];
     }
     $parents[] = [ 'parent_label' => $label, 'children' => $children ];
+    if ( 'reset-rich' === $action ) {
+        $parents[ count( $parents ) - 1 ]['parent_body'] = '<p>' . $label . ' original body</p>';
+    }
 }
 CFS()->save( [
     'parents' => $parents,

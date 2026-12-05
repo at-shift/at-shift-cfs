@@ -3,7 +3,7 @@ Contributors: mgibbs189, atshift
 Tags: custom fields, postmeta, relationship, repeater, fields
 Requires at least: 5.0
 Tested up to: 7.2
-Stable tag: 3.0.7.4
+Stable tag: 3.0.7.5
 License: GPLv2
 License URI: https://www.gnu.org/licenses/old-licenses/gpl-2.0.html
 
@@ -205,6 +205,13 @@ Yes. It preserves the main APIs used by existing themes, including `CFS()->get()
 See the [atshift Fields website](https://plugins.at-shift.net/en/fields/) for setup guides, output examples, API notes, and implementation examples.
 
 == Changelog ==
+
+= 3.0.7.5 =
+
+* Added accessible up/down buttons for Loop rows, including nested and collapsed rows.
+* Enabled touch dragging for Loop rows and enlarged controls on touch devices.
+* Avoided rebuilding unrelated rich-text editors when sorting other fields.
+* Preserved nested row data and unsaved rich-text content when reordering. No storage format or CFS API changes.
 
 = 3.0.7.4 =
 

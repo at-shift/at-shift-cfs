@@ -1893,3 +1893,11 @@ msgstr "出力リファレンス"
 
 #~ msgid "Uncategorized"
 #~ msgstr "未分類"
+
+#: ../includes/fields/loop.php
+msgid "Move row up"
+msgstr "行を上へ移動"
+
+#: ../includes/fields/loop.php
+msgid "Move row down"
+msgstr "行を下へ移動"

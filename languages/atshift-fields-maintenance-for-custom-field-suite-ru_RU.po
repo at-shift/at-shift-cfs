@@ -1878,3 +1878,11 @@ msgstr "У вас нет прав для изменения нативного �
 
 #~ msgid "Hide the content editor"
 #~ msgstr "Спрятать редактор"
+
+#: ../includes/fields/loop.php
+msgid "Move row up"
+msgstr "Переместить строку вверх"
+
+#: ../includes/fields/loop.php
+msgid "Move row down"
+msgstr "Переместить строку вниз"

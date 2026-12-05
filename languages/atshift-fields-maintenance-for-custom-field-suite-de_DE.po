@@ -1997,3 +1997,11 @@ msgstr "Du hast keine Berechtigung, den nativen Titel zu ändern."
 #  @ cfs
 #~ msgid "Hide the content editor"
 #~ msgstr "Den Inhalte-Editor ausblenden"
+
+#: ../includes/fields/loop.php
+msgid "Move row up"
+msgstr "Zeile nach oben verschieben"
+
+#: ../includes/fields/loop.php
+msgid "Move row down"
+msgstr "Zeile nach unten verschieben"

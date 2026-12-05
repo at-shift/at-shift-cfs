@@ -1977,3 +1977,11 @@ msgstr "Você não tem permissão para alterar o título nativo."
 #  @ cfs
 #~ msgid "Hide the content editor"
 #~ msgstr "Ocultar o editor de conteúdo"
+
+#: ../includes/fields/loop.php
+msgid "Move row up"
+msgstr "Mover linha para cima"
+
+#: ../includes/fields/loop.php
+msgid "Move row down"
+msgstr "Mover linha para baixo"

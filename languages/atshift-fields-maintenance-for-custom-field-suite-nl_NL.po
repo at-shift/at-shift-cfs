@@ -1858,3 +1858,11 @@ msgstr "Je hebt geen toestemming om de native titel te wijzigen."
 
 #~ msgid "Hide the content editor"
 #~ msgstr "Verberg de inhoudseditor"
+
+#: ../includes/fields/loop.php
+msgid "Move row up"
+msgstr "Rij omhoog verplaatsen"
+
+#: ../includes/fields/loop.php
+msgid "Move row down"
+msgstr "Rij omlaag verplaatsen"

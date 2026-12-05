@@ -1840,3 +1840,11 @@ msgstr "Nincs jogosultságod a natív cím módosításához."
 
 #~ msgid "Hide the content editor"
 #~ msgstr "Tartalom szerkesztő elrejtése"
+
+#: ../includes/fields/loop.php
+msgid "Move row up"
+msgstr "Sor mozgatása felfelé"
+
+#: ../includes/fields/loop.php
+msgid "Move row down"
+msgstr "Sor mozgatása lefelé"

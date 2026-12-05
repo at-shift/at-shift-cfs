@@ -1771,3 +1771,11 @@ msgstr "표준 카테고리"
 #, fuzzy
 msgid "You do not have permission to add categories."
 msgstr "기본 제목을 변경할 권한이 없습니다."
+
+#: ../includes/fields/loop.php
+msgid "Move row up"
+msgstr "행을 위로 이동"
+
+#: ../includes/fields/loop.php
+msgid "Move row down"
+msgstr "행을 아래로 이동"

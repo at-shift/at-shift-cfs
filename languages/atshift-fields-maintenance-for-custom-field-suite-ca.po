@@ -1866,3 +1866,11 @@ msgstr "No tens permís per canviar el títol natiu."
 
 #~ msgid "Hide the content editor"
 #~ msgstr "Amagar l'editor de continguts"
+
+#: ../includes/fields/loop.php
+msgid "Move row up"
+msgstr "Mou la fila cap amunt"
+
+#: ../includes/fields/loop.php
+msgid "Move row down"
+msgstr "Mou la fila cap avall"

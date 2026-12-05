@@ -1866,3 +1866,11 @@ msgstr "شما مجوز تغییر عنوان بومی را ندارید."
 
 #~ msgid "Hide the content editor"
 #~ msgstr "مخفی سازی محتوای ویرایشگر"
+
+#: ../includes/fields/loop.php
+msgid "Move row up"
+msgstr "انتقال ردیف به بالا"
+
+#: ../includes/fields/loop.php
+msgid "Move row down"
+msgstr "انتقال ردیف به پایین"

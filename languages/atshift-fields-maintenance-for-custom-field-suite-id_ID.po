@@ -1739,3 +1739,11 @@ msgstr "Terjemahkan"
 #: ../cfs.php:204
 msgid "Output Reference"
 msgstr "Referensi Keluaran"
+
+#: ../includes/fields/loop.php
+msgid "Move row up"
+msgstr "Pindahkan baris ke atas"
+
+#: ../includes/fields/loop.php
+msgid "Move row down"
+msgstr "Pindahkan baris ke bawah"

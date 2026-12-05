@@ -1905,3 +1905,11 @@ msgstr "Vous n’avez pas l’autorisation de modifier le titre natif."
 
 #~ msgid "Hide the content editor"
 #~ msgstr "Masquer l'éditeur visuel (WYSIWYG)"
+
+#: ../includes/fields/loop.php
+msgid "Move row up"
+msgstr "Déplacer la ligne vers le haut"
+
+#: ../includes/fields/loop.php
+msgid "Move row down"
+msgstr "Déplacer la ligne vers le bas"

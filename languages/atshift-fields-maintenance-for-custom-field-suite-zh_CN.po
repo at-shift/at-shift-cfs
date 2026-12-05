@@ -1794,3 +1794,11 @@ msgstr "您没有权限更改原生标题。"
 
 #~ msgid "Hide the content editor"
 #~ msgstr "隐藏内容编辑器"
+
+#: ../includes/fields/loop.php
+msgid "Move row up"
+msgstr "上移行"
+
+#: ../includes/fields/loop.php
+msgid "Move row down"
+msgstr "下移行"
