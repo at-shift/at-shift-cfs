@@ -59,6 +59,13 @@ if ( 'reset-rich' === $action ) {
         'notes' => '', 'options' => [ 'formatting' => 'none' ],
     ];
 }
+if ( 0 === strpos( $action, 'layout-' ) ) {
+    $fields[0]['label'] = in_array( $action, [ 'layout-label', 'layout-both' ], true ) ? 'Loop heading' : '';
+    $fields[0]['notes'] = in_array( $action, [ 'layout-notes', 'layout-both' ], true ) ? 'Reorder these rows or expand them to edit their contents.' : '';
+    if ( 'layout-required' === $action ) {
+        $fields[0]['options']['limit_min'] = 1;
+    }
+}
 update_option( ATSHIFT_CFS_NEXT_FIELD_ID_OPTION, max( 22, (int) get_option( ATSHIFT_CFS_NEXT_FIELD_ID_OPTION ) ) );
 update_post_meta( $fixture['group'], 'cfs_fields', $fields );
 update_post_meta( $fixture['group'], 'cfs_rules', [ 'post_ids' => [ 'operator' => [ '==' ], 'values' => [ $fixture['post'] ] ] ] );
@@ -80,7 +87,7 @@ foreach ( [ 'A', 'B' ] as $label ) {
     }
 }
 CFS()->save( [
-    'parents' => $parents,
+    'parents' => 'layout-empty' === $action ? [] : $parents,
     'independent' => [ [ 'control_text' => 'CONTROL' ] ],
 ], [ 'ID' => $fixture['post'] ] );
 echo wp_json_encode( $fixture ), "\n";

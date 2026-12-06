@@ -89,6 +89,10 @@ For field-specific examples and context-appropriate escaping, see the [field out
 
 ## Maintenance Release Notes
 
+### 3.0.7.6
+
+- Fixed the row visibility icon narrowing the first Loop row when the field heading and instructions are empty.
+
 ### 3.0.7.5
 
 - Added accessible up/down buttons for Loop rows, including nested and collapsed rows.

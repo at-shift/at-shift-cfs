@@ -1107,6 +1107,7 @@
     float: right;
     width: 20px;
     height: 20px;
+    margin-bottom: 8px;
     cursor: pointer;
     display: inline-block;
     text-decoration: none;
@@ -1115,6 +1116,11 @@
 
 .cfs_input .cfs_loop_toggle:before {
     content: '\f177';
+}
+
+/* Keep the visibility control above rows when there is no heading or note. */
+.cfs_input .cfs_loop_toggle ~ .cfs_loop {
+    clear: both;
 }
 
 .cfs_loop .loop_wrapper {
