@@ -17,9 +17,8 @@ msgstr ""
 "X-Poedit-SearchPath-0: ..\n"
 
 #: ../includes/fields/conditional.php:7
-#, fuzzy
 msgid "Conditional Group"
-msgstr "Grupa pozioma"
+msgstr "Grupa warunkowa"
 
 #: ../templates/admin_head.php:63
 msgid "Unnamed condition"
@@ -1131,9 +1130,8 @@ msgstr "Dodaj co najmniej dwa pola do tej grupy poziomej."
 msgid "Add at least one field to this loop group."
 msgstr "Dodaj co najmniej dwa pola do tej grupy poziomej."
 
-#, fuzzy
 msgid "Add at least one field to this accordion group."
-msgstr "Dodaj co najmniej dwa pola do tej grupy poziomej."
+msgstr "Dodaj co najmniej jedno pole do tej grupy akordeonu."
 
 msgid "Contains required fields"
 msgstr "Zawiera wymagane pola"
@@ -1280,9 +1278,43 @@ msgstr ""
 "dodaje bardziej efektywne i elastyczne pola wejściowe do ekranów edycji "
 "WordPressa."
 
-#, fuzzy
 msgid "Accordion Group"
-msgstr "Grupa pozioma"
+msgstr "Grupa akordeonu"
+
+#: ../templates/credits.php
+msgid "Related atshift plugins"
+msgstr "Powiązane wtyczki atshift"
+
+#: ../templates/credits.php
+msgid "Add and organize user profile fields."
+msgstr "Dodawaj i porządkuj pola profilu użytkownika."
+
+#: ../templates/credits.php
+msgid "Customize the WordPress login screen."
+msgstr "Dostosuj ekran logowania WordPressa."
+
+#: ../templates/credits.php
+msgid "Create feeds for your site content."
+msgstr "Twórz kanały z treściami swojej witryny."
+
+#: ../templates/credits.php
+msgid "Manage site members and access to content."
+msgstr "Zarządzaj członkami witryny i dostępem do treści."
+
+msgid "Box Group"
+msgstr "Grupa w ramce"
+
+msgid "Add at least one field to this box group."
+msgstr "Dodaj co najmniej jedno pole do tej grupy w ramce."
+
+msgid "A Box Group can contain input fields and conditional groups, but not tabs, loops, or other layout groups."
+msgstr "Grupa w ramce może zawierać pola wejściowe i grupy warunkowe, ale nie karty, pętle ani inne grupy układu."
+
+msgid "Box groups cannot be placed inside a horizontal group."
+msgstr "Grup w ramce nie można umieszczać wewnątrz grupy poziomej."
+
+msgid "BOX"
+msgstr "BOX"
 
 msgid "Initial State"
 msgstr ""

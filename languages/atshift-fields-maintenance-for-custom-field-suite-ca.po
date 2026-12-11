@@ -17,9 +17,8 @@ msgstr ""
 "X-Poedit-SearchPath-0: ..\n"
 
 #: ../includes/fields/conditional.php:7
-#, fuzzy
 msgid "Conditional Group"
-msgstr "Grup horitzontal"
+msgstr "Grup condicional"
 
 #: ../templates/admin_head.php:63
 msgid "Unnamed condition"
@@ -1067,9 +1066,8 @@ msgstr "Afegiu dos o mes camps a aquest grup horitzontal."
 msgid "Add at least one field to this loop group."
 msgstr "Afegiu dos o mes camps a aquest grup horitzontal."
 
-#, fuzzy
 msgid "Add at least one field to this accordion group."
-msgstr "Afegiu dos o mes camps a aquest grup horitzontal."
+msgstr "Afegiu almenys un camp a aquest grup d'acordió."
 
 msgid "Contains required fields"
 msgstr "Conte camps obligatoris"
@@ -1220,9 +1218,43 @@ msgstr ""
 "Suite que afegeix camps d'entrada més efectius i flexibles a les pantalles "
 "d'edició de WordPress."
 
-#, fuzzy
 msgid "Accordion Group"
-msgstr "Grup horitzontal"
+msgstr "Grup d'acordió"
+
+#: ../templates/credits.php
+msgid "Related atshift plugins"
+msgstr "Connectors relacionats d'atshift"
+
+#: ../templates/credits.php
+msgid "Add and organize user profile fields."
+msgstr "Afegiu i organitzeu camps del perfil d'usuari."
+
+#: ../templates/credits.php
+msgid "Customize the WordPress login screen."
+msgstr "Personalitzeu la pantalla d'inici de sessió del WordPress."
+
+#: ../templates/credits.php
+msgid "Create feeds for your site content."
+msgstr "Creeu canals per al contingut del vostre lloc web."
+
+#: ../templates/credits.php
+msgid "Manage site members and access to content."
+msgstr "Gestioneu els membres del lloc web i l'accés al contingut."
+
+msgid "Box Group"
+msgstr "Grup emmarcat"
+
+msgid "Add at least one field to this box group."
+msgstr "Afegiu almenys un camp a aquest grup emmarcat."
+
+msgid "A Box Group can contain input fields and conditional groups, but not tabs, loops, or other layout groups."
+msgstr "Un grup emmarcat pot contenir camps d'entrada i grups condicionals, però no pestanyes, bucles ni altres grups de disposició."
+
+msgid "Box groups cannot be placed inside a horizontal group."
+msgstr "Els grups emmarcats no es poden col·locar dins d'un grup horitzontal."
+
+msgid "BOX"
+msgstr "BOX"
 
 msgid "Initial State"
 msgstr ""

@@ -248,6 +248,7 @@ class Atshift_CFS_init
             'tab'           => ATSHIFT_CFS_DIR . '/includes/fields/tab.php',
             'loop'          => ATSHIFT_CFS_DIR . '/includes/fields/loop.php',
             'group'         => ATSHIFT_CFS_DIR . '/includes/fields/group.php',
+            'box'           => ATSHIFT_CFS_DIR . '/includes/fields/box.php',
             'accordion'     => ATSHIFT_CFS_DIR . '/includes/fields/accordion.php',
             'conditional'   => ATSHIFT_CFS_DIR . '/includes/fields/conditional.php',
             'phone'         => ATSHIFT_CFS_DIR . '/includes/fields/phone.php',
@@ -620,7 +621,7 @@ class Atshift_CFS_init
         $items = [];
 
         foreach ( $fields as $field ) {
-            if ( empty( $field['name'] ) || in_array( $field['type'], [ 'tab', 'group', 'accordion', 'conditional' ], true ) ) {
+            if ( empty( $field['name'] ) || in_array( $field['type'], [ 'tab', 'group', 'box', 'accordion', 'conditional' ], true ) ) {
                 continue;
             }
 
@@ -731,7 +732,7 @@ class Atshift_CFS_init
     function show_credits() {
         $screen = get_current_screen();
 
-        if ( 'edit' == $screen->base && ATSHIFT_CFS_FIELD_GROUP_POST_TYPE == $screen->post_type ) {
+        if ( is_object( $screen ) && 'edit' == $screen->base && ATSHIFT_CFS_FIELD_GROUP_POST_TYPE == $screen->post_type ) {
             include( ATSHIFT_CFS_DIR . '/templates/credits.php' );
         }
     }

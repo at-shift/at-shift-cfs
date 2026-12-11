@@ -16,9 +16,8 @@ msgstr ""
 "X-Poedit-SearchPath-0: ..\n"
 
 #: ../includes/fields/conditional.php:7
-#, fuzzy
 msgid "Conditional Group"
-msgstr "Horizontale groep"
+msgstr "Voorwaardelijke groep"
 
 #: ../templates/admin_head.php:63
 msgid "Unnamed condition"
@@ -1063,9 +1062,8 @@ msgstr "Voeg twee of meer velden toe aan deze horizontale groep."
 msgid "Add at least one field to this loop group."
 msgstr "Voeg twee of meer velden toe aan deze horizontale groep."
 
-#, fuzzy
 msgid "Add at least one field to this accordion group."
-msgstr "Voeg twee of meer velden toe aan deze horizontale groep."
+msgstr "Voeg minstens één veld toe aan deze accordeongroep."
 
 msgid "Contains required fields"
 msgstr "Bevat verplichte velden"
@@ -1213,9 +1211,43 @@ msgstr ""
 "waarmee je effectievere en flexibelere invoervelden aan WordPress-"
 "bewerkingsschermen kunt toevoegen."
 
-#, fuzzy
 msgid "Accordion Group"
-msgstr "Horizontale groep"
+msgstr "Accordeongroep"
+
+#: ../templates/credits.php
+msgid "Related atshift plugins"
+msgstr "Gerelateerde atshift-plugins"
+
+#: ../templates/credits.php
+msgid "Add and organize user profile fields."
+msgstr "Voeg gebruikersprofielvelden toe en orden ze."
+
+#: ../templates/credits.php
+msgid "Customize the WordPress login screen."
+msgstr "Pas het WordPress-inlogscherm aan."
+
+#: ../templates/credits.php
+msgid "Create feeds for your site content."
+msgstr "Maak feeds voor de inhoud van je site."
+
+#: ../templates/credits.php
+msgid "Manage site members and access to content."
+msgstr "Beheer siteleden en de toegang tot inhoud."
+
+msgid "Box Group"
+msgstr "Kadergroep"
+
+msgid "Add at least one field to this box group."
+msgstr "Voeg minstens één veld toe aan deze kadergroep."
+
+msgid "A Box Group can contain input fields and conditional groups, but not tabs, loops, or other layout groups."
+msgstr "Een kadergroep kan invoervelden en voorwaardelijke groepen bevatten, maar geen tabbladen, lussen of andere lay-outgroepen."
+
+msgid "Box groups cannot be placed inside a horizontal group."
+msgstr "Kadergroepen kunnen niet binnen een horizontale groep worden geplaatst."
+
+msgid "BOX"
+msgstr "BOX"
 
 msgid "Initial State"
 msgstr ""

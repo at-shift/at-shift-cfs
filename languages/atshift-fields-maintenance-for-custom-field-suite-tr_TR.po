@@ -16,9 +16,8 @@ msgstr ""
 "X-Poedit-SearchPath-0: .\n"
 
 #: ../includes/fields/conditional.php:7
-#, fuzzy
 msgid "Conditional Group"
-msgstr "Yatay grup"
+msgstr "Koşullu grup"
 
 #: ../templates/admin_head.php:63
 msgid "Unnamed condition"
@@ -1072,9 +1071,8 @@ msgstr "Bu yatay gruba iki veya daha fazla alan ekleyin."
 msgid "Add at least one field to this loop group."
 msgstr "Bu yatay gruba iki veya daha fazla alan ekleyin."
 
-#, fuzzy
 msgid "Add at least one field to this accordion group."
-msgstr "Bu yatay gruba iki veya daha fazla alan ekleyin."
+msgstr "Bu akordeon grubuna en az bir alan ekleyin."
 
 msgid "Contains required fields"
 msgstr "Zorunlu alanlar icerir"
@@ -1218,9 +1216,43 @@ msgstr ""
 "Bu eklenti, WordPress düzenleme ekranlarına daha etkili ve esnek giriş "
 "alanları ekleyen Custom Field Suite'in bakım ve genişletilmiş sürümüdür."
 
-#, fuzzy
 msgid "Accordion Group"
-msgstr "Yatay grup"
+msgstr "Akordeon grubu"
+
+#: ../templates/credits.php
+msgid "Related atshift plugins"
+msgstr "İlgili atshift eklentileri"
+
+#: ../templates/credits.php
+msgid "Add and organize user profile fields."
+msgstr "Kullanıcı profili alanları ekleyin ve düzenleyin."
+
+#: ../templates/credits.php
+msgid "Customize the WordPress login screen."
+msgstr "WordPress giriş ekranını özelleştirin."
+
+#: ../templates/credits.php
+msgid "Create feeds for your site content."
+msgstr "Sitenizin içeriği için akışlar oluşturun."
+
+#: ../templates/credits.php
+msgid "Manage site members and access to content."
+msgstr "Site üyelerini ve içeriğe erişimi yönetin."
+
+msgid "Box Group"
+msgstr "Kutu grubu"
+
+msgid "Add at least one field to this box group."
+msgstr "Bu kutu grubuna en az bir alan ekleyin."
+
+msgid "A Box Group can contain input fields and conditional groups, but not tabs, loops, or other layout groups."
+msgstr "Kutu grubu giriş alanları ve koşullu gruplar içerebilir, ancak sekmeler, döngüler veya diğer düzen gruplarını içeremez."
+
+msgid "Box groups cannot be placed inside a horizontal group."
+msgstr "Kutu grupları yatay bir grubun içine yerleştirilemez."
+
+msgid "BOX"
+msgstr "BOX"
 
 msgid "Initial State"
 msgstr ""

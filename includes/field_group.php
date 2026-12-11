@@ -325,7 +325,10 @@ class Atshift_CFS_field_group
             if ( 0 < (int) $field['parent_id'] && isset( $field_types_by_id[ (int) $field['parent_id'] ] ) ) {
                 $parent_type = $field_types_by_id[ (int) $field['parent_id'] ];
 
-                if ( 'group' === $parent_type && in_array( $field['type'], [ 'tab', 'group', 'loop', 'accordion', 'conditional' ], true ) ) {
+                if ( 'group' === $parent_type && in_array( $field['type'], [ 'tab', 'group', 'box', 'loop', 'accordion', 'conditional' ], true ) ) {
+                    $field['parent_id'] = 0;
+                }
+                elseif ( 'box' === $parent_type && in_array( $field['type'], [ 'tab', 'group', 'box', 'loop', 'accordion' ], true ) ) {
                     $field['parent_id'] = 0;
                 }
                 elseif ( 'accordion' === $parent_type && in_array( $field['type'], [ 'tab' ], true ) ) {
@@ -492,6 +495,7 @@ class Atshift_CFS_field_group
         return in_array( $field_type, [
             'tab',
             'group',
+            'box',
             'accordion',
             'conditional',
             'post_title',
@@ -537,6 +541,7 @@ class Atshift_CFS_field_group
         $prefixes = [
             'tab'            => 'tab',
             'group'          => 'group',
+            'box'            => 'box',
             'accordion'      => 'accordion',
             'conditional'    => 'conditional',
             'post_title'     => 'post_title',

@@ -19,9 +19,8 @@ msgstr ""
 "X-Poedit-SearchPath-0: ..\n"
 
 #: ../includes/fields/conditional.php:7
-#, fuzzy
 msgid "Conditional Group"
-msgstr "Horizontale Gruppe"
+msgstr "Bedingte Gruppe"
 
 #: ../templates/admin_head.php:63
 msgid "Unnamed condition"
@@ -1191,9 +1190,8 @@ msgstr "Fuegen Sie dieser horizontalen Gruppe mindestens zwei Felder hinzu."
 msgid "Add at least one field to this loop group."
 msgstr "Fuegen Sie dieser horizontalen Gruppe mindestens zwei Felder hinzu."
 
-#, fuzzy
 msgid "Add at least one field to this accordion group."
-msgstr "Fuegen Sie dieser horizontalen Gruppe mindestens zwei Felder hinzu."
+msgstr "Fügen Sie dieser Akkordeon-Gruppe mindestens ein Feld hinzu."
 
 msgid "Contains required fields"
 msgstr "Enthalt Pflichtfelder"
@@ -1344,9 +1342,43 @@ msgstr ""
 "Suite, die effektivere und flexiblere Eingabefelder zu den WordPress-"
 "Bearbeitungsbildschirmen hinzufügt."
 
-#, fuzzy
 msgid "Accordion Group"
-msgstr "Horizontale Gruppe"
+msgstr "Akkordeon-Gruppe"
+
+#: ../templates/credits.php
+msgid "Related atshift plugins"
+msgstr "Weitere atshift-Plugins"
+
+#: ../templates/credits.php
+msgid "Add and organize user profile fields."
+msgstr "Fügen Sie Benutzerprofilfelder hinzu und ordnen Sie sie an."
+
+#: ../templates/credits.php
+msgid "Customize the WordPress login screen."
+msgstr "Passen Sie den WordPress-Anmeldebildschirm an."
+
+#: ../templates/credits.php
+msgid "Create feeds for your site content."
+msgstr "Erstellen Sie Feeds für die Inhalte Ihrer Website."
+
+#: ../templates/credits.php
+msgid "Manage site members and access to content."
+msgstr "Verwalten Sie Mitglieder Ihrer Website und den Zugriff auf Inhalte."
+
+msgid "Box Group"
+msgstr "Box-Gruppe"
+
+msgid "Add at least one field to this box group."
+msgstr "Fügen Sie dieser Box-Gruppe mindestens ein Feld hinzu."
+
+msgid "A Box Group can contain input fields and conditional groups, but not tabs, loops, or other layout groups."
+msgstr "Eine Box-Gruppe kann Eingabefelder und bedingte Gruppen enthalten, aber keine Tabs, Schleifen oder anderen Layout-Gruppen."
+
+msgid "Box groups cannot be placed inside a horizontal group."
+msgstr "Box-Gruppen können nicht innerhalb einer horizontalen Gruppe platziert werden."
+
+msgid "BOX"
+msgstr "BOX"
 
 msgid "Initial State"
 msgstr ""

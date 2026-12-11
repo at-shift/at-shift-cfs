@@ -315,11 +315,11 @@ class Atshift_CFS_loop extends Atshift_CFS_field
     private function render_clone_field( $field, &$loop_field_ids ) {
     ?>
         <div class="field field-<?php echo esc_attr( $field->name ); ?>" data-type="<?php echo esc_attr( $field->type ); ?>" data-name="<?php echo esc_attr( $field->name ); ?>">
-        <?php if ( 'accordion' !== $field->type && Atshift_CFS_field::should_render_field_label( $field ) ) : ?>
+        <?php if ( ! in_array( $field->type, [ 'box', 'accordion' ], true ) && Atshift_CFS_field::should_render_field_label( $field ) ) : ?>
             <label><?php echo wp_kses_post( Atshift_CFS_field::field_label_html( $field ) ); ?></label>
         <?php endif; ?>
 
-        <?php if ( 'accordion' !== $field->type && ! empty( $field->notes ) ) : ?>
+        <?php if ( ! in_array( $field->type, [ 'box', 'accordion' ], true ) && ! empty( $field->notes ) ) : ?>
             <p class="notes"><?php echo esc_html( $field->notes ); ?></p>
         <?php endif; ?>
 
@@ -331,7 +331,7 @@ class Atshift_CFS_loop extends Atshift_CFS_field
             <div class="table_footer">
                 <input type="button" class="button-primary cfs_add_field" value="<?php echo esc_attr( $this->get_option( $field, 'button_label', __( 'Add Row', 'atshift-fields-maintenance-for-custom-field-suite' ) ) ); ?>" data-loop-tag="[clone][<?php echo absint( $field->id ); ?>]" data-rows="0" />
             </div>
-        <?php elseif ( in_array( $field->type, [ 'group', 'accordion', 'conditional' ], true ) ) : ?>
+        <?php elseif ( in_array( $field->type, [ 'group', 'box', 'accordion', 'conditional' ], true ) ) : ?>
         <?php
             atshift_fields_maintenance_for_custom_field_suite()->create_field( [
                 'id' => $field->id,
@@ -341,6 +341,8 @@ class Atshift_CFS_loop extends Atshift_CFS_field
                 'input_class' => $field->type,
                 'options' => $field->options,
                 'input_name_template' => 'cfs[input][clone][%d][value][]',
+                'notes' => $field->notes,
+                'values' => [],
             ] );
         ?>
         <?php else : ?>
@@ -363,18 +365,18 @@ class Atshift_CFS_loop extends Atshift_CFS_field
     private function render_value_field( $field, $group_id, $parent_tag, $row_index, $values ) {
     ?>
         <div class="field field-<?php echo esc_attr( $field->name ); ?>" data-type="<?php echo esc_attr( $field->type ); ?>" data-name="<?php echo esc_attr( $field->name ); ?>">
-        <?php if ( 'accordion' !== $field->type && Atshift_CFS_field::should_render_field_label( $field ) ) : ?>
+        <?php if ( ! in_array( $field->type, [ 'box', 'accordion' ], true ) && Atshift_CFS_field::should_render_field_label( $field ) ) : ?>
             <label><?php echo wp_kses_post( Atshift_CFS_field::field_label_html( $field ) ); ?></label>
         <?php endif; ?>
 
-        <?php if ( 'accordion' !== $field->type && ! empty( $field->notes ) ) : ?>
+        <?php if ( ! in_array( $field->type, [ 'box', 'accordion' ], true ) && ! empty( $field->notes ) ) : ?>
             <p class="notes"><?php echo esc_html( $field->notes ); ?></p>
         <?php endif; ?>
 
             <div class="cfs_<?php echo esc_attr( $field->type ); ?>">
         <?php if ( 'loop' == $field->type ) : ?>
             <?php $this->recursive_html( $group_id, $field->id, "{$parent_tag}[$row_index][$field->id]", $row_index ); ?>
-        <?php elseif ( in_array( $field->type, [ 'group', 'accordion', 'conditional' ], true ) ) : ?>
+        <?php elseif ( in_array( $field->type, [ 'group', 'box', 'accordion', 'conditional' ], true ) ) : ?>
         <?php
             atshift_fields_maintenance_for_custom_field_suite()->create_field( [
                 'id' => $field->id,
@@ -385,6 +387,7 @@ class Atshift_CFS_loop extends Atshift_CFS_field
                 'options' => $field->options,
                 'values' => isset( $values[ $row_index ] ) && is_array( $values[ $row_index ] ) ? $values[ $row_index ] : [],
                 'input_name_template' => "cfs[input]{$parent_tag}[$row_index][%d][value][]",
+                'notes' => $field->notes,
             ] );
         ?>
         <?php else : ?>
@@ -431,7 +434,7 @@ class Atshift_CFS_loop extends Atshift_CFS_field
         foreach ( $fields as $field ) {
             $label_fields[] = $field;
 
-            if ( ! in_array( $field->type, [ 'group', 'accordion' ], true ) ) {
+            if ( ! in_array( $field->type, [ 'group', 'box', 'accordion' ], true ) ) {
                 continue;
             }
 
@@ -716,7 +719,7 @@ class Atshift_CFS_loop extends Atshift_CFS_field
 
 
     private function should_skip_default_label_field( $field ) {
-        return in_array( $field->type, [ 'tab', 'group', 'accordion', 'conditional', 'loop', 'external_metabox' ], true );
+        return in_array( $field->type, [ 'tab', 'group', 'box', 'accordion', 'conditional', 'loop', 'external_metabox' ], true );
     }
 
 

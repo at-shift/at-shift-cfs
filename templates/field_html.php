@@ -5,10 +5,11 @@ if ( ! defined( 'ABSPATH' ) ) {
 
 global $post;
 
-$structure_types = [ 'tab', 'loop', 'group', 'accordion', 'conditional' ];
+$structure_types = [ 'tab', 'loop', 'group', 'box', 'accordion', 'conditional' ];
 $generated_name_types = [
     'tab',
     'group',
+    'box',
     'accordion',
     'conditional',
     'post_title',
@@ -29,6 +30,7 @@ $structure_badges = [
     'tab'         => __( 'TAB', 'atshift-fields-maintenance-for-custom-field-suite' ),
     'loop'        => __( 'LOOP', 'atshift-fields-maintenance-for-custom-field-suite' ),
     'group'       => __( 'GROUP', 'atshift-fields-maintenance-for-custom-field-suite' ),
+    'box'         => __( 'BOX', 'atshift-fields-maintenance-for-custom-field-suite' ),
     'accordion'   => __( 'ACCORDION', 'atshift-fields-maintenance-for-custom-field-suite' ),
     'conditional' => __( 'CONDITION', 'atshift-fields-maintenance-for-custom-field-suite' ),
 ];

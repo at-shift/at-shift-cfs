@@ -18,9 +18,8 @@ msgstr ""
 "X-Poedit-SearchPath-0: ..\n"
 
 #: ../includes/fields/conditional.php:7
-#, fuzzy
 msgid "Conditional Group"
-msgstr "Groupe horizontal"
+msgstr "Groupe conditionnel"
 
 #: ../templates/admin_head.php:63
 msgid "Unnamed condition"
@@ -1101,9 +1100,8 @@ msgstr "Ajoutez au moins deux champs a ce groupe horizontal."
 msgid "Add at least one field to this loop group."
 msgstr "Ajoutez au moins deux champs a ce groupe horizontal."
 
-#, fuzzy
 msgid "Add at least one field to this accordion group."
-msgstr "Ajoutez au moins deux champs a ce groupe horizontal."
+msgstr "Ajoutez au moins un champ à ce groupe accordéon."
 
 msgid "Contains required fields"
 msgstr "Contient des champs obligatoires"
@@ -1257,9 +1255,43 @@ msgstr ""
 "Suite qui ajoute des champs de saisie plus efficaces et flexibles aux écrans "
 "d'édition de WordPress."
 
-#, fuzzy
 msgid "Accordion Group"
-msgstr "Groupe horizontal"
+msgstr "Groupe accordéon"
+
+#: ../templates/credits.php
+msgid "Related atshift plugins"
+msgstr "Extensions atshift associées"
+
+#: ../templates/credits.php
+msgid "Add and organize user profile fields."
+msgstr "Ajoutez et organisez les champs des profils utilisateurs."
+
+#: ../templates/credits.php
+msgid "Customize the WordPress login screen."
+msgstr "Personnalisez l'écran de connexion de WordPress."
+
+#: ../templates/credits.php
+msgid "Create feeds for your site content."
+msgstr "Créez des flux pour le contenu de votre site."
+
+#: ../templates/credits.php
+msgid "Manage site members and access to content."
+msgstr "Gérez les membres du site et l'accès au contenu."
+
+msgid "Box Group"
+msgstr "Groupe encadré"
+
+msgid "Add at least one field to this box group."
+msgstr "Ajoutez au moins un champ à ce groupe encadré."
+
+msgid "A Box Group can contain input fields and conditional groups, but not tabs, loops, or other layout groups."
+msgstr "Un groupe encadré peut contenir des champs de saisie et des groupes conditionnels, mais pas d'onglets, de boucles ni d'autres groupes de mise en page."
+
+msgid "Box groups cannot be placed inside a horizontal group."
+msgstr "Les groupes encadrés ne peuvent pas être placés dans un groupe horizontal."
+
+msgid "BOX"
+msgstr "BOX"
 
 msgid "Initial State"
 msgstr ""

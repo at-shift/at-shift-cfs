@@ -15,7 +15,7 @@ class Atshift_CFS_url extends Atshift_CFS_field
 
     function html( $field ) {
     ?>
-        <input type="url" name="<?php echo esc_attr( $field->input_name ); ?>" class="<?php echo esc_attr( $field->input_class ); ?>" value="<?php echo esc_url( $field->value ); ?>" placeholder="<?php echo esc_attr( $this->get_input_placeholder( $field, 'https://' ) ); ?>" />
+        <input type="url" name="<?php echo esc_attr( $field->input_name ); ?>" class="<?php echo esc_attr( $field->input_class ); ?>" value="<?php echo esc_url( isset( $field->value ) ? $field->value : '' ); ?>" placeholder="<?php echo esc_attr( $this->get_input_placeholder( $field, 'https://' ) ); ?>" />
     <?php
     }
 
@@ -44,7 +44,7 @@ class Atshift_CFS_url extends Atshift_CFS_field
 
 
     function pre_save( $value, $field = null ) {
-        $value = esc_url_raw( $value );
+        $value = esc_url_raw( null === $value ? '' : $value );
         $scheme = wp_parse_url( $value, PHP_URL_SCHEME );
 
         return in_array( $scheme, [ 'http', 'https', 'mailto', 'tel' ], true ) ? $value : '';

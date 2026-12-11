@@ -20,9 +20,8 @@ msgstr ""
 "X-Poedit-SearchPath-0: ..\n"
 
 #: ../includes/fields/conditional.php:7
-#, fuzzy
 msgid "Conditional Group"
-msgstr "Grupo horizontal"
+msgstr "Grupo condicional"
 
 #: ../templates/admin_head.php:63
 msgid "Unnamed condition"
@@ -1183,9 +1182,8 @@ msgstr "Adicione dois ou mais campos a este grupo horizontal."
 msgid "Add at least one field to this loop group."
 msgstr "Adicione dois ou mais campos a este grupo horizontal."
 
-#, fuzzy
 msgid "Add at least one field to this accordion group."
-msgstr "Adicione dois ou mais campos a este grupo horizontal."
+msgstr "Adicione pelo menos um campo a este grupo sanfonado."
 
 msgid "Contains required fields"
 msgstr "Contem campos obrigatorios"
@@ -1332,9 +1330,43 @@ msgstr ""
 "adiciona campos de entrada mais eficazes e flexíveis às telas de edição do "
 "WordPress."
 
-#, fuzzy
 msgid "Accordion Group"
-msgstr "Grupo horizontal"
+msgstr "Grupo sanfonado"
+
+#: ../templates/credits.php
+msgid "Related atshift plugins"
+msgstr "Plugins relacionados da atshift"
+
+#: ../templates/credits.php
+msgid "Add and organize user profile fields."
+msgstr "Adicione e organize campos de perfil de usuário."
+
+#: ../templates/credits.php
+msgid "Customize the WordPress login screen."
+msgstr "Personalize a tela de login do WordPress."
+
+#: ../templates/credits.php
+msgid "Create feeds for your site content."
+msgstr "Crie feeds para o conteúdo do seu site."
+
+#: ../templates/credits.php
+msgid "Manage site members and access to content."
+msgstr "Gerencie os membros do site e o acesso ao conteúdo."
+
+msgid "Box Group"
+msgstr "Grupo em caixa"
+
+msgid "Add at least one field to this box group."
+msgstr "Adicione pelo menos um campo a este grupo em caixa."
+
+msgid "A Box Group can contain input fields and conditional groups, but not tabs, loops, or other layout groups."
+msgstr "Um grupo em caixa pode conter campos de entrada e grupos condicionais, mas não abas, loops ou outros grupos de layout."
+
+msgid "Box groups cannot be placed inside a horizontal group."
+msgstr "Grupos em caixa não podem ser colocados dentro de um grupo horizontal."
+
+msgid "BOX"
+msgstr "BOX"
 
 msgid "Initial State"
 msgstr ""

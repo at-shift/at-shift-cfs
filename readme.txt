@@ -3,7 +3,7 @@ Contributors: mgibbs189, atshift
 Tags: custom fields, postmeta, relationship, repeater, fields
 Requires at least: 5.0
 Tested up to: 7.2
-Stable tag: 3.0.7.6
+Stable tag: 3.0.8
 License: GPLv2
 License URI: https://www.gnu.org/licenses/old-licenses/gpl-2.0.html
 
@@ -15,7 +15,7 @@ atshift Fields is a maintained and extended Custom Field Suite-compatible plugin
 
 Version 3 makes field management much more flexible for content-heavy sites. The redesigned Field Group editor supports nested groups, drag-and-drop editing, responsive layouts, and multilingual admin labels, so large editing screens can be organized in a way that is easier to build, review, and maintain.
 
-Tab Groups, Horizontal Groups, Accordion Groups, Conditional Groups, and Loops help divide complex input screens into focused sections, place related fields side by side, show fields only when they are relevant, and manage repeated content cleanly.
+Tab Groups, Horizontal Groups, Box Groups, Accordion Groups, Conditional Groups, and Loops help divide complex input screens into focused sections, place related fields side by side or in a frame, show fields only when they are relevant, and manage repeated content cleanly.
 
 Version 3 also brings native WordPress fields into field groups, including post title, content, save and publish controls, categories, tags, featured image, and post editing screen display controls. Code View, Shortcode fields, role-aware editing controls, and Classic Meta Box Placement add more options for safer, more flexible real-world editing workflows.
 
@@ -39,6 +39,7 @@ For setup instructions, field value output examples, migration notes, and implem
 * Loop (repeatable fields)
 * Horizontal Group
 * Accordion Group (collapsible group)
+* Box Group (always-open frame for related fields)
 * Conditional Group
 * Phone Number
 * Email Address
@@ -111,7 +112,11 @@ Place a Tab Group before the fields that should appear in that tab. Another Tab 
 
 Horizontal Group is a layout field for placing multiple child fields side by side on the post edit screen. On narrow screens, the fields stack vertically.
 
-Horizontal Groups are intended to contain multiple normal fields. Tabs, Loops, Accordions, Conditional Groups, and other Horizontal Groups cannot be placed inside a Horizontal Group.
+Horizontal Groups are intended to contain multiple normal fields. Tabs, Loops, Boxes, Accordions, Conditional Groups, and other Horizontal Groups cannot be placed inside a Horizontal Group.
+
+= Box Group notes =
+
+Box Group is an always-open frame for related input fields. Its heading and instructions are optional. Add child fields with "Add field inside" in the Field Group editor. Boxes can be placed at the top level or inside Loops, Accordions and Conditional Groups. A Box can contain input fields and Conditional Groups, but cannot directly contain other layout groups or Loops. Child values keep their existing names and API shape; Boxes do not generate front-end markup.
 
 = Accordion Group notes =
 
@@ -205,6 +210,14 @@ Yes. It preserves the main APIs used by existing themes, including `CFS()->get()
 See the [atshift Fields website](https://plugins.at-shift.net/en/fields/) for setup guides, output examples, API notes, and implementation examples.
 
 == Changelog ==
+
+= 3.0.8 =
+
+* Added Box Groups for related input fields, including support inside Loops.
+* Added related plugin links to the Field Groups list.
+* Fixed a JavaScript error on the Field Groups list.
+* Fixed a PHP deprecation when rendering or saving an empty URL field.
+* Updated bundled translations for Box Groups and related group labels.
 
 = 3.0.7.6 =
 

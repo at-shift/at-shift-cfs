@@ -1151,6 +1151,41 @@ msgstr ""
 msgid "Accordion Group"
 msgstr "手風琴組"
 
+#: ../templates/credits.php
+msgid "Related atshift plugins"
+msgstr "相關 atshift 外掛"
+
+#: ../templates/credits.php
+msgid "Add and organize user profile fields."
+msgstr "新增並整理使用者個人資料欄位。"
+
+#: ../templates/credits.php
+msgid "Customize the WordPress login screen."
+msgstr "自訂 WordPress 登入頁面。"
+
+#: ../templates/credits.php
+msgid "Create feeds for your site content."
+msgstr "為網站內容建立資訊提供。"
+
+#: ../templates/credits.php
+msgid "Manage site members and access to content."
+msgstr "管理網站會員及內容存取權限。"
+
+msgid "Box Group"
+msgstr "方框群組"
+
+msgid "Add at least one field to this box group."
+msgstr "請在此方框群組中新增至少一個欄位。"
+
+msgid "A Box Group can contain input fields and conditional groups, but not tabs, loops, or other layout groups."
+msgstr "方框群組可以包含輸入欄位和條件組，但不能包含分頁、循環或其他版面配置群組。"
+
+msgid "Box groups cannot be placed inside a horizontal group."
+msgstr "方框群組不能放在水平組內。"
+
+msgid "BOX"
+msgstr "BOX"
+
 msgid "Initial State"
 msgstr "初始狀態"
 

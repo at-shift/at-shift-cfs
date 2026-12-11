@@ -7,9 +7,21 @@
     }
 
     $(function() {
+        // Keep the list-only product links below the table, inside the admin content.
+        var $related_plugins = $('#atshift-cfs-related');
+        var $list_wrap = $('#wpbody-content > .wrap').first();
+        if ($related_plugins.length && $list_wrap.length) {
+            $related_plugins.appendTo($list_wrap).removeAttr('hidden');
+        }
+
+        if (!$('#cfs_fields').length) {
+            return;
+        }
+
         var generated_name_types = [
             'tab',
             'group',
+            'box',
             'accordion',
             'conditional',
             'post_title',
@@ -322,8 +334,8 @@
         }
 
         function refresh_structure_markers($context) {
-            var structureTypes = ['tab', 'loop', 'group', 'accordion', 'conditional'];
-            var structureClasses = 'cfs-structure-tab cfs-structure-loop cfs-structure-group cfs-structure-accordion cfs-structure-conditional cfs-tab-parent cfs-tab-has-range cfs-tab-has-empty-warning cfs-tab-range cfs-tab-range-start cfs-tab-range-end';
+            var structureTypes = ['tab', 'loop', 'group', 'box', 'accordion', 'conditional'];
+            var structureClasses = 'cfs-structure-tab cfs-structure-loop cfs-structure-group cfs-structure-box cfs-structure-accordion cfs-structure-conditional cfs-tab-parent cfs-tab-has-range cfs-tab-has-empty-warning cfs-tab-range cfs-tab-range-start cfs-tab-range-end';
 
             $('#cfs_fields .cfs-structure-child-warning').remove();
 
@@ -418,6 +430,11 @@
                     key: 'accordion_child_count_warning',
                     fallback: 'Add at least one field to this accordion group.'
                 },
+                box: {
+                    min: 1,
+                    key: 'box_child_count_warning',
+                    fallback: 'Add at least one field to this box group.'
+                },
                 conditional: {
                     min: 2,
                     key: 'conditional_group_two_fields_warning',
@@ -425,7 +442,7 @@
                 }
             };
             var $scope = $context && $context.length ? $context : $('#cfs_fields');
-            var group_selector = 'li.cfs-structure-tab, li.cfs-structure-loop, li.cfs-structure-group, li.cfs-structure-accordion, li.cfs-structure-conditional';
+            var group_selector = 'li.cfs-structure-tab, li.cfs-structure-loop, li.cfs-structure-group, li.cfs-structure-box, li.cfs-structure-accordion, li.cfs-structure-conditional';
             var $groups = $scope.filter(group_selector).add($scope.find(group_selector));
 
             $scope.filter('.cfs-structure-child-warning').remove();
@@ -823,7 +840,7 @@
                     break;
                 }
 
-                if (-1 === $.inArray(get_item_type($parent), ['loop', 'group', 'accordion', 'conditional'])) {
+                if (-1 === $.inArray(get_item_type($parent), ['loop', 'group', 'box', 'accordion', 'conditional'])) {
                     break;
                 }
 
@@ -949,7 +966,7 @@
                 var $target_list = $current_parent.parent('ul');
                 var $target_container = $target_list.closest('li');
 
-                if ($target_container.length && -1 !== $.inArray(get_item_type($target_container), ['loop', 'group', 'accordion', 'conditional'])) {
+                if ($target_container.length && -1 !== $.inArray(get_item_type($target_container), ['loop', 'group', 'box', 'accordion', 'conditional'])) {
                     $target_list.addClass('cfs-outdent-target');
                 }
                 else if ($target_list.is($root) && $current_parent.hasClass('cfs-tab-range')) {
@@ -1084,10 +1101,17 @@
         }
 
         function get_disallowed_parent_child_message(parent_type, child_type) {
-            if ('group' == parent_type && ('tab' == child_type || 'group' == child_type || 'loop' == child_type || 'accordion' == child_type || 'conditional' == child_type)) {
+            if ('group' == parent_type && ('tab' == child_type || 'group' == child_type || 'box' == child_type || 'loop' == child_type || 'accordion' == child_type || 'conditional' == child_type)) {
+                if ('box' == child_type) {
+                    return message('disallowed_box_in_horizontal', 'Box groups cannot be placed inside a horizontal group.');
+                }
                 return CFS.messages && CFS.messages.disallowed_group_child ?
                     CFS.messages.disallowed_group_child :
                     'Tabs, loops, and horizontal groups cannot be placed inside a horizontal group.';
+            }
+
+            if ('box' == parent_type && -1 !== $.inArray(child_type, ['tab', 'group', 'box', 'loop', 'accordion'])) {
+                return message('disallowed_box_child', 'A Box Group can contain input fields and conditional groups, but not tabs, loops, or other layout groups.');
             }
 
             if ('accordion' == parent_type && 'tab' == child_type) {
@@ -1470,7 +1494,7 @@
             $context.find('.cfs_add_field_below').each(function() {
                 var $button = $(this);
                 var $item = $button.closest('li');
-                var label = ('loop' == get_item_type($item) || 'group' == get_item_type($item) || 'accordion' == get_item_type($item) || 'conditional' == get_item_type($item)) ?
+                var label = ('loop' == get_item_type($item) || 'group' == get_item_type($item) || 'box' == get_item_type($item) || 'accordion' == get_item_type($item) || 'conditional' == get_item_type($item)) ?
                     (CFS.messages && CFS.messages.add_field_inside ? CFS.messages.add_field_inside : 'Add field inside') :
                     (CFS.messages && CFS.messages.add_field_below ? CFS.messages.add_field_below : 'Add new field below');
 
@@ -1888,7 +1912,7 @@
             $new_field.find('.field_key').first().val(CFS.field_index);
             $new_field.find('.parent_id').first().val(parent_id);
 
-            if ('loop' == current_type || 'group' == current_type || 'accordion' == current_type || 'conditional' == current_type) {
+            if ('loop' == current_type || 'group' == current_type || 'box' == current_type || 'accordion' == current_type || 'conditional' == current_type) {
                 ensure_child_containers($current);
                 $current.children('ul').first().append($new_field);
             }
@@ -2007,7 +2031,7 @@
             refresh_field_type_intro($(this).closest('.field'));
             refresh_field_name_mode($item);
 
-            if ('loop' == type || 'group' == type || 'accordion' == type || 'conditional' == type) {
+            if ('loop' == type || 'group' == type || 'box' == type || 'accordion' == type || 'conditional' == type) {
                 $item.addClass('loop');
                 if ($item.children('ul').length < 1) {
                     $item.append('<ul></ul>');

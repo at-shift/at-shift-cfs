@@ -17,9 +17,8 @@ msgstr ""
 "X-Poedit-SearchPath-0: ..\n"
 
 #: ../includes/fields/conditional.php:7
-#, fuzzy
 msgid "Conditional Group"
-msgstr "Горизонтальная группа"
+msgstr "Условная группа"
 
 #: ../templates/admin_head.php:63
 msgid "Unnamed condition"
@@ -1085,9 +1084,8 @@ msgstr "Добавьте два или более поля в эту гориз�
 msgid "Add at least one field to this loop group."
 msgstr "Добавьте два или более поля в эту горизонтальную группу."
 
-#, fuzzy
 msgid "Add at least one field to this accordion group."
-msgstr "Добавьте два или более поля в эту горизонтальную группу."
+msgstr "Добавьте хотя бы одно поле в эту группу-аккордеон."
 
 msgid "Contains required fields"
 msgstr "Содержит обязательные поля"
@@ -1233,9 +1231,43 @@ msgstr ""
 "Suite, которая добавляет более эффективные и гибкие поля ввода на экраны "
 "редактирования WordPress."
 
-#, fuzzy
 msgid "Accordion Group"
-msgstr "Горизонтальная группа"
+msgstr "Группа-аккордеон"
+
+#: ../templates/credits.php
+msgid "Related atshift plugins"
+msgstr "Другие плагины atshift"
+
+#: ../templates/credits.php
+msgid "Add and organize user profile fields."
+msgstr "Добавляйте и упорядочивайте поля профиля пользователя."
+
+#: ../templates/credits.php
+msgid "Customize the WordPress login screen."
+msgstr "Настройте экран входа в WordPress."
+
+#: ../templates/credits.php
+msgid "Create feeds for your site content."
+msgstr "Создавайте ленты для содержимого сайта."
+
+#: ../templates/credits.php
+msgid "Manage site members and access to content."
+msgstr "Управляйте участниками сайта и доступом к содержимому."
+
+msgid "Box Group"
+msgstr "Группа в блоке"
+
+msgid "Add at least one field to this box group."
+msgstr "Добавьте хотя бы одно поле в эту группу в блоке."
+
+msgid "A Box Group can contain input fields and conditional groups, but not tabs, loops, or other layout groups."
+msgstr "Группа в блоке может содержать поля ввода и условные группы, но не вкладки, циклы или другие группы компоновки."
+
+msgid "Box groups cannot be placed inside a horizontal group."
+msgstr "Группы в блоке нельзя размещать внутри горизонтальной группы."
+
+msgid "BOX"
+msgstr "BOX"
 
 msgid "Initial State"
 msgstr ""

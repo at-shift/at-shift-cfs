@@ -357,7 +357,7 @@ class Atshift_CFS_form
                 continue;
             }
 
-            if ( in_array( $field->type, [ 'group', 'accordion' ], true ) ) {
+            if ( in_array( $field->type, [ 'group', 'box', 'accordion' ], true ) ) {
                 $this->validate_field_container( $data, (int) $field->id, $fields_by_parent, $errors, null, $is_front_end );
                 continue;
             }
@@ -536,7 +536,7 @@ class Atshift_CFS_form
                 $field->value = $this->submitted_values[ $field_id ];
             }
 
-            if ( in_array( $field->type, [ 'group', 'accordion', 'conditional' ], true ) ) {
+            if ( in_array( $field->type, [ 'group', 'box', 'accordion', 'conditional' ], true ) ) {
                 $field->values = $this->submitted_values;
             }
         }
@@ -1032,11 +1032,11 @@ CFS["validation_messages"] = ' . wp_json_encode( [
             <a href="javascript:;" class="cfs_loop_toggle" title="<?php esc_attr_e( 'Toggle row visibility', 'atshift-fields-maintenance-for-custom-field-suite' ); ?>"></a>
             <?php endif; ?>
 
-            <?php if ( 'accordion' !== $field->type && Atshift_CFS_field::should_render_field_label( $field ) ) : ?>
+            <?php if ( ! in_array( $field->type, [ 'box', 'accordion' ], true ) && Atshift_CFS_field::should_render_field_label( $field ) ) : ?>
             <label><?php echo wp_kses_post( Atshift_CFS_field::field_label_html( $field ) ); ?></label>
             <?php endif; ?>
 
-            <?php if ( 'accordion' !== $field->type && ! empty( $field->notes ) ) : ?>
+            <?php if ( ! in_array( $field->type, [ 'box', 'accordion' ], true ) && ! empty( $field->notes ) ) : ?>
             <p class="notes"><?php echo esc_html( $field->notes ); ?></p>
             <?php endif; ?>
 
@@ -1053,6 +1053,7 @@ CFS["validation_messages"] = ' . wp_json_encode( [
                     'options'       => $field->options,
                     'value'         => $field->value,
                     'notes'         => $field->notes,
+                    'values'        => isset( $field->values ) ? $field->values : null,
                 ] );
     ?>
 

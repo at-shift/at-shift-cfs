@@ -15,6 +15,16 @@ if ( 'read' === $action ) {
     ] ), "\n";
     return;
 }
+// A reset must include never-saved inputs, not values left by the previous run.
+if ( 'reset' === $action && $fixture ) {
+    foreach ( $fixture['images'] as $image_id ) {
+        wp_delete_attachment( $image_id, true );
+    }
+    wp_delete_post( $fixture['post'], true );
+    wp_delete_post( $fixture['group'], true );
+    delete_option( $key );
+    $fixture = null;
+}
 if ( ! $fixture ) {
     $fixture = [
         'group' => wp_insert_post( [ 'post_title' => 'Field UI smoke', 'post_type' => ATSHIFT_CFS_FIELD_GROUP_POST_TYPE, 'post_status' => 'publish' ] ),

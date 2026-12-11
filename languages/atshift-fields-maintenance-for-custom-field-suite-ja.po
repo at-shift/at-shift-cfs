@@ -1216,6 +1216,41 @@ msgstr ""
 msgid "Accordion Group"
 msgstr "アコーディオン (開閉グループ)"
 
+#: ../templates/credits.php
+msgid "Related atshift plugins"
+msgstr "atshift の関連プラグイン"
+
+#: ../templates/credits.php
+msgid "Add and organize user profile fields."
+msgstr "ユーザープロフィールの項目を追加・整理します。"
+
+#: ../templates/credits.php
+msgid "Customize the WordPress login screen."
+msgstr "WordPress のログイン画面をカスタマイズします。"
+
+#: ../templates/credits.php
+msgid "Create feeds for your site content."
+msgstr "サイトのコンテンツを配信するフィードを作成します。"
+
+#: ../templates/credits.php
+msgid "Manage site members and access to content."
+msgstr "サイトの会員とコンテンツへのアクセスを管理します。"
+
+msgid "Box Group"
+msgstr "ボックスグループ"
+
+msgid "BOX"
+msgstr "BOX"
+
+msgid "Add at least one field to this box group."
+msgstr "このボックスグループにフィールドを1つ以上追加してください。"
+
+msgid "A Box Group can contain input fields and conditional groups, but not tabs, loops, or other layout groups."
+msgstr "ボックスグループには入力フィールドと条件分岐グループを配置できます。タブ、ループ、その他のレイアウトグループは配置できません。"
+
+msgid "Box groups cannot be placed inside a horizontal group."
+msgstr "ボックスグループは、横並びグループの中には配置できません。"
+
 msgid "Initial State"
 msgstr "初期状態"
 

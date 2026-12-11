@@ -16,9 +16,8 @@ msgstr ""
 "X-Poedit-SearchPath-0: ..\n"
 
 #: ../includes/fields/conditional.php:7
-#, fuzzy
 msgid "Conditional Group"
-msgstr "横向分组"
+msgstr "条件分组"
 
 #: ../templates/admin_head.php:63
 msgid "Unnamed condition"
@@ -1035,9 +1034,8 @@ msgstr "请向此横向分组添加两个或更多字段。"
 msgid "Add at least one field to this loop group."
 msgstr "请向此横向分组添加两个或更多字段。"
 
-#, fuzzy
 msgid "Add at least one field to this accordion group."
-msgstr "请向此横向分组添加两个或更多字段。"
+msgstr "请向此折叠分组添加至少一个字段。"
 
 msgid "Contains required fields"
 msgstr "包含必填字段"
@@ -1175,9 +1173,43 @@ msgstr ""
 "此插件是 Custom Field Suite 的维护与扩展版本，可在 WordPress 编辑界面中添加更"
 "高效、更灵活的输入字段。"
 
-#, fuzzy
 msgid "Accordion Group"
-msgstr "横向分组"
+msgstr "折叠分组"
+
+#: ../templates/credits.php
+msgid "Related atshift plugins"
+msgstr "相关 atshift 插件"
+
+#: ../templates/credits.php
+msgid "Add and organize user profile fields."
+msgstr "添加和整理用户个人资料字段。"
+
+#: ../templates/credits.php
+msgid "Customize the WordPress login screen."
+msgstr "自定义 WordPress 登录页面。"
+
+#: ../templates/credits.php
+msgid "Create feeds for your site content."
+msgstr "为网站内容创建订阅源。"
+
+#: ../templates/credits.php
+msgid "Manage site members and access to content."
+msgstr "管理网站会员及内容访问权限。"
+
+msgid "Box Group"
+msgstr "框式分组"
+
+msgid "Add at least one field to this box group."
+msgstr "请向此框式分组添加至少一个字段。"
+
+msgid "A Box Group can contain input fields and conditional groups, but not tabs, loops, or other layout groups."
+msgstr "框式分组可以包含输入字段和条件分组，但不能包含选项卡、循环或其他布局分组。"
+
+msgid "Box groups cannot be placed inside a horizontal group."
+msgstr "框式分组不能放置在横向分组内。"
+
+msgid "BOX"
+msgstr "BOX"
 
 msgid "Initial State"
 msgstr ""

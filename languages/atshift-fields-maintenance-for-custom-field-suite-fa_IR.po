@@ -17,9 +17,8 @@ msgstr ""
 "X-Poedit-SearchPath-0: ..\n"
 
 #: ../includes/fields/conditional.php:7
-#, fuzzy
 msgid "Conditional Group"
-msgstr "گروه افقی"
+msgstr "گروه شرطی"
 
 #: ../templates/admin_head.php:63
 msgid "Unnamed condition"
@@ -1088,9 +1087,8 @@ msgstr "دو یا چند فیلد به این گروه افقی اضافه کن�
 msgid "Add at least one field to this loop group."
 msgstr "دو یا چند فیلد به این گروه افقی اضافه کنید."
 
-#, fuzzy
 msgid "Add at least one field to this accordion group."
-msgstr "دو یا چند فیلد به این گروه افقی اضافه کنید."
+msgstr "حداقل یک فیلد به این گروه آکاردئونی اضافه کنید."
 
 msgid "Contains required fields"
 msgstr "شامل فیلدهای ضروری است"
@@ -1232,9 +1230,43 @@ msgstr ""
 "این افزونه نسخه‌ای نگهداری‌شده و توسعه‌یافته از Custom Field Suite است که "
 "فیلدهای ورودی مؤثرتر و منعطف‌تری را به صفحه‌های ویرایش وردپرس اضافه می‌کند."
 
-#, fuzzy
 msgid "Accordion Group"
-msgstr "گروه افقی"
+msgstr "گروه آکاردئونی"
+
+#: ../templates/credits.php
+msgid "Related atshift plugins"
+msgstr "افزونه‌های مرتبط atshift"
+
+#: ../templates/credits.php
+msgid "Add and organize user profile fields."
+msgstr "فیلدهای نمایهٔ کاربر را اضافه و سازمان‌دهی کنید."
+
+#: ../templates/credits.php
+msgid "Customize the WordPress login screen."
+msgstr "صفحهٔ ورود وردپرس را سفارشی کنید."
+
+#: ../templates/credits.php
+msgid "Create feeds for your site content."
+msgstr "برای محتوای سایت خود خوراک ایجاد کنید."
+
+#: ../templates/credits.php
+msgid "Manage site members and access to content."
+msgstr "اعضای سایت و دسترسی به محتوا را مدیریت کنید."
+
+msgid "Box Group"
+msgstr "گروه کادردار"
+
+msgid "Add at least one field to this box group."
+msgstr "حداقل یک فیلد به این گروه کادردار اضافه کنید."
+
+msgid "A Box Group can contain input fields and conditional groups, but not tabs, loops, or other layout groups."
+msgstr "گروه کادردار می‌تواند شامل فیلدهای ورودی و گروه‌های شرطی باشد، اما نمی‌تواند شامل زبانه‌ها، حلقه‌ها یا سایر گروه‌های چیدمان باشد."
+
+msgid "Box groups cannot be placed inside a horizontal group."
+msgstr "گروه‌های کادردار را نمی‌توان داخل گروه افقی قرار داد."
+
+msgid "BOX"
+msgstr "BOX"
 
 msgid "Initial State"
 msgstr ""

@@ -26,7 +26,7 @@ Formal WordPress.org name: **atshift Fields (Maintenance for Custom Field Suite)
 - CFS-compatible data structures and template APIs
 - Text, textarea, WYSIWYG, email, URL, phone, number, date, time, file, gallery, color, code, shortcode, embed, term, relationship, and user fields
 - Select, checkbox, true / false, and radio button fields
-- Tab, loop, horizontal, accordion, and conditional groups
+- Tab, loop, horizontal, box, accordion, and conditional groups
 - Native WordPress fields for post title, content, save / publish, categories, tags, and featured image
 - Classic meta box placement for moving compatible meta boxes into field groups
 - Role-aware editing controls and edit-screen display settings
@@ -53,6 +53,14 @@ Verified locally with WordPress 7.2 RC, PHP 8.6, and MySQL 8.4. These are verifi
 For setup details, see the [field group setup guide](https://plugins.at-shift.net/en/fields/guide/).
 
 ## Compatibility Notes
+
+### Box Groups
+
+Choose **Box Group** in the Field Group editor to keep related input fields inside an always-open frame. Set an optional heading and instructions, then use **Add field inside** to add its children.
+
+Box Groups can be used at the top level or inside Loops, Accordions and Conditional Groups. A Box can contain input fields and Conditional Groups; other layout groups and Loops cannot be placed directly inside it. Boxes do not add a level to stored values: retrieve each child with its existing field name, or with that name in a Loop row. This is an input-screen layout, not automatic front-end markup.
+
+### Existing Data
 
 atshift Fields is an unofficial maintenance build based on Custom Field Suite 2.6.7. It is not an official upstream release by the original author.
 
@@ -88,6 +96,14 @@ For field-specific examples and context-appropriate escaping, see the [field out
 - [atshift Freeform Login](https://wordpress.org/plugins/atshift-freeform-login/) designs the WordPress login screen and provides a matching login form shortcode for site pages.
 
 ## Maintenance Release Notes
+
+### 3.0.8
+
+- Added Box Groups for related input fields, including support inside Loops.
+- Added related plugin links to the Field Groups list.
+- Fixed a JavaScript error on the Field Groups list.
+- Fixed a PHP deprecation when rendering or saving an empty URL field.
+- Updated bundled translations for Box Groups and related group labels.
 
 ### 3.0.7.6
 

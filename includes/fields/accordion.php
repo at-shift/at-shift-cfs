@@ -69,11 +69,11 @@ class Atshift_CFS_accordion extends Atshift_CFS_field
                     ];
                     ?>
                     <div class="field field-<?php echo esc_attr( $child->name ); ?>" data-type="<?php echo esc_attr( $child->type ); ?>" data-name="<?php echo esc_attr( $child->name ); ?>">
-                        <?php if ( ! in_array( $child->type, [ 'accordion', 'tab' ], true ) && Atshift_CFS_field::should_render_field_label( $child ) ) : ?>
+                        <?php if ( ! in_array( $child->type, [ 'box', 'accordion', 'tab' ], true ) && Atshift_CFS_field::should_render_field_label( $child ) ) : ?>
                         <label><?php echo wp_kses_post( Atshift_CFS_field::field_label_html( $child ) ); ?></label>
                         <?php endif; ?>
 
-                        <?php if ( 'accordion' !== $child->type && ! empty( $child->notes ) ) : ?>
+                        <?php if ( ! in_array( $child->type, [ 'box', 'accordion' ], true ) && ! empty( $child->notes ) ) : ?>
                         <p class="notes"><?php echo esc_html( $child->notes ); ?></p>
                         <?php endif; ?>
 
@@ -153,7 +153,7 @@ class Atshift_CFS_accordion extends Atshift_CFS_field
                 return true;
             }
 
-            if ( in_array( $child->type, [ 'group', 'accordion', 'conditional', 'loop' ], true ) && $this->has_required_descendant( $child ) ) {
+            if ( in_array( $child->type, [ 'group', 'box', 'accordion', 'conditional', 'loop' ], true ) && $this->has_required_descendant( $child ) ) {
                 return true;
             }
         }

@@ -1176,6 +1176,41 @@ msgstr ""
 msgid "Accordion Group"
 msgstr "Accordion Group"
 
+#: ../templates/credits.php
+msgid "Related atshift plugins"
+msgstr "Related atshift plugins"
+
+#: ../templates/credits.php
+msgid "Add and organize user profile fields."
+msgstr "Add and organize user profile fields."
+
+#: ../templates/credits.php
+msgid "Customize the WordPress login screen."
+msgstr "Customize the WordPress login screen."
+
+#: ../templates/credits.php
+msgid "Create feeds for your site content."
+msgstr "Create feeds for your site content."
+
+#: ../templates/credits.php
+msgid "Manage site members and access to content."
+msgstr "Manage site members and access to content."
+
+msgid "Box Group"
+msgstr "Box Group"
+
+msgid "Add at least one field to this box group."
+msgstr "Add at least one field to this box group."
+
+msgid "A Box Group can contain input fields and conditional groups, but not tabs, loops, or other layout groups."
+msgstr "A Box Group can contain input fields and conditional groups, but not tabs, loops, or other layout groups."
+
+msgid "Box groups cannot be placed inside a horizontal group."
+msgstr "Box groups cannot be placed inside a horizontal group."
+
+msgid "BOX"
+msgstr "BOX"
+
 msgid "Initial State"
 msgstr "Initial State"
 

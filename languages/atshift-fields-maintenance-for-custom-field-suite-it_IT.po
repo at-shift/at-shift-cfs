@@ -19,9 +19,8 @@ msgstr ""
 "X-Poedit-SearchPath-0: ..\n"
 
 #: ../includes/fields/conditional.php:7
-#, fuzzy
 msgid "Conditional Group"
-msgstr "Gruppo orizzontale"
+msgstr "Gruppo condizionale"
 
 #: ../templates/admin_head.php:63
 msgid "Unnamed condition"
@@ -1192,9 +1191,8 @@ msgstr "Aggiungi due o piu campi a questo gruppo orizzontale."
 msgid "Add at least one field to this loop group."
 msgstr "Aggiungi due o piu campi a questo gruppo orizzontale."
 
-#, fuzzy
 msgid "Add at least one field to this accordion group."
-msgstr "Aggiungi due o piu campi a questo gruppo orizzontale."
+msgstr "Aggiungi almeno un campo a questo gruppo fisarmonica."
 
 msgid "Contains required fields"
 msgstr "Contiene campi obbligatori"
@@ -1344,9 +1342,43 @@ msgstr ""
 "che aggiunge campi di input più efficaci e flessibili alle schermate di "
 "modifica di WordPress."
 
-#, fuzzy
 msgid "Accordion Group"
-msgstr "Gruppo orizzontale"
+msgstr "Gruppo fisarmonica"
+
+#: ../templates/credits.php
+msgid "Related atshift plugins"
+msgstr "Plugin atshift correlati"
+
+#: ../templates/credits.php
+msgid "Add and organize user profile fields."
+msgstr "Aggiungi e organizza i campi del profilo utente."
+
+#: ../templates/credits.php
+msgid "Customize the WordPress login screen."
+msgstr "Personalizza la schermata di accesso a WordPress."
+
+#: ../templates/credits.php
+msgid "Create feeds for your site content."
+msgstr "Crea feed per i contenuti del tuo sito."
+
+#: ../templates/credits.php
+msgid "Manage site members and access to content."
+msgstr "Gestisci i membri del sito e l'accesso ai contenuti."
+
+msgid "Box Group"
+msgstr "Gruppo riquadro"
+
+msgid "Add at least one field to this box group."
+msgstr "Aggiungi almeno un campo a questo gruppo riquadro."
+
+msgid "A Box Group can contain input fields and conditional groups, but not tabs, loops, or other layout groups."
+msgstr "Un gruppo riquadro può contenere campi di input e gruppi condizionali, ma non schede, cicli o altri gruppi di layout."
+
+msgid "Box groups cannot be placed inside a horizontal group."
+msgstr "I gruppi riquadro non possono essere inseriti in un gruppo orizzontale."
+
+msgid "BOX"
+msgstr "BOX"
 
 msgid "Initial State"
 msgstr ""

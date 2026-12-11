@@ -118,6 +118,10 @@ body #powerTip {
     background: var(--cfs-structure-group-color);
 }
 
+#cfs_fields .cfs-structure-badge-box {
+    background: var(--cfs-structure-box-color);
+}
+
 #cfs_fields .cfs-structure-badge-accordion {
     background: var(--cfs-structure-accordion-color);
 }
@@ -254,6 +258,10 @@ body #powerTip {
     --cfs-structure-group-border: #b99f80;
     --cfs-structure-group-bg: #fffdf9;
     --cfs-structure-group-head: #e8d8c4;
+    --cfs-structure-box-color: #526a60;
+    --cfs-structure-box-border: #a6b6b0;
+    --cfs-structure-box-bg: #f9fcfa;
+    --cfs-structure-box-head: #dfe9e3;
     --cfs-structure-accordion-color: #a98862;
     --cfs-structure-accordion-border: #c9aa82;
     --cfs-structure-accordion-bg: #fffdf8;
@@ -464,6 +472,7 @@ body #powerTip {
 #cfs_fields li.cfs-structure-tab,
 #cfs_fields li.cfs-structure-loop,
 #cfs_fields li.cfs-structure-group,
+#cfs_fields li.cfs-structure-box,
 #cfs_fields li.cfs-structure-accordion,
 #cfs_fields li.cfs-structure-conditional {
     padding: 0;
@@ -489,6 +498,19 @@ body #powerTip {
     background: var(--cfs-structure-group-bg);
 }
 
+#cfs_fields li.cfs-structure-box {
+    border-color: var(--cfs-structure-box-border);
+    background: var(--cfs-structure-box-bg);
+}
+
+#cfs_fields li.cfs-structure-box > .field:not(.form_open) .field_meta td {
+    background: var(--cfs-structure-box-head);
+}
+
+#cfs_fields li.cfs-structure-box > ul {
+    background: var(--cfs-structure-box-bg);
+}
+
 #cfs_fields li.cfs-structure-accordion {
     border-color: var(--cfs-structure-accordion-border);
     background: var(--cfs-structure-accordion-bg);
@@ -502,6 +524,7 @@ body #powerTip {
 #cfs_fields li.cfs-structure-tab > .field,
 #cfs_fields li.cfs-structure-loop > .field,
 #cfs_fields li.cfs-structure-group > .field,
+#cfs_fields li.cfs-structure-box > .field,
 #cfs_fields li.cfs-structure-accordion > .field,
 #cfs_fields li.cfs-structure-conditional > .field {
     position: relative;
@@ -535,11 +558,13 @@ body #powerTip {
 #cfs_fields li.cfs-structure-tab > .field:hover,
 #cfs_fields li.cfs-structure-loop > .field:hover,
 #cfs_fields li.cfs-structure-group > .field:hover,
+#cfs_fields li.cfs-structure-box > .field:hover,
 #cfs_fields li.cfs-structure-accordion > .field:hover,
 #cfs_fields li.cfs-structure-conditional > .field:hover,
 #cfs_fields li.cfs-structure-tab > .field.form_open,
 #cfs_fields li.cfs-structure-loop > .field.form_open,
 #cfs_fields li.cfs-structure-group > .field.form_open,
+#cfs_fields li.cfs-structure-box > .field.form_open,
 #cfs_fields li.cfs-structure-accordion > .field.form_open,
 #cfs_fields li.cfs-structure-conditional > .field.form_open {
     border: 0;
@@ -555,6 +580,7 @@ body #powerTip {
 #cfs_fields li.cfs-structure-tab > .field.form_open,
 #cfs_fields li.cfs-structure-loop > .field.form_open,
 #cfs_fields li.cfs-structure-group > .field.form_open,
+#cfs_fields li.cfs-structure-box > .field.form_open,
 #cfs_fields li.cfs-structure-accordion > .field.form_open,
 #cfs_fields li.cfs-structure-conditional > .field.form_open {
     border-radius: 8px 8px 0 0;
@@ -567,6 +593,11 @@ body #powerTip {
 
 #cfs_fields li.cfs-structure-group > .field.form_open {
     border-bottom-color: var(--cfs-structure-group-border);
+}
+
+#cfs_fields li.cfs-structure-box > .field,
+#cfs_fields li.cfs-structure-box > .field.form_open {
+    border-bottom: 2px solid var(--cfs-structure-box-border);
 }
 
 #cfs_fields li.cfs-structure-accordion > .field.form_open {
@@ -600,11 +631,13 @@ body #powerTip {
 #cfs_fields li.cfs-structure-tab > .field:not(.form_open) .field_meta td.field_label a,
 #cfs_fields li.cfs-structure-loop > .field:not(.form_open) .field_meta td.field_label a,
 #cfs_fields li.cfs-structure-group > .field:not(.form_open) .field_meta td.field_label a,
+#cfs_fields li.cfs-structure-box > .field:not(.form_open) .field_meta td.field_label a,
 #cfs_fields li.cfs-structure-accordion > .field:not(.form_open) .field_meta td.field_label a,
 #cfs_fields li.cfs-structure-conditional > .field:not(.form_open) .field_meta td.field_label a,
 #cfs_fields li.cfs-structure-tab > .field:not(.form_open) .field_meta td.field_type,
 #cfs_fields li.cfs-structure-loop > .field:not(.form_open) .field_meta td.field_type,
 #cfs_fields li.cfs-structure-group > .field:not(.form_open) .field_meta td.field_type,
+#cfs_fields li.cfs-structure-box > .field:not(.form_open) .field_meta td.field_type,
 #cfs_fields li.cfs-structure-accordion > .field:not(.form_open) .field_meta td.field_type,
 #cfs_fields li.cfs-structure-conditional > .field:not(.form_open) .field_meta td.field_type {
     font-weight: 700;
@@ -625,6 +658,11 @@ body #powerTip {
     color: var(--cfs-structure-group-color);
 }
 
+#cfs_fields li.cfs-structure-box > .field:not(.form_open) .field_meta td.field_type,
+#cfs_fields li.cfs-structure-box > .field:not(.form_open) .field_meta td.field_type a.cfs_edit_field {
+    color: var(--cfs-structure-box-color);
+}
+
 #cfs_fields li.cfs-structure-accordion > .field:not(.form_open) .field_meta td.field_type,
 #cfs_fields li.cfs-structure-accordion > .field:not(.form_open) .field_meta td.field_type a.cfs_edit_field {
     color: var(--cfs-structure-accordion-color);
@@ -637,6 +675,7 @@ body #powerTip {
 
 #cfs_fields li.cfs-structure-loop > ul,
 #cfs_fields li.cfs-structure-group > ul,
+#cfs_fields li.cfs-structure-box > ul,
 #cfs_fields li.cfs-structure-accordion > ul,
 #cfs_fields li.cfs-structure-conditional > ul {
     box-sizing: border-box;
@@ -650,6 +689,7 @@ body #powerTip {
 #cfs_fields li.cfs-structure-tab > ul > li,
 #cfs_fields li.cfs-structure-loop > ul > li,
 #cfs_fields li.cfs-structure-group > ul > li,
+#cfs_fields li.cfs-structure-box > ul > li,
 #cfs_fields li.cfs-structure-accordion > ul > li,
 #cfs_fields li.cfs-structure-conditional > ul > li {
     margin-left: 0;
@@ -658,6 +698,7 @@ body #powerTip {
 #cfs_fields li.cfs-structure-tab > ul > li:first-child,
 #cfs_fields li.cfs-structure-loop > ul > li:first-child,
 #cfs_fields li.cfs-structure-group > ul > li:first-child,
+#cfs_fields li.cfs-structure-box > ul > li:first-child,
 #cfs_fields li.cfs-structure-accordion > ul > li:first-child,
 #cfs_fields li.cfs-structure-conditional > ul > li:first-child {
     margin-top: 0;
@@ -674,6 +715,7 @@ body #powerTip {
 #cfs_fields li.cfs-structure-tab > ul > .cfs-structure-child-warning,
 #cfs_fields li.cfs-structure-loop > ul > .cfs-structure-child-warning,
 #cfs_fields li.cfs-structure-group > ul > .cfs-structure-child-warning,
+#cfs_fields li.cfs-structure-box > ul > .cfs-structure-child-warning,
 #cfs_fields li.cfs-structure-accordion > ul > .cfs-structure-child-warning,
 #cfs_fields li.cfs-structure-conditional > ul > .cfs-structure-child-warning,
 #cfs_fields > .inside > ul.fields > .cfs-structure-child-warning {
@@ -2585,6 +2627,40 @@ span.checkbox.active {
     }
 }
 
+
+.atshift-cfs-related {
+    margin-top: 28px;
+    padding-top: 16px;
+    border-top: 1px solid #c3c4c7;
+}
+
+.atshift-cfs-related h2 {
+    margin: 0 0 12px;
+    font-size: 14px;
+}
+
+.atshift-cfs-related dl {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px 24px;
+    margin: 0;
+}
+
+.atshift-cfs-related dt {
+    font-weight: 600;
+}
+
+.atshift-cfs-related dd {
+    margin: 4px 0 0;
+    color: #50575e;
+    overflow-wrap: break-word;
+}
+
+@media screen and (max-width: 782px) {
+    .atshift-cfs-related dl {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
 
 /*---------------------------------------------------------------------------------------------
     Icons

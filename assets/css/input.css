@@ -153,6 +153,7 @@
 .cfs_input .field .cfs_group .cfs-group-fields > .field > label .cfs-field-label-text,
 .cfs_input .cfs_loop .field > label .cfs-field-label-text,
 .cfs_input .cfs-accordion-body > .field > label .cfs-field-label-text,
+.cfs_input .cfs-box-fields > .field > label .cfs-field-label-text,
 .cfs_input .cfs-conditional-branch > .field > label .cfs-field-label-text {
     padding-bottom: 0;
 }
@@ -160,6 +161,7 @@
 .cfs_input .field .cfs_group .cfs-group-fields > .field > label .cfs-field-label-text:after,
 .cfs_input .cfs_loop .field > label .cfs-field-label-text:after,
 .cfs_input .cfs-accordion-body > .field > label .cfs-field-label-text:after,
+.cfs_input .cfs-box-fields > .field > label .cfs-field-label-text:after,
 .cfs_input .cfs-conditional-branch > .field > label .cfs-field-label-text:after {
     display: none;
 }
@@ -477,6 +479,45 @@
     Accordion
 ---------------------------------------------------------------------------------------------*/
 
+.cfs_input .cfs-box {
+    box-sizing: border-box;
+    min-width: 0;
+    border: 1px solid #dcdcde;
+    border-radius: 8px;
+    padding: 18px;
+    background: #fff;
+}
+
+.cfs_input .cfs-box .cfs-box-title {
+    margin: 0 0 12px;
+    padding: 0;
+    font-size: 16px;
+    line-height: 1.45;
+    color: var(--cfs-theme-heading);
+    overflow-wrap: anywhere;
+}
+
+.cfs_input .cfs-box-fields > .field {
+    min-width: 0;
+    padding: 16px 0 0;
+    border: 0;
+}
+
+.cfs_input .cfs-box-fields > .field:first-child {
+    padding-top: 0;
+}
+
+/* TinyMCE can retain a pixel width after the Block editor resizes its metabox. */
+.cfs_input .cfs-box .mce-tinymce,
+.cfs_input .cfs-box .mce-edit-area > iframe {
+    box-sizing: border-box;
+    max-width: 100%;
+}
+
+.cfs_input .cfs-box .cfs-box-notes {
+    margin: 0 0 16px;
+}
+
 .cfs-accordion {
     overflow: hidden;
     border: 1px solid var(--cfs-theme-border);
@@ -640,6 +681,7 @@
 .cfs_input .field .cfs_group .cfs-group-fields > .field > label,
 .cfs_input .cfs_loop .field > label,
 .cfs-accordion-body > .field > label,
+.cfs_input .cfs-box-fields > .field > label,
 .cfs-conditional-branch > .field > label {
     font-size: 16px;
     line-height: 1.45;
@@ -648,6 +690,7 @@
 .cfs_input .field .cfs_group .cfs-group-fields > .field p.notes,
 .cfs_input .cfs_loop .field p.notes,
 .cfs-accordion-body > .field p.notes,
+.cfs_input .cfs-box-fields > .field p.notes,
 .cfs-conditional-branch > .field p.notes {
     font-size: 14px;
     line-height: 1.5;

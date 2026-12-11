@@ -16,9 +16,8 @@ msgstr ""
 "X-Poedit-SearchPath-0: ..\n"
 
 #: ../includes/fields/conditional.php:7
-#, fuzzy
 msgid "Conditional Group"
-msgstr "Vizszintes csoport"
+msgstr "Feltételes csoport"
 
 #: ../templates/admin_head.php:63
 msgid "Unnamed condition"
@@ -1050,9 +1049,8 @@ msgstr "Adjon hozza legalabb ket mezot ehhez a vizszintes csoporthoz."
 msgid "Add at least one field to this loop group."
 msgstr "Adjon hozza legalabb ket mezot ehhez a vizszintes csoporthoz."
 
-#, fuzzy
 msgid "Add at least one field to this accordion group."
-msgstr "Adjon hozza legalabb ket mezot ehhez a vizszintes csoporthoz."
+msgstr "Adjon hozzá legalább egy mezőt ehhez a harmonikacsoporthoz."
 
 msgid "Contains required fields"
 msgstr "Kotelezo mezoket tartalmaz"
@@ -1197,9 +1195,43 @@ msgstr ""
 "amely hatékonyabb és rugalmasabb beviteli mezőket ad a WordPress "
 "szerkesztőképernyőihez."
 
-#, fuzzy
 msgid "Accordion Group"
-msgstr "Vizszintes csoport"
+msgstr "Harmonikacsoport"
+
+#: ../templates/credits.php
+msgid "Related atshift plugins"
+msgstr "Kapcsolódó atshift bővítmények"
+
+#: ../templates/credits.php
+msgid "Add and organize user profile fields."
+msgstr "Adjon hozzá és rendezzen felhasználói profilmezőket."
+
+#: ../templates/credits.php
+msgid "Customize the WordPress login screen."
+msgstr "Szabja testre a WordPress bejelentkezési képernyőjét."
+
+#: ../templates/credits.php
+msgid "Create feeds for your site content."
+msgstr "Hozzon létre hírcsatornákat a webhely tartalmából."
+
+#: ../templates/credits.php
+msgid "Manage site members and access to content."
+msgstr "Kezelje a webhely tagjait és a tartalomhoz való hozzáférést."
+
+msgid "Box Group"
+msgstr "Keretes csoport"
+
+msgid "Add at least one field to this box group."
+msgstr "Adjon hozzá legalább egy mezőt ehhez a keretes csoporthoz."
+
+msgid "A Box Group can contain input fields and conditional groups, but not tabs, loops, or other layout groups."
+msgstr "A keretes csoport beviteli mezőket és feltételes csoportokat tartalmazhat, de füleket, ismétlődő csoportokat vagy más elrendezési csoportokat nem."
+
+msgid "Box groups cannot be placed inside a horizontal group."
+msgstr "Keretes csoportok nem helyezhetők vízszintes csoporton belülre."
+
+msgid "BOX"
+msgstr "BOX"
 
 msgid "Initial State"
 msgstr ""
