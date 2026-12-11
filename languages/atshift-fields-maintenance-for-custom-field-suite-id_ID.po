@@ -1134,20 +1134,20 @@ msgid "Related atshift plugins"
 msgstr "Plugin atshift terkait"
 
 #: ../templates/credits.php
-msgid "Add and organize user profile fields."
-msgstr "Tambahkan dan atur bidang profil pengguna."
+msgid "Add and organize user profile fields in an attractive layout."
+msgstr "Tambahkan dan atur bidang profil pengguna dalam tata letak yang menarik."
 
 #: ../templates/credits.php
-msgid "Customize the WordPress login screen."
-msgstr "Sesuaikan layar masuk WordPress."
+msgid "Customize your WordPress login screen with a stylish design."
+msgstr "Sesuaikan layar masuk WordPress dengan desain yang menarik."
 
 #: ../templates/credits.php
-msgid "Create feeds for your site content."
-msgstr "Buat feed untuk konten situs Anda."
+msgid "Create feeds for your site content. Include values from atshift Fields."
+msgstr "Buat feed untuk konten situs Anda. Sertakan nilai dari atshift Fields."
 
 #: ../templates/credits.php
-msgid "Manage site members and access to content."
-msgstr "Kelola anggota situs dan akses ke konten."
+msgid "Build organization and membership sites. Manage site members and access to content."
+msgstr "Buat situs organisasi dan keanggotaan. Kelola anggota situs dan akses ke konten."
 
 msgid "Box Group"
 msgstr "Grup Kotak"

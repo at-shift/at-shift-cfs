@@ -1226,20 +1226,20 @@ msgid "Related atshift plugins"
 msgstr "Connectors relacionats d'atshift"
 
 #: ../templates/credits.php
-msgid "Add and organize user profile fields."
-msgstr "Afegiu i organitzeu camps del perfil d'usuari."
+msgid "Add and organize user profile fields in an attractive layout."
+msgstr "Afegiu i organitzeu camps del perfil d'usuari amb una disposició atractiva."
 
 #: ../templates/credits.php
-msgid "Customize the WordPress login screen."
-msgstr "Personalitzeu la pantalla d'inici de sessió del WordPress."
+msgid "Customize your WordPress login screen with a stylish design."
+msgstr "Personalitzeu la pantalla d'inici de sessió del WordPress amb un disseny elegant."
 
 #: ../templates/credits.php
-msgid "Create feeds for your site content."
-msgstr "Creeu canals per al contingut del vostre lloc web."
+msgid "Create feeds for your site content. Include values from atshift Fields."
+msgstr "Creeu canals per al contingut del vostre lloc web. Incloeu-hi valors d'atshift Fields."
 
 #: ../templates/credits.php
-msgid "Manage site members and access to content."
-msgstr "Gestioneu els membres del lloc web i l'accés al contingut."
+msgid "Build organization and membership sites. Manage site members and access to content."
+msgstr "Creeu llocs web per a organitzacions i comunitats de membres. Gestioneu els membres del lloc web i l'accés al contingut."
 
 msgid "Box Group"
 msgstr "Grup emmarcat"

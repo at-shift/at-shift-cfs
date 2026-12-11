@@ -1221,20 +1221,20 @@ msgid "Related atshift plugins"
 msgstr "atshift の関連プラグイン"
 
 #: ../templates/credits.php
-msgid "Add and organize user profile fields."
-msgstr "ユーザープロフィールの項目を追加・整理します。"
+msgid "Add and organize user profile fields in an attractive layout."
+msgstr "ユーザープロフィールの項目を追加・整理し美しく整えます。"
 
 #: ../templates/credits.php
-msgid "Customize the WordPress login screen."
-msgstr "WordPress のログイン画面をカスタマイズします。"
+msgid "Customize your WordPress login screen with a stylish design."
+msgstr "WordPress のログイン画面をステキな画面にカスタマイズします。"
 
 #: ../templates/credits.php
-msgid "Create feeds for your site content."
-msgstr "サイトのコンテンツを配信するフィードを作成します。"
+msgid "Create feeds for your site content. Include values from atshift Fields."
+msgstr "サイトのコンテンツを配信するフィードを作成します。atshift Fields の値を設定できます。"
 
 #: ../templates/credits.php
-msgid "Manage site members and access to content."
-msgstr "サイトの会員とコンテンツへのアクセスを管理します。"
+msgid "Build organization and membership sites. Manage site members and access to content."
+msgstr "組織や会員サイトの構築。サイトの会員とコンテンツへのアクセスを管理します。"
 
 msgid "Box Group"
 msgstr "ボックスグループ"

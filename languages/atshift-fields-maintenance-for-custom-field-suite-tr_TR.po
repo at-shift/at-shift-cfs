@@ -1224,20 +1224,20 @@ msgid "Related atshift plugins"
 msgstr "İlgili atshift eklentileri"
 
 #: ../templates/credits.php
-msgid "Add and organize user profile fields."
-msgstr "Kullanıcı profili alanları ekleyin ve düzenleyin."
+msgid "Add and organize user profile fields in an attractive layout."
+msgstr "Kullanıcı profili alanları ekleyin ve bunları güzel bir düzende yerleştirin."
 
 #: ../templates/credits.php
-msgid "Customize the WordPress login screen."
-msgstr "WordPress giriş ekranını özelleştirin."
+msgid "Customize your WordPress login screen with a stylish design."
+msgstr "WordPress giriş ekranınızı şık bir tasarımla özelleştirin."
 
 #: ../templates/credits.php
-msgid "Create feeds for your site content."
-msgstr "Sitenizin içeriği için akışlar oluşturun."
+msgid "Create feeds for your site content. Include values from atshift Fields."
+msgstr "Sitenizin içeriği için akışlar oluşturun. atshift Fields değerlerini ekleyin."
 
 #: ../templates/credits.php
-msgid "Manage site members and access to content."
-msgstr "Site üyelerini ve içeriğe erişimi yönetin."
+msgid "Build organization and membership sites. Manage site members and access to content."
+msgstr "Kuruluşlar ve üyelik toplulukları için siteler oluşturun. Site üyelerini ve içeriğe erişimi yönetin."
 
 msgid "Box Group"
 msgstr "Kutu grubu"

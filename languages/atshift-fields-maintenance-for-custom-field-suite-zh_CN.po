@@ -1181,20 +1181,20 @@ msgid "Related atshift plugins"
 msgstr "相关 atshift 插件"
 
 #: ../templates/credits.php
-msgid "Add and organize user profile fields."
-msgstr "添加和整理用户个人资料字段。"
+msgid "Add and organize user profile fields in an attractive layout."
+msgstr "添加和整理用户个人资料字段，并以美观的布局呈现。"
 
 #: ../templates/credits.php
-msgid "Customize the WordPress login screen."
-msgstr "自定义 WordPress 登录页面。"
+msgid "Customize your WordPress login screen with a stylish design."
+msgstr "以精美的设计自定义 WordPress 登录页面。"
 
 #: ../templates/credits.php
-msgid "Create feeds for your site content."
-msgstr "为网站内容创建订阅源。"
+msgid "Create feeds for your site content. Include values from atshift Fields."
+msgstr "为网站内容创建订阅源。可包含 atshift Fields 的值。"
 
 #: ../templates/credits.php
-msgid "Manage site members and access to content."
-msgstr "管理网站会员及内容访问权限。"
+msgid "Build organization and membership sites. Manage site members and access to content."
+msgstr "构建组织或会员网站。管理网站会员及内容访问权限。"
 
 msgid "Box Group"
 msgstr "框式分组"

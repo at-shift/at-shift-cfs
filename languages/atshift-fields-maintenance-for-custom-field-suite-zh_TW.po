@@ -1156,20 +1156,20 @@ msgid "Related atshift plugins"
 msgstr "相關 atshift 外掛"
 
 #: ../templates/credits.php
-msgid "Add and organize user profile fields."
-msgstr "新增並整理使用者個人資料欄位。"
+msgid "Add and organize user profile fields in an attractive layout."
+msgstr "新增並整理使用者個人資料欄位，以美觀的版面呈現。"
 
 #: ../templates/credits.php
-msgid "Customize the WordPress login screen."
-msgstr "自訂 WordPress 登入頁面。"
+msgid "Customize your WordPress login screen with a stylish design."
+msgstr "以精美的設計自訂 WordPress 登入頁面。"
 
 #: ../templates/credits.php
-msgid "Create feeds for your site content."
-msgstr "為網站內容建立資訊提供。"
+msgid "Create feeds for your site content. Include values from atshift Fields."
+msgstr "為網站內容建立資訊提供。可包含 atshift Fields 的值。"
 
 #: ../templates/credits.php
-msgid "Manage site members and access to content."
-msgstr "管理網站會員及內容存取權限。"
+msgid "Build organization and membership sites. Manage site members and access to content."
+msgstr "建立組織或會員網站。管理網站會員及內容存取權限。"
 
 msgid "Box Group"
 msgstr "方框群組"

@@ -30,10 +30,10 @@ $messages = [
     'Label',
     'Notes',
     'Related atshift plugins',
-    'Add and organize user profile fields.',
-    'Customize the WordPress login screen.',
-    'Create feeds for your site content.',
-    'Manage site members and access to content.',
+    'Add and organize user profile fields in an attractive layout.',
+    'Customize your WordPress login screen with a stylish design.',
+    'Create feeds for your site content. Include values from atshift Fields.',
+    'Build organization and membership sites. Manage site members and access to content.',
 ];
 $pot = new PO();
 $check( $pot->import_from_file( $prefix . '.pot' ), 'POT imports' );

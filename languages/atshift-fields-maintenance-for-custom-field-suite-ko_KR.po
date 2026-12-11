@@ -1174,20 +1174,20 @@ msgid "Related atshift plugins"
 msgstr "관련 atshift 플러그인"
 
 #: ../templates/credits.php
-msgid "Add and organize user profile fields."
-msgstr "사용자 프로필 필드를 추가하고 정리합니다."
+msgid "Add and organize user profile fields in an attractive layout."
+msgstr "사용자 프로필 필드를 추가하고 보기 좋은 레이아웃으로 정리합니다."
 
 #: ../templates/credits.php
-msgid "Customize the WordPress login screen."
-msgstr "WordPress 로그인 화면을 맞춤 설정합니다."
+msgid "Customize your WordPress login screen with a stylish design."
+msgstr "WordPress 로그인 화면을 세련된 디자인으로 맞춤 설정합니다."
 
 #: ../templates/credits.php
-msgid "Create feeds for your site content."
-msgstr "사이트 콘텐츠의 피드를 만듭니다."
+msgid "Create feeds for your site content. Include values from atshift Fields."
+msgstr "사이트 콘텐츠의 피드를 만듭니다. atshift Fields의 값을 포함할 수 있습니다."
 
 #: ../templates/credits.php
-msgid "Manage site members and access to content."
-msgstr "사이트 회원과 콘텐츠 접근 권한을 관리합니다."
+msgid "Build organization and membership sites. Manage site members and access to content."
+msgstr "조직 및 회원제 사이트를 구축합니다. 사이트 회원과 콘텐츠 접근 권한을 관리합니다."
 
 msgid "Box Group"
 msgstr "박스 그룹"

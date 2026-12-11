@@ -1203,20 +1203,20 @@ msgid "Related atshift plugins"
 msgstr "Kapcsolódó atshift bővítmények"
 
 #: ../templates/credits.php
-msgid "Add and organize user profile fields."
-msgstr "Adjon hozzá és rendezzen felhasználói profilmezőket."
+msgid "Add and organize user profile fields in an attractive layout."
+msgstr "Adjon hozzá felhasználói profilmezőket, és rendezze őket tetszetős elrendezésbe."
 
 #: ../templates/credits.php
-msgid "Customize the WordPress login screen."
-msgstr "Szabja testre a WordPress bejelentkezési képernyőjét."
+msgid "Customize your WordPress login screen with a stylish design."
+msgstr "Szabja testre a WordPress bejelentkezési képernyőjét stílusos megjelenéssel."
 
 #: ../templates/credits.php
-msgid "Create feeds for your site content."
-msgstr "Hozzon létre hírcsatornákat a webhely tartalmából."
+msgid "Create feeds for your site content. Include values from atshift Fields."
+msgstr "Hozzon létre hírcsatornákat a webhely tartalmából. Foglaljon bele értékeket az atshift Fields mezőiből."
 
 #: ../templates/credits.php
-msgid "Manage site members and access to content."
-msgstr "Kezelje a webhely tagjait és a tartalomhoz való hozzáférést."
+msgid "Build organization and membership sites. Manage site members and access to content."
+msgstr "Készítsen webhelyeket szervezetek és tagsági közösségek számára. Kezelje a webhely tagjait és a tartalomhoz való hozzáférést."
 
 msgid "Box Group"
 msgstr "Keretes csoport"

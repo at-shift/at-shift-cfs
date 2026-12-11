@@ -1238,20 +1238,20 @@ msgid "Related atshift plugins"
 msgstr "افزونه‌های مرتبط atshift"
 
 #: ../templates/credits.php
-msgid "Add and organize user profile fields."
-msgstr "فیلدهای نمایهٔ کاربر را اضافه و سازمان‌دهی کنید."
+msgid "Add and organize user profile fields in an attractive layout."
+msgstr "فیلدهای نمایهٔ کاربر را اضافه کنید و با چیدمانی زیبا سازمان‌دهی کنید."
 
 #: ../templates/credits.php
-msgid "Customize the WordPress login screen."
-msgstr "صفحهٔ ورود وردپرس را سفارشی کنید."
+msgid "Customize your WordPress login screen with a stylish design."
+msgstr "صفحهٔ ورود وردپرس را با طراحی شیک سفارشی کنید."
 
 #: ../templates/credits.php
-msgid "Create feeds for your site content."
-msgstr "برای محتوای سایت خود خوراک ایجاد کنید."
+msgid "Create feeds for your site content. Include values from atshift Fields."
+msgstr "برای محتوای سایت خود خوراک ایجاد کنید. مقادیر atshift Fields را در آن بگنجانید."
 
 #: ../templates/credits.php
-msgid "Manage site members and access to content."
-msgstr "اعضای سایت و دسترسی به محتوا را مدیریت کنید."
+msgid "Build organization and membership sites. Manage site members and access to content."
+msgstr "سایت‌های سازمانی و عضویت بسازید. اعضای سایت و دسترسی به محتوا را مدیریت کنید."
 
 msgid "Box Group"
 msgstr "گروه کادردار"
