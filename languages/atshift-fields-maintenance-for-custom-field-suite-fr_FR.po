@@ -1817,3 +1817,12 @@ msgstr "Profil et mots de passe d’application"
 
 msgid "Download AI guide"
 msgstr "Télécharger le guide pour l’IA"
+
+msgid "Field group setup guide"
+msgstr "Guide de configuration des groupes de champs"
+
+msgid "Field value output reference"
+msgstr "Référence pour l’affichage des valeurs des champs"
+
+msgid "AI connection and input guide"
+msgstr "Guide de connexion et de saisie avec l’IA"

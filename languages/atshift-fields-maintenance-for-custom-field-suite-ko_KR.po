@@ -1732,3 +1732,12 @@ msgstr "프로필 및 애플리케이션 비밀번호"
 
 msgid "Download AI guide"
 msgstr "AI 안내서 다운로드"
+
+msgid "Field group setup guide"
+msgstr "필드 그룹 설정 가이드"
+
+msgid "Field value output reference"
+msgstr "필드 값 출력 참조"
+
+msgid "AI connection and input guide"
+msgstr "AI 연결 및 입력 가이드"

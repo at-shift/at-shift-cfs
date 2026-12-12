@@ -1,0 +1,26 @@
+{
+  "source": [
+    "Field group setup guide",
+    "Field value output reference",
+    "AI connection and input guide"
+  ],
+  "translations": {
+    "ja": ["フィールドグループ設定ガイド", "フィールド値の出力リファレンス", "AI接続・入力ガイド"],
+    "ca": ["Guia de configuració de grups de camps", "Referència de sortida dels valors dels camps", "Guia de connexió i introducció de dades amb IA"],
+    "de_DE": ["Anleitung zur Einrichtung von Feldgruppen", "Referenz zur Ausgabe von Feldwerten", "Anleitung zur KI-Verbindung und Dateneingabe"],
+    "es_ES": ["Guía de configuración de grupos de campos", "Referencia de salida de valores de campos", "Guía de conexión y entrada de datos con IA"],
+    "fa_IR": ["راهنمای تنظیم گروه‌های فیلد", "مرجع نمایش مقادیر فیلدها", "راهنمای اتصال و ورود داده با هوش مصنوعی"],
+    "fr_FR": ["Guide de configuration des groupes de champs", "Référence pour l’affichage des valeurs des champs", "Guide de connexion et de saisie avec l’IA"],
+    "hu_HU": ["Mezőcsoportok beállítási útmutatója", "Mezőértékek megjelenítési referenciája", "Útmutató az MI-kapcsolathoz és az adatbevitelhez"],
+    "id_ID": ["Panduan pengaturan grup kolom", "Referensi keluaran nilai kolom", "Panduan koneksi dan pengisian data dengan AI"],
+    "it_IT": ["Guida alla configurazione dei gruppi di campi", "Riferimento per la visualizzazione dei valori dei campi", "Guida alla connessione e all’inserimento dei dati con l’IA"],
+    "ko_KR": ["필드 그룹 설정 가이드", "필드 값 출력 참조", "AI 연결 및 입력 가이드"],
+    "nl_NL": ["Handleiding voor het instellen van veldgroepen", "Naslagwerk voor het weergeven van veldwaarden", "Handleiding voor AI-verbinding en gegevensinvoer"],
+    "pl_PL": ["Przewodnik konfiguracji grup pól", "Dokumentacja wyświetlania wartości pól", "Przewodnik po łączeniu z AI i wprowadzaniu danych"],
+    "pt_BR": ["Guia de configuração de grupos de campos", "Referência de saída dos valores dos campos", "Guia de conexão e entrada de dados com IA"],
+    "ru_RU": ["Руководство по настройке групп полей", "Справочник по выводу значений полей", "Руководство по подключению ИИ и вводу данных"],
+    "tr_TR": ["Alan grubu kurulum kılavuzu", "Alan değerlerini görüntüleme başvuru kaynağı", "Yapay zekâ bağlantısı ve veri girişi kılavuzu"],
+    "zh_CN": ["字段组设置指南", "字段值输出参考", "AI 连接与输入指南"],
+    "zh_TW": ["欄位群組設定指南", "欄位值輸出參考", "AI 連線與輸入指南"]
+  }
+}

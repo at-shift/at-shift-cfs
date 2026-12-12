@@ -1732,3 +1732,12 @@ msgstr "個人資料與應用程式密碼"
 
 msgid "Download AI guide"
 msgstr "下載 AI 操作指南"
+
+msgid "Field group setup guide"
+msgstr "欄位群組設定指南"
+
+msgid "Field value output reference"
+msgstr "欄位值輸出參考"
+
+msgid "AI connection and input guide"
+msgstr "AI 連線與輸入指南"

@@ -1719,3 +1719,12 @@ msgstr "Profile and application passwords"
 
 msgid "Download AI guide"
 msgstr "Download AI guide"
+
+msgid "Field group setup guide"
+msgstr "Field group setup guide"
+
+msgid "Field value output reference"
+msgstr "Field value output reference"
+
+msgid "AI connection and input guide"
+msgstr "AI connection and input guide"

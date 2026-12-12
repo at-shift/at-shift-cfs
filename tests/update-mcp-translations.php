@@ -4,6 +4,12 @@ if ( ! defined( 'WP_CLI' ) || ! WP_CLI ) { exit; }
 require_once ABSPATH . WPINC . '/pomo/po.php';
 $root = dirname( __DIR__ );
 $matrix = json_decode( file_get_contents( __DIR__ . '/mcp-translations.json' ), true );
+$guides = json_decode( file_get_contents( __DIR__ . '/guide-translations.json' ), true );
+$matrix['source'] = array_merge( $matrix['source'], $guides['source'] );
+foreach ( $matrix['translations'] as $locale => $translations ) {
+    if ( ! isset( $guides['translations'][ $locale ] ) ) { throw new RuntimeException( 'Missing guide translations: ' . $locale ); }
+    $matrix['translations'][ $locale ] = array_merge( $translations, $guides['translations'][ $locale ] );
+}
 $matrix['translations']['en_GB'] = $matrix['source'];
 foreach ( $matrix['translations'] as $locale => $translations ) {
     if ( count( $translations ) !== count( $matrix['source'] ) || count( array_filter( $translations, 'is_string' ) ) !== count( $translations ) ) { throw new RuntimeException( 'Invalid translation matrix: ' . $locale ); }

@@ -24,6 +24,10 @@ try {
     wp_set_current_user( 1 );
     set_current_screen( 'edit-' . ATSHIFT_CFS_FIELD_GROUP_POST_TYPE );
     $html = $render();
+    foreach ( [ 'guide', 'output', 'ai' ] as $slug ) {
+        $check( false !== strpos( $html, '/fields/' . $slug . '/' ), 'Fields documentation link: ' . $slug );
+    }
+    $check( strpos( $html, 'atshift-cfs-guide-links' ) < strpos( $html, '<h2 id="atshift-cfs-related-heading"' ), 'Documentation precedes related plugins' );
     $check( 4 === substr_count( $html, '<dt><a href=' ), 'Field Groups list contains four product links' );
     foreach ( [ 'user-profile-fields', 'freeform-login', 'feed-builder', 'members' ] as $slug ) {
         $check( false !== strpos( $html, $slug . '/' ), 'Product detail link: ' . $slug );

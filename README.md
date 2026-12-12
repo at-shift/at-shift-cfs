@@ -139,7 +139,7 @@ editor. See the [operation guide](docs/MCP-LOOP-WRITES.md) for limits and workfl
 - Added opt-in MCP editing for configured Fields, including nested Loop rows.
 - Added field-scoped media and reference operations, confirmed publication/scheduling, and separately enabled live updates.
 - Added revision checks to protect against conflicting AI and manual edits.
-- Added connection settings, an AI guide, and translated notices.
+- Added connection settings, an AI guide, documentation links, and translated notices.
 
 ### 3.0.8
 

@@ -1840,3 +1840,12 @@ msgstr "プロフィールとアプリケーションパスワード"
 
 msgid "Download AI guide"
 msgstr "AI 用手順書をダウンロード"
+
+msgid "Field group setup guide"
+msgstr "フィールドグループ設定ガイド"
+
+msgid "Field value output reference"
+msgstr "フィールド値の出力リファレンス"
+
+msgid "AI connection and input guide"
+msgstr "AI接続・入力ガイド"

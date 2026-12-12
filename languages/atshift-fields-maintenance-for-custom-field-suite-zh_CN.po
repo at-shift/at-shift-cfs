@@ -1785,3 +1785,12 @@ msgstr "个人资料和应用程序密码"
 
 msgid "Download AI guide"
 msgstr "下载 AI 操作指南"
+
+msgid "Field group setup guide"
+msgstr "字段组设置指南"
+
+msgid "Field value output reference"
+msgstr "字段值输出参考"
+
+msgid "AI connection and input guide"
+msgstr "AI 连接与输入指南"

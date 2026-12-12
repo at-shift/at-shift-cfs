@@ -1785,3 +1785,12 @@ msgstr "Profiel en applicatiewachtwoorden"
 
 msgid "Download AI guide"
 msgstr "AI-handleiding downloaden"
+
+msgid "Field group setup guide"
+msgstr "Handleiding voor het instellen van veldgroepen"
+
+msgid "Field value output reference"
+msgstr "Naslagwerk voor het weergeven van veldwaarden"
+
+msgid "AI connection and input guide"
+msgstr "Handleiding voor AI-verbinding en gegevensinvoer"

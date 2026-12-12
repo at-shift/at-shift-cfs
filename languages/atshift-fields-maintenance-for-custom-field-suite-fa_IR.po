@@ -1817,3 +1817,12 @@ msgstr "شناسنامه و رمزهای برنامه"
 
 msgid "Download AI guide"
 msgstr "دریافت راهنمای هوش مصنوعی"
+
+msgid "Field group setup guide"
+msgstr "راهنمای تنظیم گروه‌های فیلد"
+
+msgid "Field value output reference"
+msgstr "مرجع نمایش مقادیر فیلدها"
+
+msgid "AI connection and input guide"
+msgstr "راهنمای اتصال و ورود داده با هوش مصنوعی"

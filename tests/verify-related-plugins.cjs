@@ -6,6 +6,10 @@ for (const key of ['WP_PATH', 'WP_CLI_PATH', 'WP_TEST_URL', 'WP_TEST_USER', 'WP_
     assert.ok(process.env[key], `${key} is required`);
 }
 const base = process.env.WP_TEST_URL;
+const guideLabels = {
+    en_US: ['Field group setup guide', 'Field value output reference', 'AI connection and input guide'],
+    ja: ['フィールドグループ設定ガイド', 'フィールド値の出力リファレンス', 'AI接続・入力ガイド'],
+};
 const descriptions = {
     en_US: [
         "Add and organize user profile fields in an attractive layout.",
@@ -35,9 +39,16 @@ let browser;
         if (new URL(request.url()).hostname === 'plugins.at-shift.net') productRequests.push(request.url());
     });
     await page.goto(`${base}/wp-login.php`);
+    // Let core's delayed login focus finish before filling either field.
+    await page.waitForTimeout(350);
     await page.locator('#user_login').fill(process.env.WP_TEST_USER);
     await page.locator('#user_pass').fill(process.env.WP_TEST_PASSWORD);
-    await Promise.all([page.waitForURL(/wp-admin/), page.locator('#wp-submit').click()]);
+    try {
+        await Promise.all([page.waitForURL(/wp-admin/), page.locator('#wp-submit').click()]);
+    } catch (error) {
+        if (process.env.SCREENSHOT_DIR) await page.screenshot({path: path.join(process.env.SCREENSHOT_DIR, 'related-login-failure.png')});
+        throw error;
+    }
     for (const locale of ['en_US', 'ja']) {
         wp('user', 'meta', 'update', userId, 'locale', locale);
         for (const width of [1440, 820, 375]) {
@@ -49,7 +60,12 @@ let browser;
             assert.equal(await panel.locator('h2').textContent(), heading);
             assert.deepEqual(await panel.locator('dd').allTextContents(), descriptions[locale], 'Approved product descriptions');
             const prefix = locale === 'ja' ? 'https://plugins.at-shift.net/' : 'https://plugins.at-shift.net/en/';
-            assert.deepEqual(await panel.locator('a').evaluateAll(nodes => nodes.map(node => node.href)), ['user-profile-fields', 'freeform-login', 'feed-builder', 'members'].map(slug => prefix + slug + '/'));
+            assert.deepEqual(await panel.locator('dl a').evaluateAll(nodes => nodes.map(node => node.href)), ['user-profile-fields', 'freeform-login', 'feed-builder', 'members'].map(slug => prefix + slug + '/'));
+            const guides = panel.locator('.atshift-cfs-guide-links');
+            assert.deepEqual(await guides.locator('a').allTextContents(), guideLabels[locale]);
+            assert.deepEqual(await guides.locator('a').evaluateAll(nodes => nodes.map(node => node.href)), ['guide', 'output', 'ai'].map(slug => prefix + 'fields/' + slug + '/'));
+            assert.ok(await guides.evaluate(node => node.getBoundingClientRect().bottom <= node.closest('#atshift-cfs-related').querySelector('h2').getBoundingClientRect().top), 'Guides appear above related plugins');
+            assert.ok(await guides.locator('li').evaluateAll(nodes => nodes.every(node => node.scrollWidth <= node.clientWidth + 1)), 'Guide labels fit');
             const geometry = await panel.evaluate(node => ({
                 width: node.clientWidth, overflow: node.scrollWidth - node.clientWidth,
                 belowTable: node.getBoundingClientRect().top >= document.querySelector('#posts-filter').getBoundingClientRect().bottom,
@@ -58,7 +74,7 @@ let browser;
             assert.ok(await panel.locator('dd').evaluateAll(nodes => nodes.every(node => node.scrollWidth <= node.clientWidth + 1)), 'Descriptions fit their columns');
             await panel.scrollIntoViewIfNeeded();
             if (process.env.SCREENSHOT_DIR) await panel.screenshot({ path: path.join(process.env.SCREENSHOT_DIR, `related-${locale}-${width}.png`) });
-            console.log(`PASS: ${locale} / ${width}px, four localized links below Field Groups`);
+            console.log(`PASS: ${locale} / ${width}px, three documentation links above four related plugins`);
         }
     }
     for (const route of ['post-new.php?post_type=atshift_cfs', 'post-new.php', 'edit.php', 'index.php']) {

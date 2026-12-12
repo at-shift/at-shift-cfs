@@ -2639,6 +2639,21 @@ span.checkbox.active {
     font-size: 14px;
 }
 
+.atshift-cfs-related .atshift-cfs-guide-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 24px;
+    margin: 0 0 24px;
+    padding: 0;
+    list-style: none;
+}
+
+.atshift-cfs-guide-links li {
+    min-width: 0;
+    margin: 0;
+    overflow-wrap: break-word;
+}
+
 .atshift-cfs-related dl {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));

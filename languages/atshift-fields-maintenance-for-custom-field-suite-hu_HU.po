@@ -1771,3 +1771,12 @@ msgstr "Profil és alkalmazásjelszavak"
 
 msgid "Download AI guide"
 msgstr "MI-útmutató letöltése"
+
+msgid "Field group setup guide"
+msgstr "Mezőcsoportok beállítási útmutatója"
+
+msgid "Field value output reference"
+msgstr "Mezőértékek megjelenítési referenciája"
+
+msgid "AI connection and input guide"
+msgstr "Útmutató az MI-kapcsolathoz és az adatbevitelhez"

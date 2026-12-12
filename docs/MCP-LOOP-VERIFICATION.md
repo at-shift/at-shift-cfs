@@ -279,3 +279,59 @@ The committed archive matches all 135 tested package files byte for byte.
 At this checkpoint push/release is pending because the Mac is locked and
 GitHub Desktop/WordPress.org approval cannot be operated. The SVN working copy
 was updated and checked clean, but no SVN commit or GitHub publication occurred.
+
+### Documentation links added after candidate-2
+
+On 2026-12-12, added three website links above the related-plugin panel on the
+administrator Field Groups list: field group setup, field value output, and
+AI connection/input. Japanese user locales select the Japanese pages; other
+locales select English pages. All 18 bundled PO/MO pairs include the three
+localized labels. No automatic requests to the website are introduced.
+
+Verification used a new disposable WordPress 7.1 / PHP 8.3.36 installation:
+17 PHP assertions, 18-locale PO/MO checks covering 20 selected messages, gettext
+format checks, and Japanese/English browser checks at 1440/820/375 pixels passed.
+The links precede the existing approved product descriptions, fit the narrow
+layout, and remain absent from unrelated screens. The initial browser login
+attempt hit core's delayed-focus timing; matching the existing editor test's
+350ms login settle resolved it. Final screenshots were inspected. The temporary
+site, database, and port 8152 server were removed; shared sites were unchanged.
+Evidence: `../packages/3.1.0-guide-links/`.
+
+The candidate-2 ZIP and its earlier verification remain historical and do not
+contain these links. Rebuild and verify the release ZIP before publication.
+The new `/fields/ai/` and `/en/fields/ai/` website pages are prepared separately
+and must be deployed with 3.1.0, not before it. No push, release, SVN update, or
+website deployment was performed for this change.
+
+### Final release artifact, 2026-12-12
+
+Rebuilt the distribution after the guide links, translations and orange MCP
+icon were finalized. The banner uses "MCP Support" below Fields; the icon uses
+"MCP". Public-directory artwork is staged separately from the plugin package.
+
+- Archive: `atshift-fields-maintenance-for-custom-field-suite-3.1.0.zip`
+- SHA-256: `ed8977870e150e5e073c162f022cd3fa2ede8833258d6e01782e7d7e98f9953c`
+- Contents: 135 files, including all 18 PO/MO pairs and the POT template.
+- Environment: WordPress 7.2, PHP 8.3.36, official MCP Adapter 0.7.3.
+- Adapter strict checksums and installed archive/source file hashes passed.
+- All 333 PHP assertions, six WYSIWYG lifecycle tests, five Classic/Block
+  browser suites, HTTP MCP workflow, 17 related-plugin checks and six
+  Japanese/English guide viewport checks passed.
+- Plugin Check: 0 errors, 349 warnings. File/code/message multisets match the
+  reviewed candidate-2 baseline; only line positions may differ.
+- Retained HTTP server logs contain no PHP warnings, notices, deprecations,
+  fatal errors or parse errors.
+
+The first PHP 8.6 run stopped during environment setup because a WP-CLI vendor
+deprecation polluted machine-readable output. PHP 8.3 was used for the complete
+final run. Plugin Check emits separate JSON arrays per file; its output parser
+was corrected after all tests completed, then the retained output was parsed
+and compared without rerunning the already successful tests. No plugin code was
+changed for either tool issue. Evidence: `../packages/3.1.0-release/`.
+
+The disposable site, database and test listener were removed. Shared services
+and existing sites remain unchanged. The user authorized GitHub, WordPress.org
+and prepared product-site publication after final checks. Publication receipts
+and public-download verification are recorded separately; this local test
+record alone is not evidence of deployment.

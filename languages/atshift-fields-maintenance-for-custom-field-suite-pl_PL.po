@@ -1856,3 +1856,12 @@ msgstr "Profil i hasła aplikacji"
 
 msgid "Download AI guide"
 msgstr "Pobierz instrukcję dla AI"
+
+msgid "Field group setup guide"
+msgstr "Przewodnik konfiguracji grup pól"
+
+msgid "Field value output reference"
+msgstr "Dokumentacja wyświetlania wartości pól"
+
+msgid "AI connection and input guide"
+msgstr "Przewodnik po łączeniu z AI i wprowadzaniu danych"

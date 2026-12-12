@@ -47,7 +47,7 @@ The completion suite also injects a publication-hook mutation and a live SQL
 failure to verify rollback of post/custom values and cron cache. The HTTP fixture
 temporarily drafts other test groups so their unrelated required fields cannot
 affect publication, restoring them in cleanup. Never use these fixtures on a
-shared site. `mcp-translations.json` and `update-mcp-translations.php` maintain the
+shared site. `mcp-translations.json`, `guide-translations.json` and `update-mcp-translations.php` maintain the
 reviewed new strings through WordPress POMO, followed by gettext format checks.
 
 Use a disposable WordPress installation with `WP_ENVIRONMENT_TYPE` set to `local`.
@@ -99,7 +99,7 @@ WP_PATH=/path/to/wordpress php tests/verify-box-i18n.php
 ```
 
 The check covers all 18 bundled locales, the five new Box messages, the five
-related-plugin messages, shared editor labels, distinct group names and exact
+related-plugin messages, three documentation-link labels, shared editor labels, distinct group names and exact
 PO/MO agreement. Japanese uses the
 same Box Group name as User Profile Fields. This is scoped to Box and its related
 editor controls, not a certification of every historical translation.

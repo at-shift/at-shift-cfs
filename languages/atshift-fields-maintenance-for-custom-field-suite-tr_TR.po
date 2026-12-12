@@ -1802,3 +1802,12 @@ msgstr "Profil ve uygulama parolaları"
 
 msgid "Download AI guide"
 msgstr "Yapay zekâ kılavuzunu indir"
+
+msgid "Field group setup guide"
+msgstr "Alan grubu kurulum kılavuzu"
+
+msgid "Field value output reference"
+msgstr "Alan değerlerini görüntüleme başvuru kaynağı"
+
+msgid "AI connection and input guide"
+msgstr "Yapay zekâ bağlantısı ve veri girişi kılavuzu"

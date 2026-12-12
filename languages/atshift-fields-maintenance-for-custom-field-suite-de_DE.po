@@ -1909,3 +1909,12 @@ msgstr "Profil und Anwendungspasswörter"
 
 msgid "Download AI guide"
 msgstr "KI-Anleitung herunterladen"
+
+msgid "Field group setup guide"
+msgstr "Anleitung zur Einrichtung von Feldgruppen"
+
+msgid "Field value output reference"
+msgstr "Referenz zur Ausgabe von Feldwerten"
+
+msgid "AI connection and input guide"
+msgstr "Anleitung zur KI-Verbindung und Dateneingabe"

@@ -1907,3 +1907,12 @@ msgstr "Perfil y contraseñas de aplicación"
 
 msgid "Download AI guide"
 msgstr "Descargar guía para IA"
+
+msgid "Field group setup guide"
+msgstr "Guía de configuración de grupos de campos"
+
+msgid "Field value output reference"
+msgstr "Referencia de salida de valores de campos"
+
+msgid "AI connection and input guide"
+msgstr "Guía de conexión y entrada de datos con IA"

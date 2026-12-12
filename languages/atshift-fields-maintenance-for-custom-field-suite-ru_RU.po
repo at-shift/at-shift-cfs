@@ -1809,3 +1809,12 @@ msgstr "Профиль и пароли приложений"
 
 msgid "Download AI guide"
 msgstr "Скачать инструкцию для ИИ"
+
+msgid "Field group setup guide"
+msgstr "Руководство по настройке групп полей"
+
+msgid "Field value output reference"
+msgstr "Справочник по выводу значений полей"
+
+msgid "AI connection and input guide"
+msgstr "Руководство по подключению ИИ и вводу данных"

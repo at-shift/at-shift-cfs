@@ -1836,3 +1836,12 @@ msgstr "Profil dan kata sandi aplikasi"
 
 msgid "Download AI guide"
 msgstr "Unduh panduan AI"
+
+msgid "Field group setup guide"
+msgstr "Panduan pengaturan grup kolom"
+
+msgid "Field value output reference"
+msgstr "Referensi keluaran nilai kolom"
+
+msgid "AI connection and input guide"
+msgstr "Panduan koneksi dan pengisian data dengan AI"
