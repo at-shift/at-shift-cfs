@@ -263,3 +263,19 @@ ability description warn against confidential uploads.
 Publication and public-download verification are recorded separately after the
 GitHub and WordPress.org release operations. This candidate record is not proof
 of distribution or deployment.
+
+### Cleanup and publication handoff
+
+The final package passed 333 PHP assertions, six lifecycle tests and 34 browser
+check groups plus the HTTP MCP workflow. Evidence includes
+`tests/final-summary.json`, ten browser-suite logs, screenshots, Plugin Check
+details/delta and the PHP compatibility report in the candidate directory.
+The three disposable databases and installations created for this verification
+were removed. The dedicated port 8152 listener is stopped; shared MySQL and
+existing sites remain unchanged.
+
+Implementation commit: `e4843357de6a5447e49539e8a11db3fd8b24f0db`.
+The committed archive matches all 135 tested package files byte for byte.
+At this checkpoint push/release is pending because the Mac is locked and
+GitHub Desktop/WordPress.org approval cannot be operated. The SVN working copy
+was updated and checked clean, but no SVN commit or GitHub publication occurred.

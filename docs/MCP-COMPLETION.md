@@ -1,7 +1,8 @@
 # MCP completion checklist
 
-Working branch: `feature/mcp-loop-writes`. No release is authorized while a
-release gate below is incomplete or failing.
+Working branch: `feature/mcp-loop-writes`. Do not release while implementation
+or pre-publication verification is incomplete or failing. Publication and public
+download verification are recorded after the corresponding release operations.
 
 ## Implementation
 
