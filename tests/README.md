@@ -1,5 +1,55 @@
 # Local regression tests
 
+## MCP Loop development
+
+`verify-mcp-loop.php` is destructive test code for a disposable local database.
+It creates/deletes fixtures, injects SQL failures, temporarily switches the CFS
+values table engine, and launches a second PHP writer. Never run on production.
+
+```bash
+ATSHIFT_CFS_DISPOSABLE=1 "$PHP_BINARY" "$WP_CLI_PATH" --path="$WP_PATH" eval-file tests/verify-mcp-loop.php
+```
+
+To check official Adapter exposure, install `fixtures/mcp-exposure.php` as a
+mu-plugin only in that disposable site, activate MCP Adapter, and run with
+`ATSHIFT_CFS_TEST_MCP=1`. Without that flag, the abilities remain private.
+`fixtures/editor-mode.php` is also required for UI tests.
+
+`run-mcp-local.cjs` accepts the usual WP/CLI/PHP/browser variables plus
+`ATSHIFT_CFS_DISPOSABLE=1` and `TEST_OUTPUT_DIR`. It requires a database named
+`fields_mcp_` followed by 14 digits and the dedicated `mcp_test_admin` account.
+The PHP suite requires the same database naming and dedicated account safeguards.
+`prepare-mcp-local.cjs` creates a new isolated database/site from `WP_CORE_SOURCE`
+(excluding its config/content), using `MYSQL_BINARY`, `WP_CLI_PATH`, and
+`PHP_BINARY`. Only the default themes and MCP Adapter are copied; the plugin under
+test is symlinked. It prints the new path/database. It never copies site credentials.
+Remove only that disposable database/directory after testing; leave shared MySQL
+and the source WordPress site running as they were.
+
+`run-mcp-php.cjs` runs both exposure policies, the typed/native suite, existing
+completion/publication/live-update suite, existing Box/URL/WYSIWYG regressions,
+syntax and diff checks, retaining logs in
+`TEST_OUTPUT_DIR`. The typed/native suite temporarily changes the taxonomy table
+engine and creates/deletes synthetic users, posts, terms and an image.
+The browser runner changes that disposable user's password, starts a loopback-only PHP server,
+checks Classic/Block UI, other field types, stale editor/native autosave rejection
+and repeated saves, then tests HTTP MCP with a
+temporary application password. The HTTP workflow covers field-scoped search,
+image upload, term creation, Loop insertion, draft save, publication, confirmed
+live update, permission revocation and anonymous denial. Settings enable/save/
+disable and the guide download are checked at desktop/mobile widths. The
+password is deleted and server stopped on
+exit. The selected port must be unused.
+For a focused rerun, `MCP_TEST_FILES=verify-mcp-editor.cjs` selects only the editor
+suite (both editors) plus HTTP MCP. This is not a replacement for the full run.
+
+The completion suite also injects a publication-hook mutation and a live SQL
+failure to verify rollback of post/custom values and cron cache. The HTTP fixture
+temporarily drafts other test groups so their unrelated required fields cannot
+affect publication, restoring them in cleanup. Never use these fixtures on a
+shared site. `mcp-translations.json` and `update-mcp-translations.php` maintain the
+reviewed new strings through WordPress POMO, followed by gettext format checks.
+
 Use a disposable WordPress installation with `WP_ENVIRONMENT_TYPE` set to `local`.
 These tests create, edit and delete fixture posts, field groups and media. Do not
 run them against production or a shared database containing important content.
@@ -83,3 +133,20 @@ The URL regression suite turns PHP warnings/deprecations into failures and
 creates a new post each time. The field UI smoke fixture also recreates its own
 posts/media on `reset`, so URL values saved by an earlier run cannot hide warnings
 that only occur for never-saved fields.
+# Release candidate verification
+
+`build-release.cjs` creates a fresh distribution ZIP and SHA-256 manifest in
+`RELEASE_OUTPUT_DIR`; it refuses to replace an already verified ZIP. Install that
+ZIP (not a source symlink) before running the PHP/browser suites and Plugin Check.
+Tests, development documents and hidden/editor-backup files are not distributed.
+
+`run-mcp-local.cjs` includes an authenticated HTTP workflow for media upload,
+term creation, nested row input, validation, draft saving, publication and live
+editing. `MCP_HTTP_ONLY=1` selects that workflow without the browser suites.
+It also verifies permission revocation and anonymous denial, and removes its
+temporary application password. Run state-changing suites and Plugin Check
+sequentially when they share an installation.
+
+`verify-pre-abilities.php` checks the ordinary settings page on a disposable
+WordPress version without Abilities/MCP Adapter. Use PHP supported by that core
+version; old WordPress may itself emit deprecations on newer PHP releases.

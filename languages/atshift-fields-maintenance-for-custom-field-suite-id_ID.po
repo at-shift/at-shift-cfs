@@ -1782,3 +1782,57 @@ msgstr "Pindahkan baris ke atas"
 #: ../includes/fields/loop.php
 msgid "Move row down"
 msgstr "Pindahkan baris ke bawah"
+
+msgid "Field structure and revision-checked field operations."
+msgstr "Struktur kolom dan operasi dengan pemeriksaan perubahan bersamaan."
+
+msgid "AI connection"
+msgstr "Koneksi AI"
+
+msgid "You do not have permission to change these settings."
+msgstr "Anda tidak memiliki izin untuk mengubah pengaturan ini."
+
+msgid "Fields could not be saved. Another edit may have changed them. Keep a copy of your changes and reload before saving."
+msgstr "Kolom tidak dapat disimpan. Penyuntingan lain mungkin telah mengubahnya. Simpan salinan perubahan Anda dan muat ulang halaman sebelum menyimpan."
+
+msgid "Fields are being saved in another request. Please retry."
+msgstr "Kolom sedang disimpan oleh permintaan lain. Silakan coba lagi."
+
+msgid "Fields changed since they were loaded. Reload before saving."
+msgstr "Kolom telah berubah sejak dimuat. Muat ulang halaman sebelum menyimpan."
+
+msgid "Use WordPress 6.9 or later and activate the official MCP Adapter before connecting your AI. All access is off by default and respects the connected account and applicable Fields groups."
+msgstr "Gunakan WordPress 6.9 atau yang lebih baru dan aktifkan MCP Adapter resmi sebelum menghubungkan AI. Semua akses dinonaktifkan secara bawaan dan mengikuti izin akun yang terhubung serta grup Fields yang berlaku."
+
+msgid "The Abilities API or MCP Adapter is unavailable. Ordinary Fields editing is unaffected."
+msgstr "Abilities API atau MCP Adapter tidak tersedia. Penyuntingan Fields biasa tidak terpengaruh."
+
+msgid "Enable field reading and validation"
+msgstr "Aktifkan pembacaan dan validasi kolom"
+
+msgid "Allow saving draft fields and Loop rows"
+msgstr "Izinkan penyimpanan kolom dan baris Loop dalam draf"
+
+msgid "Allow file uploads for configured media fields"
+msgstr "Izinkan unggahan berkas untuk kolom media yang dikonfigurasi"
+
+msgid "Allow term creation for configured taxonomy fields"
+msgstr "Izinkan pembuatan istilah untuk kolom taksonomi yang dikonfigurasi"
+
+msgid "Allow explicit publication through a configured Save / Publish field"
+msgstr "Izinkan penerbitan eksplisit melalui kolom Simpan / Terbitkan yang dikonfigurasi"
+
+msgid "Allow confirmed updates to published, private and scheduled articles"
+msgstr "Izinkan perubahan yang dikonfirmasi pada artikel terbit, privat, dan terjadwal"
+
+msgid "Connect your AI"
+msgstr "Hubungkan AI Anda"
+
+msgid "Use HTTPS and a dedicated WordPress account with only the permissions needed. Create an application password in that account profile and enter it only in the AI client connection settings, never in a chat. The default Adapter uses HTTP Basic authentication, not a Bearer key or OAuth."
+msgstr "Gunakan HTTPS dan akun WordPress khusus dengan izin yang diperlukan saja. Buat kata sandi aplikasi di profil akun tersebut dan masukkan hanya ke pengaturan koneksi klien AI, jangan pernah ke percakapan. Adapter bawaan menggunakan autentikasi HTTP Basic, bukan kunci Bearer atau OAuth."
+
+msgid "Profile and application passwords"
+msgstr "Profil dan kata sandi aplikasi"
+
+msgid "Download AI guide"
+msgstr "Unduh panduan AI"

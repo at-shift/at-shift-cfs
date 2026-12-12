@@ -303,6 +303,32 @@ class Atshift_CFS_api
     ================================================================
     */
     public function save_fields( $field_data = [], $post_data = [], $options = [] ) {
+        $post_id = isset( $post_data['ID'] ) ? (int) $post_data['ID'] : 0;
+        if ( $post_id < 1 ) {
+            return $this->save_fields_unlocked( $field_data, $post_data, $options );
+        }
+        $lock = Atshift_CFS_Write_Guard::acquire( $post_id );
+        if ( is_wp_error( $lock ) ) {
+            return $lock;
+        }
+        try {
+            if ( isset( $options['expected_revision'] ) || isset( $options['expected_field_revision'] ) || isset( $options['expected_native_revision'] ) ) {
+                $snapshot = Atshift_CFS_Write_Guard::snapshot( $post_id );
+                foreach ( [ 'revision', 'field_revision', 'native_revision' ] as $key ) {
+                    if ( isset( $options[ 'expected_' . $key ] ) && ( ! is_string( $options[ 'expected_' . $key ] ) || ! hash_equals( $snapshot[ $key ], $options[ 'expected_' . $key ] ) ) ) {
+                        return Atshift_CFS_Write_Guard::conflict();
+                    }
+                }
+            }
+            return $this->save_fields_unlocked( $field_data, $post_data, $options );
+        }
+        finally {
+            Atshift_CFS_Write_Guard::release( $lock );
+        }
+    }
+
+
+    private function save_fields_unlocked( $field_data, $post_data, $options ) {
         global $wpdb;
 
         $defaults = [

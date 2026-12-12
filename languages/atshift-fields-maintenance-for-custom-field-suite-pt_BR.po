@@ -13,8 +13,7 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Poedit 1.8.8\n"
 "X-Poedit-SourceCharset: UTF-8\n"
-"X-Poedit-KeywordsList: "
-"__;_e;_n:1,2;__ngettext_noop:1,2;_n_noop:1,2;_nx:1,2;_nx_noop:1,2;_x:1,2c;_ex:1,2c;_nx:4c,1,2;_nx_noop:4c,1,2;esc_attr__;esc_attr_e;esc_attr_x:1,2c;esc_html__;esc_html_e;esc_html_x:1,2c\n"
+"X-Poedit-KeywordsList: __;_e;_n:1,2;__ngettext_noop:1,2;_n_noop:1,2;_nx:1,2;_nx_noop:1,2;_x:1,2c;_ex:1,2c;_nx:4c,1,2;_nx_noop:4c,1,2;esc_attr__;esc_attr_e;esc_attr_x:1,2c;esc_html__;esc_html_e;esc_html_x:1,2c\n"
 "X-Textdomain-Support: yes\n"
 "X-Poedit-Basepath: .\n"
 "X-Poedit-SearchPath-0: ..\n"
@@ -59,11 +58,8 @@ msgstr ""
 
 #: ../templates/admin_head.php:50
 #, fuzzy
-msgid ""
-"Tabs and conditional groups cannot be placed inside a Conditional Group."
-msgstr ""
-"Abas, loops e grupos horizontais nao podem ser colocados dentro de um grupo "
-"horizontal."
+msgid "Tabs and conditional groups cannot be placed inside a Conditional Group."
+msgstr "Abas, loops e grupos horizontais nao podem ser colocados dentro de um grupo horizontal."
 
 #  @ cfs
 #: ../includes/field.php:16 ../includes/fields/text.php:8
@@ -216,12 +212,8 @@ msgstr "Adicionar Linha"
 msgid "Limits"
 msgstr "Limites"
 
-msgid ""
-"Minimum sets the fewest terms that can be selected. Maximum sets the most "
-"terms that can be selected."
-msgstr ""
-"Mínimo define a menor quantidade de termos que pode ser selecionada. Máximo "
-"define a maior quantidade de termos que pode ser selecionada."
+msgid "Minimum sets the fewest terms that can be selected. Maximum sets the most terms that can be selected."
+msgstr "Mínimo define a menor quantidade de termos que pode ser selecionada. Máximo define a maior quantidade de termos que pode ser selecionada."
 
 #  @ cfs
 #: ../includes/fields/relationship.php:8
@@ -502,12 +494,8 @@ msgstr "Nome"
 
 #  @ cfs
 #: ../templates/field_html.php:42
-msgid ""
-"The field name is passed into get() to retrieve values. Use only lowercase "
-"letters, numbers, and underscores."
-msgstr ""
-"O nome do campo é passado em get() para obter os valores. Use somente letras "
-"minúsculas, números e underscores (_)."
+msgid "The field name is passed into get() to retrieve values. Use only lowercase letters, numbers, and underscores."
+msgstr "O nome do campo é passado em get() para obter os valores. Use somente letras minúsculas, números e underscores (_)."
 
 #  @ cfs
 #: ../templates/field_html.php:49
@@ -568,8 +556,7 @@ msgstr "Lateral"
 #: ../templates/meta_box_extras.php:287
 #, fuzzy
 msgid "Controls where this field group appears on the edit screen."
-msgstr ""
-"Este grupo de campos pode corresponder a qualquer tela editavel de posts."
+msgstr "Este grupo de campos pode corresponder a qualquer tela editavel de posts."
 
 #  @ cfs
 #: ../templates/meta_box_extras.php:293
@@ -578,9 +565,7 @@ msgid "Native Editor Display Settings"
 msgstr "Configuração de Visualização"
 
 #: ../templates/meta_box_extras.php:298
-msgid ""
-"These settings hide native WordPress editor sections for matching posts, "
-"regardless of where this field group is displayed."
+msgid "These settings hide native WordPress editor sections for matching posts, regardless of where this field group is displayed."
 msgstr ""
 
 #  @ cfs
@@ -622,12 +607,8 @@ msgstr ""
 #  msgid "Debug information"
 #  msgstr "Información de depuración"
 #: ../templates/meta_box_extras.php:64
-msgid ""
-"Hide the content editor (also hides the Gutenberg / block editor for "
-"matching posts)"
-msgstr ""
-"Ocultar o editor de conteúdo (também oculta o Gutenberg / editor de blocos "
-"nos posts correspondentes)"
+msgid "Hide the content editor (also hides the Gutenberg / block editor for matching posts)"
+msgstr "Ocultar o editor de conteúdo (também oculta o Gutenberg / editor de blocos nos posts correspondentes)"
 
 #: ../templates/meta_box_extras.php:78
 msgid "Hide page attributes"
@@ -638,9 +619,7 @@ msgid "Force the post edit screen layout to 1 column"
 msgstr ""
 
 #: ../templates/meta_box_extras.php:309
-msgid ""
-"Third-party side meta boxes are not hidden; in the 1-column layout, they "
-"appear below the main editor area."
+msgid "Third-party side meta boxes are not hidden; in the 1-column layout, they appear below the main editor area."
 msgstr ""
 
 #: ../templates/meta_box_extras.php:93
@@ -822,12 +801,8 @@ msgid "Export"
 msgstr "Exportar"
 
 #: ../templates/page_tools.php:96
-msgid ""
-"Select the field groups you want to export, press the button, then save the "
-"displayed code. You can select multiple items."
-msgstr ""
-"Selecione os grupos de campos que deseja exportar, pressione o botão e salve "
-"o código exibido. É possível selecionar vários itens."
+msgid "Select the field groups you want to export, press the button, then save the displayed code. You can select multiple items."
+msgstr "Selecione os grupos de campos que deseja exportar, pressione o botão e salve o código exibido. É possível selecionar vários itens."
 
 #: ../templates/page_tools.php:112
 msgid "Export Code"
@@ -839,12 +814,8 @@ msgid "Import"
 msgstr "Importar"
 
 #: ../templates/page_tools.php:122
-msgid ""
-"Paste the exported field group code into the input field below, then press "
-"the button."
-msgstr ""
-"Cole o código do grupo de campos exportado no campo de entrada abaixo e "
-"pressione o botão."
+msgid "Paste the exported field group code into the input field below, then press the button."
+msgstr "Cole o código do grupo de campos exportado no campo de entrada abaixo e pressione o botão."
 
 #: ../templates/page_tools.php:125
 msgid "Import Code"
@@ -867,14 +838,11 @@ msgstr "Redefinir e desativar."
 #  @ cfs
 #: ../templates/page_tools.php:123
 msgid "This will delete all at-shift CFS data and deactivate the plugin."
-msgstr ""
-"Isso excluirá completamente todos os dados do at-shift CFS e desativará e "
-"redefinirá o plugin."
+msgstr "Isso excluirá completamente todos os dados do at-shift CFS e desativará e redefinirá o plugin."
 
 #: ../templates/page_tools.php:24
 msgid "This will delete all at-shift CFS data. Are you sure?"
-msgstr ""
-"Isso excluirá completamente todos os dados do at-shift CFS. Tem certeza?"
+msgstr "Isso excluirá completamente todos os dados do at-shift CFS. Tem certeza?"
 
 #  @ cfs
 #: ../templates/page_tools.php:124
@@ -913,12 +881,8 @@ msgstr "Botão de opção"
 msgid "Select2"
 msgstr "Select2"
 
-msgid ""
-"Displays the select field with Select2. This makes long choice lists easier "
-"to search and select on edit screens."
-msgstr ""
-"Exibe o campo de seleção com Select2. Isso facilita pesquisar e selecionar "
-"em listas longas de opções nas telas de edição."
+msgid "Displays the select field with Select2. This makes long choice lists easier to search and select on edit screens."
+msgstr "Exibe o campo de seleção com Select2. Isso facilita pesquisar e selecionar em listas longas de opções nas telas de edição."
 
 #: ../includes/fields/select.php:142
 msgid "Render this field with Select2"
@@ -941,12 +905,8 @@ msgid "Limit terms to the following taxonomies"
 msgstr "Limitar termos às seguintes taxonomias"
 
 #: ../includes/form.php:247
-msgid ""
-"One (or more) of your fields had validation errors. More information is "
-"available below."
-msgstr ""
-"Um ou mais campos tiveram erros de validação. Mais informações estão "
-"disponíveis abaixo."
+msgid "One (or more) of your fields had validation errors. More information is available below."
+msgstr "Um ou mais campos tiveram erros de validação. Mais informações estão disponíveis abaixo."
 
 #: ../includes/form.php:444
 msgid "Toggle row visibility"
@@ -980,13 +940,8 @@ msgstr "Number"
 msgid "Number Settings"
 msgstr "Number Settings"
 
-msgid ""
-"Minimum sets the lowest allowed value. Maximum sets the highest allowed "
-"value. Step sets the allowed interval between values, such as 1, 0.1, or 5."
-msgstr ""
-"O mínimo define o menor valor permitido. O máximo define o maior valor "
-"permitido. O intervalo define a distância permitida entre valores, como 1, "
-"0.1 ou 5."
+msgid "Minimum sets the lowest allowed value. Maximum sets the highest allowed value. Step sets the allowed interval between values, such as 1, 0.1, or 5."
+msgstr "O mínimo define o menor valor permitido. O máximo define o maior valor permitido. O intervalo define a distância permitida entre valores, como 1, 0.1 ou 5."
 
 msgid "Minimum"
 msgstr "Mínimo"
@@ -1092,16 +1047,11 @@ msgstr "Você não tem permissão para alterar o título nativo."
 msgid "Allowed User Role Groups"
 msgstr "Grupos de funções de usuário permitidos"
 
-msgid ""
-"Select the roles that can change the native title. Leave blank to allow any "
-"user role that can edit the post."
-msgstr ""
-"Selecione as funções que podem alterar o título nativo. Deixe em branco para "
-"permitir qualquer função de usuário que possa editar o post."
+msgid "Select the roles that can change the native title. Leave blank to allow any user role that can edit the post."
+msgstr "Selecione as funções que podem alterar o título nativo. Deixe em branco para permitir qualquer função de usuário que possa editar o post."
 
 msgid "Leave blank to allow any role that can edit this post"
-msgstr ""
-"Deixe em branco para permitir qualquer função que possa editar este post"
+msgstr "Deixe em branco para permitir qualquer função que possa editar este post"
 
 msgid "Post Categories"
 msgstr "Categorias do post"
@@ -1134,8 +1084,7 @@ msgid "Category Selection"
 msgstr "Selecao de categorias"
 
 msgid "Selecting a parent also selects all child categories"
-msgstr ""
-"Selecionar uma categoria mae tambem seleciona todas as categorias filhas"
+msgstr "Selecionar uma categoria mae tambem seleciona todas as categorias filhas"
 
 msgid "Selecting a child also selects its parent categories"
 msgstr "Selecionar uma categoria filha tambem seleciona suas categorias maes"
@@ -1143,30 +1092,17 @@ msgstr "Selecionar uma categoria filha tambem seleciona suas categorias maes"
 msgid "CFS placement warning:"
 msgstr "Aviso de posicionamento do CFS:"
 
-msgid ""
-"This field group has no placement rules. It will appear on all editable post "
-"screens, so set a Post Type or another placement rule unless that is "
-"intentional."
-msgstr ""
-"Este grupo de campos nao tem regras de posicionamento. Ele pode corresponder "
-"a qualquer tela editavel de posts, portanto defina um tipo de post ou outra "
-"regra de posicionamento, a menos que isso seja intencional."
+msgid "This field group has no placement rules. It will appear on all editable post screens, so set a Post Type or another placement rule unless that is intentional."
+msgstr "Este grupo de campos nao tem regras de posicionamento. Ele pode corresponder a qualquer tela editavel de posts, portanto defina um tipo de post ou outra regra de posicionamento, a menos que isso seja intencional."
 
-msgid ""
-"Saved, but this field group has no placement rules. It will appear on all "
-"editable post screens, so set a Post Type or another placement rule unless "
-"that is intentional."
-msgstr ""
-"Salvo, mas este grupo de campos nao tem regras de posicionamento. Ele pode "
-"corresponder a qualquer tela editavel de posts, portanto defina um tipo de "
-"post ou outra regra de posicionamento, a menos que isso seja intencional."
+msgid "Saved, but this field group has no placement rules. It will appear on all editable post screens, so set a Post Type or another placement rule unless that is intentional."
+msgstr "Salvo, mas este grupo de campos nao tem regras de posicionamento. Ele pode corresponder a qualquer tela editavel de posts, portanto defina um tipo de post ou outra regra de posicionamento, a menos que isso seja intencional."
 
 msgid "No placement rules"
 msgstr "Sem regras de posicionamento"
 
 msgid "This field group will appear on all editable post screens."
-msgstr ""
-"Este grupo de campos pode corresponder a qualquer tela editavel de posts."
+msgstr "Este grupo de campos pode corresponder a qualquer tela editavel de posts."
 
 msgid "A newer version %s is available on GitHub."
 msgstr "Uma versão mais recente %s está disponível no GitHub."
@@ -1200,12 +1136,8 @@ msgstr ""
 msgid "Add fields to each empty condition."
 msgstr ""
 
-msgid ""
-"Tabs, loops, and horizontal groups cannot be placed inside a horizontal "
-"group."
-msgstr ""
-"Abas, loops e grupos horizontais nao podem ser colocados dentro de um grupo "
-"horizontal."
+msgid "Tabs, loops, and horizontal groups cannot be placed inside a horizontal group."
+msgstr "Abas, loops e grupos horizontais nao podem ser colocados dentro de um grupo horizontal."
 
 msgid "Code View"
 msgstr "Visualizacao de codigo"
@@ -1213,15 +1145,8 @@ msgstr "Visualizacao de codigo"
 msgid "Shortcode"
 msgstr "Shortcode"
 
-msgid ""
-"A meta box is a settings or input box added to the WordPress post edit "
-"screen by a third-party plugin. This field is only for repositioning and "
-"moving a third-party meta box into an atshift Fields field group."
-msgstr ""
-"Um metabox e uma caixa de configuracoes ou entrada adicionada a tela de "
-"edicao de posts do WordPress por um plugin de terceiros. Este campo serve "
-"apenas para reposicionar e mover um metabox de terceiros para dentro de um "
-"grupo de campos do atshift Fields."
+msgid "A meta box is a settings or input box added to the WordPress post edit screen by a third-party plugin. This field is only for repositioning and moving a third-party meta box into an atshift Fields field group."
+msgstr "Um metabox e uma caixa de configuracoes ou entrada adicionada a tela de edicao de posts do WordPress por um plugin de terceiros. Este campo serve apenas para reposicionar e mover um metabox de terceiros para dentro de um grupo de campos do atshift Fields."
 
 msgid "Classic Meta Box Placement"
 msgstr "Posicionamento de metabox classico"
@@ -1241,21 +1166,11 @@ msgstr "Este metabox ja esta posicionado em outro espaco."
 msgid "Meta Box ID"
 msgstr "ID do metabox"
 
-msgid ""
-"Detect a classic third-party meta box from the post types selected in "
-"Placement Rules, or enter its HTML source id manually. The original plugin "
-"keeps handling saving."
-msgstr ""
-"Detecte um metabox classico de terceiros a partir dos tipos de post "
-"selecionados nas regras de posicionamento, ou informe manualmente o id do "
-"codigo-fonte HTML. O plugin original continua cuidando do salvamento."
+msgid "Detect a classic third-party meta box from the post types selected in Placement Rules, or enter its HTML source id manually. The original plugin keeps handling saving."
+msgstr "Detecte um metabox classico de terceiros a partir dos tipos de post selecionados nas regras de posicionamento, ou informe manualmente o id do codigo-fonte HTML. O plugin original continua cuidando do salvamento."
 
-msgid ""
-"Classic meta boxes rendered in the edit screen can be moved. Block Editor-"
-"only panels are not supported."
-msgstr ""
-"Metaboxes classicos renderizados na tela de edicao podem ser movidos. "
-"Paineis exclusivos do editor de blocos nao sao suportados."
+msgid "Classic meta boxes rendered in the edit screen can be moved. Block Editor-only panels are not supported."
+msgstr "Metaboxes classicos renderizados na tela de edicao podem ser movidos. Paineis exclusivos do editor de blocos nao sao suportados."
 
 msgid "Display Width"
 msgstr "Largura de exibicao"
@@ -1282,8 +1197,7 @@ msgid "Detected Meta Boxes"
 msgstr "Metaboxes detectados"
 
 msgid "Select at least one post type in Placement Rules first."
-msgstr ""
-"Selecione primeiro pelo menos um tipo de post nas regras de posicionamento."
+msgstr "Selecione primeiro pelo menos um tipo de post nas regras de posicionamento."
 
 msgid "Detecting meta boxes..."
 msgstr "Detectando metaboxes..."
@@ -1322,13 +1236,8 @@ msgstr "Copiado"
 msgid "Language"
 msgstr "Idioma"
 
-msgid ""
-"This plugin is a maintained and extended version of Custom Field Suite that "
-"adds more effective and flexible input fields to WordPress edit screens."
-msgstr ""
-"Este plugin é uma versão de manutenção e estendida do Custom Field Suite que "
-"adiciona campos de entrada mais eficazes e flexíveis às telas de edição do "
-"WordPress."
+msgid "This plugin is a maintained and extended version of Custom Field Suite that adds more effective and flexible input fields to WordPress edit screens."
+msgstr "Este plugin é uma versão de manutenção e estendida do Custom Field Suite que adiciona campos de entrada mais eficazes e flexíveis às telas de edição do WordPress."
 
 msgid "Accordion Group"
 msgstr "Grupo sanfonado"
@@ -1375,18 +1284,12 @@ msgid "Open by default"
 msgstr ""
 
 #, fuzzy
-msgid ""
-"Tabs, loops, accordions, conditional groups, and horizontal groups cannot be "
-"placed inside a horizontal group."
-msgstr ""
-"Abas, loops e grupos horizontais nao podem ser colocados dentro de um grupo "
-"horizontal."
+msgid "Tabs, loops, accordions, conditional groups, and horizontal groups cannot be placed inside a horizontal group."
+msgstr "Abas, loops e grupos horizontais nao podem ser colocados dentro de um grupo horizontal."
 
 #, fuzzy
 msgid "Tabs cannot be placed inside an accordion."
-msgstr ""
-"Abas, loops e grupos horizontais nao podem ser colocados dentro de um grupo "
-"horizontal."
+msgstr "Abas, loops e grupos horizontais nao podem ser colocados dentro de um grupo horizontal."
 
 #, fuzzy
 msgid "Please enter a value"
@@ -1468,8 +1371,7 @@ msgstr "Condição"
 msgid "This field name is duplicated. Use a unique field name."
 msgstr ""
 
-msgid ""
-"Duplicate field names found: %s. Field names must be unique before saving."
+msgid "Duplicate field names found: %s. Field names must be unique before saving."
 msgstr ""
 
 msgid "Move here"
@@ -1494,12 +1396,8 @@ msgstr "Categoria padrao"
 msgid "Category Source"
 msgstr "Origem da categoria"
 
-msgid ""
-"Choose the standard category or a registered Shared Taxonomy to show and "
-"save with this field."
-msgstr ""
-"Escolha a categoria padrao ou uma Shared Taxonomy registrada para mostrar e "
-"salvar com este campo."
+msgid "Choose the standard category or a registered Shared Taxonomy to show and save with this field."
+msgstr "Escolha a categoria padrao ou uma Shared Taxonomy registrada para mostrar e salvar com este campo."
 
 msgid "Photo Gallery"
 msgstr "Galeria de fotos"
@@ -1528,14 +1426,8 @@ msgstr "HTML da galeria"
 msgid "Gallery Display"
 msgstr "Exibicao da galeria"
 
-msgid ""
-"Used when the return value is Gallery HTML. Columns sets the number of "
-"columns in the generated gallery HTML. Image file links include modal-"
-"friendly data attributes."
-msgstr ""
-"Usado quando o valor de retorno é Gallery HTML. Colunas define o número de "
-"colunas no HTML de galeria gerado. Links para arquivos de imagem incluem "
-"atributos de dados úteis para modais."
+msgid "Used when the return value is Gallery HTML. Columns sets the number of columns in the generated gallery HTML. Image file links include modal-friendly data attributes."
+msgstr "Usado quando o valor de retorno é Gallery HTML. Colunas define o número de colunas no HTML de galeria gerado. Links para arquivos de imagem incluem atributos de dados úteis para modais."
 
 msgid "CSS class"
 msgstr "Classe CSS"
@@ -1555,14 +1447,8 @@ msgstr "Selecionar imagens da galeria"
 msgid "After input"
 msgstr "Após o campo"
 
-msgid ""
-"Shown after the input on edit screens. Use this for short units or "
-"separators such as kg, %, or ~. This text is not included in saved values or "
-"front-end output."
-msgstr ""
-"Exibido após o campo nas telas de edição. Use para unidades ou separadores "
-"curtos, como kg, %, ou ~. Este texto não é incluído nos valores salvos nem "
-"na saída do front-end."
+msgid "Shown after the input on edit screens. Use this for short units or separators such as kg, %, or ~. This text is not included in saved values or front-end output."
+msgstr "Exibido após o campo nas telas de edição. Use para unidades ou separadores curtos, como kg, %, ou ~. Este texto não é incluído nos valores salvos nem na saída do front-end."
 
 #: ../includes/fields/gallery.php:88
 msgid "Image Size"
@@ -1589,37 +1475,20 @@ msgid "Full Size"
 msgstr "Tamanho completo"
 
 #: ../includes/fields/gallery.php:142
-msgid ""
-"Minimum sets the fewest images that can be selected. Maximum sets the most "
-"images that can be selected."
-msgstr ""
-"Mínimo define a menor quantidade de imagens que pode ser selecionada. Máximo "
-"define a maior quantidade de imagens que pode ser selecionada."
+msgid "Minimum sets the fewest images that can be selected. Maximum sets the most images that can be selected."
+msgstr "Mínimo define a menor quantidade de imagens que pode ser selecionada. Máximo define a maior quantidade de imagens que pode ser selecionada."
 
 #: ../includes/fields/loop.php:93
-msgid ""
-"Minimum sets the fewest rows that can be added. Maximum sets the most rows "
-"that can be added."
-msgstr ""
-"Mínimo define a menor quantidade de linhas que pode ser adicionada. Máximo "
-"define a maior quantidade de linhas que pode ser adicionada."
+msgid "Minimum sets the fewest rows that can be added. Maximum sets the most rows that can be added."
+msgstr "Mínimo define a menor quantidade de linhas que pode ser adicionada. Máximo define a maior quantidade de linhas que pode ser adicionada."
 
 #: ../includes/fields/relationship.php:125
-msgid ""
-"Minimum sets the fewest related items that can be selected. Maximum sets the "
-"most related items that can be selected."
-msgstr ""
-"Mínimo define a menor quantidade de itens relacionados que pode ser "
-"selecionada. Máximo define a maior quantidade de itens relacionados que pode "
-"ser selecionada."
+msgid "Minimum sets the fewest related items that can be selected. Maximum sets the most related items that can be selected."
+msgstr "Mínimo define a menor quantidade de itens relacionados que pode ser selecionada. Máximo define a maior quantidade de itens relacionados que pode ser selecionada."
 
 #: ../includes/fields/user.php:74
-msgid ""
-"Minimum sets the fewest users that can be selected. Maximum sets the most "
-"users that can be selected."
-msgstr ""
-"Mínimo define a menor quantidade de usuários que pode ser selecionada. "
-"Máximo define a maior quantidade de usuários que pode ser selecionada."
+msgid "Minimum sets the fewest users that can be selected. Maximum sets the most users that can be selected."
+msgstr "Mínimo define a menor quantidade de usuários que pode ser selecionada. Máximo define a maior quantidade de usuários que pode ser selecionada."
 
 #: ../includes/fields/true_false.php:37
 msgid "Checkbox Label"
@@ -1635,8 +1504,7 @@ msgstr "Salvar / Publicar (nativo)"
 
 #: includes/fields/post_publish.php
 msgid "You do not have permission to change save / publish settings."
-msgstr ""
-"Você não tem permissão para alterar as configurações de salvar / publicar."
+msgstr "Você não tem permissão para alterar as configurações de salvar / publicar."
 
 #: includes/fields/post_publish.php
 msgid "Status"
@@ -1731,12 +1599,8 @@ msgid "Save / Publish Settings"
 msgstr "Configurações de salvar / publicar"
 
 #: includes/fields/post_publish.php
-msgid ""
-"Choose which native WordPress save and publish controls are shown in this "
-"field."
-msgstr ""
-"Escolha quais controles nativos do WordPress para salvar e publicar serão "
-"exibidos neste campo."
+msgid "Choose which native WordPress save and publish controls are shown in this field."
+msgstr "Escolha quais controles nativos do WordPress para salvar e publicar serão exibidos neste campo."
 
 #: includes/fields/post_publish.php
 msgid "Allow status changes"
@@ -1783,18 +1647,12 @@ msgid "Allowed Trash Roles"
 msgstr "Funcoes permitidas para a lixeira"
 
 #: includes/fields/post_publish.php
-msgid ""
-"Select the roles that can move posts to trash from this field. Leave blank "
-"to allow any user role that can delete the post."
-msgstr ""
-"Selecione as funcoes que podem mover posts para a lixeira a partir deste "
-"campo. Deixe em branco para permitir qualquer funcao de usuario que possa "
-"excluir o post."
+msgid "Select the roles that can move posts to trash from this field. Leave blank to allow any user role that can delete the post."
+msgstr "Selecione as funcoes que podem mover posts para a lixeira a partir deste campo. Deixe em branco para permitir qualquer funcao de usuario que possa excluir o post."
 
 #: includes/fields/post_publish.php
 msgid "Leave blank to allow any role that can delete this post"
-msgstr ""
-"Deixe em branco para permitir qualquer funcao que possa excluir este post"
+msgstr "Deixe em branco para permitir qualquer funcao que possa excluir este post"
 
 #: includes/fields/post_publish.php
 msgid "Move to Trash"
@@ -1825,12 +1683,8 @@ msgid "Content Editor"
 msgstr "Editor de conteúdo"
 
 #: includes/fields/post_content.php
-msgid ""
-"Choose how editors edit the native WordPress content. This field saves to "
-"post_content and does not use the Gutenberg / block editor."
-msgstr ""
-"Escolha como os editores editam o conteúdo nativo do WordPress. Este campo "
-"salva em post_content e não usa Gutenberg / o editor de blocos."
+msgid "Choose how editors edit the native WordPress content. This field saves to post_content and does not use the Gutenberg / block editor."
+msgstr "Escolha como os editores editam o conteúdo nativo do WordPress. Este campo salva em post_content e não usa Gutenberg / o editor de blocos."
 
 #: includes/fields/post_content.php
 msgid "Visual editor"
@@ -1893,11 +1747,7 @@ msgid "Change to Publish or Schedule"
 msgstr "Alterar para publicar ou agendar"
 
 #: templates/admin_head.php
-msgid ""
-"The number of input fields is large, and some field group settings may not "
-"be saved. PHP max_input_vars is commonly 1000 by default. Reduce the number "
-"of fields or increase max_input_vars in php.ini, .user.ini, .htaccess, or "
-"your server settings."
+msgid "The number of input fields is large, and some field group settings may not be saved. PHP max_input_vars is commonly 1000 by default. Reduce the number of fields or increase max_input_vars in php.ini, .user.ini, .htaccess, or your server settings."
 msgstr ""
 
 #: templates/admin_head.php
@@ -1910,12 +1760,7 @@ msgid "Hide revisions"
 msgstr ""
 
 #: includes/init.php
-msgid ""
-"The field group form exceeded the server input limit, so field settings were "
-"not saved to avoid data loss. PHP max_input_vars is commonly 1000 by "
-"default. Placement Rules and Extras were saved only if they reached the "
-"server. Reduce the number of fields or increase max_input_vars in "
-"php.ini, .user.ini, .htaccess, or your server settings."
+msgid "The field group form exceeded the server input limit, so field settings were not saved to avoid data loss. PHP max_input_vars is commonly 1000 by default. Placement Rules and Extras were saved only if they reached the server. Reduce the number of fields or increase max_input_vars in php.ini, .user.ini, .htaccess, or your server settings."
 msgstr ""
 
 #: includes/init.php
@@ -1954,8 +1799,7 @@ msgid "Show + Add category"
 msgstr "Categoria padrao"
 
 #: includes/fields/wp_category.php
-msgid ""
-"Users must also have permission to create terms for the selected taxonomy."
+msgid "Users must also have permission to create terms for the selected taxonomy."
 msgstr ""
 
 #: includes/fields/wp_category.php
@@ -1965,19 +1809,13 @@ msgstr "Funcoes permitidas para a lixeira"
 
 #: includes/fields/wp_category.php
 #, fuzzy
-msgid ""
-"Select the roles that can add categories from this field. Leave blank to "
-"allow any role that can create terms for this taxonomy."
-msgstr ""
-"Selecione as funcoes que podem mover posts para a lixeira a partir deste "
-"campo. Deixe em branco para permitir qualquer funcao de usuario que possa "
-"excluir o post."
+msgid "Select the roles that can add categories from this field. Leave blank to allow any role that can create terms for this taxonomy."
+msgstr "Selecione as funcoes que podem mover posts para a lixeira a partir deste campo. Deixe em branco para permitir qualquer funcao de usuario que possa excluir o post."
 
 #: includes/fields/wp_category.php
 #, fuzzy
 msgid "Leave blank to allow any role that can create categories"
-msgstr ""
-"Deixe em branco para permitir qualquer funcao que possa excluir este post"
+msgstr "Deixe em branco para permitir qualquer funcao que possa excluir este post"
 
 #: includes/fields/wp_category.php
 msgid "Adding category..."
@@ -2003,13 +1841,11 @@ msgid "You do not have permission to add categories."
 msgstr "Você não tem permissão para alterar o título nativo."
 
 #  @ cfs
-#~ msgid "Position"
-#~ msgstr "Posição"
-
+#  msgid "Position"
+#  msgstr "Posição"
 #  @ cfs
-#~ msgid "Hide the content editor"
-#~ msgstr "Ocultar o editor de conteúdo"
-
+#  msgid "Hide the content editor"
+#  msgstr "Ocultar o editor de conteúdo"
 #: ../includes/fields/loop.php
 msgid "Move row up"
 msgstr "Mover linha para cima"
@@ -2017,3 +1853,57 @@ msgstr "Mover linha para cima"
 #: ../includes/fields/loop.php
 msgid "Move row down"
 msgstr "Mover linha para baixo"
+
+msgid "Field structure and revision-checked field operations."
+msgstr "Estrutura dos campos e operações com verificação de alterações simultâneas."
+
+msgid "AI connection"
+msgstr "Conexão com IA"
+
+msgid "You do not have permission to change these settings."
+msgstr "Você não tem permissão para alterar estas configurações."
+
+msgid "Fields could not be saved. Another edit may have changed them. Keep a copy of your changes and reload before saving."
+msgstr "Não foi possível salvar os campos. Outra edição pode tê-los alterado. Guarde uma cópia das suas alterações e recarregue a página antes de salvar."
+
+msgid "Fields are being saved in another request. Please retry."
+msgstr "Os campos estão sendo salvos por outra solicitação. Tente novamente."
+
+msgid "Fields changed since they were loaded. Reload before saving."
+msgstr "Os campos foram alterados desde o carregamento. Recarregue a página antes de salvar."
+
+msgid "Use WordPress 6.9 or later and activate the official MCP Adapter before connecting your AI. All access is off by default and respects the connected account and applicable Fields groups."
+msgstr "Use o WordPress 6.9 ou mais recente e ative o MCP Adapter oficial antes de conectar sua IA. Todo acesso fica desativado por padrão e respeita as permissões da conta conectada e os grupos Fields aplicáveis."
+
+msgid "The Abilities API or MCP Adapter is unavailable. Ordinary Fields editing is unaffected."
+msgstr "A Abilities API ou o MCP Adapter não está disponível. A edição normal com o Fields não é afetada."
+
+msgid "Enable field reading and validation"
+msgstr "Ativar leitura e validação dos campos"
+
+msgid "Allow saving draft fields and Loop rows"
+msgstr "Permitir salvar campos e linhas de Loop em rascunhos"
+
+msgid "Allow file uploads for configured media fields"
+msgstr "Permitir envio de arquivos para campos de mídia configurados"
+
+msgid "Allow term creation for configured taxonomy fields"
+msgstr "Permitir criação de termos para campos de taxonomia configurados"
+
+msgid "Allow explicit publication through a configured Save / Publish field"
+msgstr "Permitir publicação explícita por um campo Salvar / Publicar configurado"
+
+msgid "Allow confirmed updates to published, private and scheduled articles"
+msgstr "Permitir alterações confirmadas em artigos publicados, privados e agendados"
+
+msgid "Connect your AI"
+msgstr "Conecte sua IA"
+
+msgid "Use HTTPS and a dedicated WordPress account with only the permissions needed. Create an application password in that account profile and enter it only in the AI client connection settings, never in a chat. The default Adapter uses HTTP Basic authentication, not a Bearer key or OAuth."
+msgstr "Use HTTPS e uma conta WordPress dedicada, apenas com as permissões necessárias. Crie uma senha de aplicativo no perfil dessa conta e informe-a somente nas configurações de conexão do cliente de IA, nunca em uma conversa. O Adapter padrão usa autenticação HTTP Basic, não uma chave Bearer ou OAuth."
+
+msgid "Profile and application passwords"
+msgstr "Perfil e senhas de aplicativo"
+
+msgid "Download AI guide"
+msgstr "Baixar guia para IA"

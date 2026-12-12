@@ -1,1793 +1,2115 @@
+# Copyright (C) 2026 @shift
+# This file is distributed under the GPLv2.
 msgid ""
 msgstr ""
-"Project-Id-Version: at-shift CFS\n"
-"POT-Creation-Date: 2015-10-20 22:30-0400\n"
-"PO-Revision-Date: 2015-10-20 22:30-0400\n"
-"Last-Translator: Matt Gibbs <hello@facetwp.com>\n"
-"Language-Team: \n"
-"Language: en\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Poedit 1.8.5\n"
-"X-Poedit-KeywordsList: __;_e;esc_html__;esc_html_e;esc_attr__;esc_attr_e\n"
-"X-Poedit-Basepath: .\n"
-"X-Poedit-SearchPath-0: ..\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-12T11:36:37+00:00\n"
+"Project-Id-Version: atshift Fields (Maintenance for Custom Field Suite) 3.1.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/atshift-fields-touch-loop\n"
+"X-Domain: atshift-fields-maintenance-for-custom-field-suite\n"
+"X-Generator: WP-CLI 3.0.1\n"
 
-#: ../includes/fields/conditional.php:7
-msgid "Conditional Group"
+#. Plugin Name of the plugin
+#: cfs.php:7
+msgid "atshift Fields (Maintenance for Custom Field Suite)"
 msgstr ""
 
-#: ../templates/admin_head.php:63
-msgid "Unnamed condition"
+#. Description of the plugin
+#: cfs.php:8
+msgid "This plugin is a maintained and extended version of Custom Field Suite that adds more effective and flexible input fields to WordPress edit screens."
 msgstr ""
 
-#: ../templates/admin_head.php:65
+#. Author of the plugin
+#: cfs.php:10
+msgid "@shift"
+msgstr ""
+
+#. Author URI of the plugin
+#: cfs.php:11
+msgid "https://cfs.at-shift.net/"
+msgstr ""
+
+#: cfs.php:97
+msgid "atshift Fields (Maintenance for Custom Field Suite) was not loaded because another Custom Field Suite plugin is already active. Deactivate the other Custom Field Suite plugin before activating this maintenance build."
+msgstr ""
+
+#: cfs.php:187
+msgid "Settings"
+msgstr ""
+
+#. translators: %s: Plugin version.
+#: cfs.php:209
 #, php-format
-msgid "Condition \"%s\""
+msgid "Version %s"
 msgstr ""
 
-#: ../includes/fields/conditional.php:107
-msgid "Display Type"
+#. translators: %s: Plugin author.
+#: cfs.php:214
+#, php-format
+msgid "By %s"
 msgstr ""
 
-#: ../includes/fields/conditional.php:120
-msgid "Dropdown"
+#: cfs.php:220
+msgid "View details"
 msgstr ""
 
-#: ../includes/fields/conditional.php:147
-msgid "Used for radio buttons. The first choice is used when left blank."
+#: cfs.php:227
+msgid "Translate"
 msgstr ""
 
-#: ../includes/fields/conditional.php:174
-msgid "Require a condition selection"
+#: includes/abilities.php:19
+msgid "Field structure and revision-checked field operations."
 msgstr ""
 
-#: ../templates/field_html.php:94
-msgid "Display for choice"
+#: includes/ai-settings.php:30
+#: includes/ai-settings.php:31
+#: templates/page_ai.php:5
+msgid "AI connection"
 msgstr ""
 
-#: ../templates/field_html.php:95
-msgid "Choose the parent Conditional Group value that displays this field."
+#: includes/ai-settings.php:35
+msgid "You do not have permission to change these settings."
 msgstr ""
 
-#: ../templates/admin_head.php:50
-msgid "Tabs and conditional groups cannot be placed inside a Conditional Group."
+#: includes/ajax.php:112
+#: includes/fields/external_metabox.php:27
+#: templates/admin_head.php:88
+msgid "This meta box is not recommended to move."
 msgstr ""
 
-#: ../includes/field.php:16 ../includes/fields/text.php:8
+#: includes/ajax.php:171
+#: includes/ajax.php:172
+#: templates/meta_box_extras.php:298
+msgid "Normal"
+msgstr ""
+
+#: includes/ajax.php:173
+#: templates/meta_box_extras.php:299
+msgid "Side"
+msgstr ""
+
+#: includes/field.php:20
+#: includes/fields/text.php:12
 msgid "Text"
 msgstr ""
 
-#: ../includes/field.php:42 ../includes/fields/file.php:64
-#: ../includes/fields/select.php:117 ../includes/fields/text.php:30
-#: ../includes/fields/textarea.php:58 ../includes/fields/true_false.php:45
-#: ../includes/fields/wysiwyg.php:54
+#: includes/field.php:48
+#: includes/fields/checkbox.php:69
+#: includes/fields/conditional.php:166
+#: includes/fields/date/date.php:21
+#: includes/fields/email.php:28
+#: includes/fields/embed_code.php:88
+#: includes/fields/file.php:96
+#: includes/fields/gallery.php:152
+#: includes/fields/number.php:60
+#: includes/fields/phone.php:28
+#: includes/fields/radio.php:65
+#: includes/fields/select.php:167
+#: includes/fields/text.php:23
+#: includes/fields/textarea.php:63
+#: includes/fields/time.php:110
+#: includes/fields/true_false.php:54
+#: includes/fields/url.php:28
+#: includes/fields/wp_category.php:454
+#: includes/fields/wysiwyg.php:59
+#: includes/form.php:142
 msgid "Validation"
 msgstr ""
 
-#: ../includes/field.php:51 ../includes/fields/file.php:73
-#: ../includes/fields/select.php:126 ../includes/fields/text.php:39
-#: ../includes/fields/textarea.php:67 ../includes/fields/true_false.php:54
-#: ../includes/fields/wysiwyg.php:63
+#: includes/field.php:57
+#: includes/fields/checkbox.php:78
+#: includes/fields/date/date.php:30
+#: includes/fields/email.php:37
+#: includes/fields/embed_code.php:97
+#: includes/fields/file.php:105
+#: includes/fields/gallery.php:161
+#: includes/fields/number.php:69
+#: includes/fields/phone.php:37
+#: includes/fields/radio.php:74
+#: includes/fields/select.php:176
+#: includes/fields/text.php:32
+#: includes/fields/textarea.php:72
+#: includes/fields/time.php:119
+#: includes/fields/true_false.php:63
+#: includes/fields/url.php:37
+#: includes/fields/wp_category.php:463
+#: includes/fields/wysiwyg.php:68
 msgid "This is a required field"
 msgstr ""
 
-#: ../includes/form.php:266 ../includes/fields/group.php:147
+#: includes/field.php:288
+msgid "After input"
+msgstr ""
+
+#: includes/field.php:290
+msgid "Shown after the input on edit screens. Use this for short units or separators such as kg, %, or ~. This text is not included in saved values or front-end output."
+msgstr ""
+
+#: includes/field.php:353
 msgid "Required"
 msgstr ""
 
-#: ../includes/field_group.php:112
-msgid "Imported"
+#: includes/fields/accordion.php:12
+msgid "Accordion Group"
 msgstr ""
 
-#: ../includes/field_group.php:115
-msgid "Skipped"
+#: includes/fields/accordion.php:38
+msgid "Contains required fields"
 msgstr ""
 
-#: ../includes/field_group.php:120
-msgid "Nothing to import"
+#: includes/fields/accordion.php:95
+msgid "Initial State"
 msgstr ""
 
-#: ../includes/fields/color/color.php:8
-msgid "Color"
+#: includes/fields/accordion.php:104
+msgid "Open by default"
 msgstr ""
 
-#: ../includes/fields/date/date.php:8
-msgid "Date"
+#: includes/fields/box.php:12
+msgid "Box Group"
 msgstr ""
 
-#: ../includes/fields/file.php:8
-msgid "File Upload"
+#: includes/fields/checkbox.php:12
+msgid "Checkbox"
 msgstr ""
 
-#: ../includes/fields/file.php:32
-msgid "Add File"
-msgstr ""
-
-#: ../includes/fields/file.php:33
-msgid "Remove"
-msgstr ""
-
-#: ../includes/fields/file.php:43
-msgid "Return Value"
-msgstr ""
-
-#: ../includes/fields/file.php:52
-msgid "File URL"
-msgstr ""
-
-#: ../includes/fields/file.php:53
-msgid "Attachment ID"
-msgstr ""
-
-#: ../includes/fields/hyperlink.php:9
-msgid "Hyperlink"
-msgstr ""
-
-#: ../includes/fields/hyperlink.php:23
-msgid "URL"
-msgstr ""
-
-#: ../includes/fields/hyperlink.php:27
-msgid "Link Text"
-msgstr ""
-
-#: ../includes/fields/hyperlink.php:31
-msgid "Link Target"
-msgstr ""
-
-#: ../includes/fields/hyperlink.php:48
-msgid "Output format"
-msgstr ""
-
-#: ../includes/fields/hyperlink.php:57
-msgid "HTML"
-msgstr ""
-
-#: ../includes/fields/hyperlink.php:58
-msgid "PHP Array"
-msgstr ""
-
-#: ../includes/fields/loop.php:8
-msgid "Loop"
-msgstr ""
-
-#: ../includes/fields/loop.php:36
-msgid "Row Display"
-msgstr ""
-
-#: ../includes/fields/loop.php:45
-msgid "Show the values by default"
-msgstr ""
-
-#: ../includes/fields/loop.php:52
-msgid "Row Label"
-msgstr ""
-
-#: ../includes/fields/loop.php:54
-msgid ""
-"Leave blank to use the first child field value as the row heading. Enter a "
-"child field name wrapped in braces, such as {field_name}, to use that field "
-"value instead."
-msgstr ""
-
-#: ../includes/fields/loop.php:59 ../includes/fields/loop.php:113
-#: ../includes/fields/loop.php:194
-msgid "Loop Row"
-msgstr ""
-
-#: ../includes/fields/loop.php:66
-msgid "Button Label"
-msgstr ""
-
-#: ../includes/fields/loop.php:73 ../includes/fields/loop.php:138
-#: ../includes/fields/loop.php:195
-msgid "Add Row"
-msgstr ""
-
-#: ../includes/fields/loop.php:301
-msgid "Add an item below"
-msgstr ""
-
-#: ../includes/fields/loop.php:81 ../includes/fields/relationship.php:104
-#: ../includes/fields/user.php:56
-msgid "Limits"
-msgstr ""
-
-msgid "Minimum sets the fewest terms that can be selected. Maximum sets the most terms that can be selected."
-msgstr ""
-
-#: ../includes/fields/relationship.php:8
-msgid "Relationship"
-msgstr ""
-
-#: ../includes/fields/relationship.php:60
-msgid "Search posts"
-msgstr ""
-
-#: ../includes/fields/relationship.php:88 ../includes/init.php:282
-#: ../templates/meta_box_rules.php:136
-msgid "Post Types"
-msgstr ""
-
-#: ../includes/fields/relationship.php:89
-msgid "Limit posts to the following types"
-msgstr ""
-
-#: ../includes/fields/select.php:8
-msgid "Select"
-msgstr ""
-
-#: ../includes/fields/select.php:43
-msgid "Please select..."
-msgstr ""
-
-#: ../includes/fields/code_view.php:210
-msgid "Please select a language..."
-msgstr ""
-
-#: ../includes/fields/select.php:86
+#: includes/fields/checkbox.php:54
+#: includes/fields/conditional.php:141
+#: includes/fields/radio.php:50
+#: includes/fields/select.php:116
 msgid "Choices"
 msgstr ""
 
-#: ../includes/fields/select.php:87
+#: includes/fields/checkbox.php:55
+#: includes/fields/conditional.php:142
+#: includes/fields/radio.php:51
+#: includes/fields/select.php:117
 msgid "Enter one choice per line"
 msgstr ""
 
-#: ../includes/fields/select.php:101
-msgid "Multi-select?"
+#: includes/fields/code_view.php:12
+msgid "Code View"
 msgstr ""
 
-#: ../includes/fields/select.php:110
-msgid "This is a multi-select field"
+#: includes/fields/code_view.php:22
+msgid "Language"
 msgstr ""
 
-#: ../includes/fields/tab.php:12
-msgid "Tab Group"
-msgstr ""
-
-#: ../includes/fields/tab.php:8
-msgid "Tab"
-msgstr ""
-
-#: ../includes/fields/text.php:16 ../includes/fields/textarea.php:23
+#: includes/fields/code_view.php:38
+#: includes/fields/color/color.php:20
+#: includes/fields/conditional.php:155
+#: includes/fields/number.php:32
+#: includes/fields/text.php:17
+#: includes/fields/textarea.php:28
+#: includes/fields/time.php:87
 msgid "Default Value"
 msgstr ""
 
-msgid "Placeholder"
+#: includes/fields/code_view.php:52
+msgid "Copy Button"
 msgstr ""
 
-msgid "The value specified from the beginning."
+#: includes/fields/code_view.php:61
+msgid "Show copy button"
 msgstr ""
 
-msgid "An input example or other helpful hint."
+#: includes/fields/code_view.php:142
+msgid "Copy"
 msgstr ""
 
-msgid "at-shift CFS"
+#: includes/fields/code_view.php:143
+msgid "Copied"
 msgstr ""
 
+#: includes/fields/code_view.php:232
+msgid "Plain text"
+msgstr ""
+
+#: includes/fields/code_view.php:244
+msgid "Please select a language..."
+msgstr ""
+
+#: includes/fields/color/color.php:12
+msgid "Color"
+msgstr ""
+
+#: includes/fields/conditional.php:11
+msgid "Conditional Group"
+msgstr ""
+
+#: includes/fields/conditional.php:44
+#: includes/fields/select.php:47
+msgid "Please select..."
+msgstr ""
+
+#: includes/fields/conditional.php:121
+msgid "Display Type"
+msgstr ""
+
+#: includes/fields/conditional.php:130
+#: includes/fields/radio.php:12
+msgid "Radio Button"
+msgstr ""
+
+#: includes/fields/conditional.php:131
+msgid "Dropdown"
+msgstr ""
+
+#: includes/fields/conditional.php:157
+msgid "Used for radio buttons. The first choice is used when left blank."
+msgstr ""
+
+#: includes/fields/conditional.php:174
+msgid "Require a condition selection"
+msgstr ""
+
+#: includes/fields/date/date.php:12
+msgid "Date"
+msgstr ""
+
+#: includes/fields/date/date.php:69
+msgid "Today"
+msgstr ""
+
+#: includes/fields/date/date.php:70
 msgctxt "date picker"
 msgid "Clear"
 msgstr ""
 
-#: ../includes/fields/textarea.php:8
-msgid "Textarea"
-msgstr ""
-
-#: ../includes/fields/textarea.php:37 ../includes/fields/wysiwyg.php:33
-msgid "Formatting"
-msgstr ""
-
-#: ../includes/fields/textarea.php:46
-msgid "None"
-msgstr ""
-
-#: ../includes/fields/textarea.php:47
-msgid "Convert newlines to <br />"
-msgstr ""
-
-#: ../includes/fields/true_false.php:8
-msgid "True / False"
-msgstr ""
-
-#: ../includes/fields/true_false.php:30
-msgid "Message"
-msgstr ""
-
-#: ../includes/fields/true_false.php:31
-msgid "The text beside the checkbox"
-msgstr ""
-
-#: ../includes/fields/user.php:8
-msgid "User"
-msgstr ""
-
-#: ../includes/fields/user.php:31
-msgid "Search users"
-msgstr ""
-
-#: ../includes/fields/wysiwyg.php:8
-msgid "Wysiwyg Editor"
-msgstr ""
-
-#: ../includes/fields/wysiwyg.php:42
-msgid "Default"
-msgstr ""
-
-#: ../includes/fields/wysiwyg.php:43
-msgid "None (bypass filters)"
-msgstr ""
-
-#: ../includes/form.php:194
-msgid "Submit"
-msgstr ""
-
-#: ../includes/init.php:58
-msgid "Field Groups"
-msgstr ""
-
-#: ../includes/init.php:59
-msgid "Field Group"
-msgstr ""
-
-#: ../includes/init.php:60
-msgid "All Field Groups"
-msgstr ""
-
-#: ../includes/init.php:61
-msgid "Add New Field Group"
-msgstr ""
-
-#: ../includes/init.php:62
-msgid "Edit Field Group"
-msgstr ""
-
-#: ../includes/init.php:63
-msgid "New Field Group"
-msgstr ""
-
-#: ../includes/init.php:64
-msgid "View Field Group"
-msgstr ""
-
-#: ../includes/init.php:65
-msgid "Search Field Groups"
-msgstr ""
-
-#: ../includes/init.php:66
-msgid "No Field Groups found"
-msgstr ""
-
-#: ../includes/init.php:67
-msgid "No Field Groups found in Trash"
-msgstr ""
-
-#: ../includes/init.php:140 ../templates/page_tools.php:73
-msgid "Tools"
-msgstr ""
-
-#: ../includes/init.php:153
-msgid "Fields"
-msgstr ""
-
-#: ../includes/init.php:154
-msgid "Placement Rules"
-msgstr ""
-
-#: ../includes/init.php:155
-msgid "Extras"
-msgstr ""
-
-#: ../includes/init.php:268
-msgid "Title"
-msgstr ""
-
-#: ../includes/init.php:269
-msgid "Placement"
-msgstr ""
-
-#: ../includes/init.php:283 ../templates/meta_box_rules.php:202
-msgid "User Roles"
-msgstr ""
-
-#: ../includes/init.php:284 ../templates/meta_box_rules.php:234
-msgid "Posts"
-msgstr ""
-
-#: ../includes/init.php:285
-msgid "Term IDs"
-msgstr ""
-
-#: ../includes/init.php:286 ../templates/meta_box_rules.php:290
-msgid "Page Templates"
-msgstr ""
-
-#: ../includes/init.php:287 ../templates/meta_box_rules.php:169
-msgid "Post Formats"
-msgstr ""
-
-#: ../includes/revision.php:26
-msgid "Post Meta"
-msgstr ""
-
-#: ../templates/admin_head.php:24
-msgid "New Field"
-msgstr ""
-
-#: ../templates/field_html.php:30
-msgid "Label"
-msgstr ""
-
-#: ../templates/field_html.php:32
-msgid "The field label that editors will see."
-msgstr ""
-
-#: ../templates/field_html.php:39
-msgid "Name"
-msgstr ""
-
-#: ../templates/field_html.php:42
-msgid "The field name is passed into get() to retrieve values. Use only lowercase letters, numbers, and underscores."
-msgstr ""
-
-#: ../templates/field_html.php:49
-msgid "Field Type"
-msgstr ""
-
-#: ../templates/field_html.php:67
-msgid "Notes"
-msgstr ""
-
-#: ../templates/field_html.php:69
-msgid "Notes for editors during data entry"
-msgstr ""
-
-#: ../templates/field_html.php:82
-msgid "Close"
-msgstr ""
-
-#: ../templates/field_html.php:83
-msgid "or"
-msgstr ""
-
-#: ../templates/field_html.php:83
-msgid "delete"
-msgstr ""
-
-#: ../templates/meta_box_extras.php:33
-msgid "Order"
-msgstr ""
-
-#: ../templates/meta_box_extras.php:35
-msgid "The field group with the lowest order will appear first."
-msgstr ""
-
-#: ../templates/meta_box_extras.php:281
-msgid "Field Group Position"
-msgstr ""
-
-#: ../templates/meta_box_extras.php:284
-msgid "Normal"
-msgstr ""
-
-#: ../templates/meta_box_extras.php:285
-msgid "Side"
-msgstr ""
-
-#: ../templates/meta_box_extras.php:287
-msgid "Controls where this field group appears on the edit screen."
-msgstr ""
-
-#: ../templates/meta_box_extras.php:293
-msgid "Native Editor Display Settings"
-msgstr ""
-
-#: ../templates/meta_box_extras.php:298
-msgid "These settings hide native WordPress editor sections for matching posts, regardless of where this field group is displayed."
-msgstr ""
-
-#: ../templates/meta_box_extras.php:64
-msgid "Hide the content editor (also hides the Gutenberg / block editor for matching posts)"
-msgstr ""
-
-#: ../templates/meta_box_extras.php:78
-msgid "Hide page attributes"
-msgstr ""
-
-#: ../templates/meta_box_extras.php:92
-msgid "Force the post edit screen layout to 1 column"
-msgstr ""
-
-#: ../templates/meta_box_extras.php:309
-msgid "Third-party side meta boxes are not hidden; in the 1-column layout, they appear below the main editor area."
-msgstr ""
-
-#: ../templates/meta_box_extras.php:93
-msgid "All roles"
-msgstr ""
-
-#: ../templates/meta_box_extras.php:94
-msgid "All roles except Administrators / Web administrators"
-msgstr ""
-
-#: ../templates/meta_box_extras.php:95
-msgid "Selected roles only"
-msgstr ""
-
-#: ../templates/meta_box_extras.php:96
-msgid "Select roles when using selected roles only"
-msgstr ""
-
-#: ../templates/meta_box_extras.php:157
-msgid "Already controlled by a native field in this field group."
-msgstr ""
-
-#: ../templates/meta_box_extras.php:163
-#, php-format
-msgid "Already controlled by \"%s\"."
-msgstr ""
-
-#: ../templates/meta_box_extras.php:97
-msgid "Screen Layout"
-msgstr ""
-
-#: ../templates/meta_box_extras.php:98
-msgid "Side Sections"
-msgstr ""
-
-#: ../templates/meta_box_extras.php:99
-msgid "Hide categories"
-msgstr ""
-
-#: ../templates/meta_box_extras.php
-msgid "Hide global categories"
-msgstr ""
-
-#: ../templates/meta_box_extras.php:100
-msgid "Hide tags"
-msgstr ""
-
-#: ../templates/meta_box_extras.php:101
-msgid "Hide featured image"
-msgstr ""
-
-#: ../templates/meta_box_extras.php:313
-#: ../templates/meta_box_extras.php:329
-msgid "Hiding behavior"
-msgstr ""
-
-#: ../templates/meta_box_extras.php:103
-msgid "Main Sections"
-msgstr ""
-
-#: ../templates/meta_box_extras.php:105
-msgid "Hide format"
-msgstr ""
-
-#: ../templates/meta_box_extras.php:106
-msgid "Hide comments"
-msgstr ""
-
-#: ../templates/meta_box_extras.php:107
-msgid "Hide discussion"
-msgstr ""
-
-#: ../templates/meta_box_extras.php:108
-msgid "Hide excerpt"
-msgstr ""
-
-#: ../templates/meta_box_extras.php:109
-msgid "Hide trackbacks"
-msgstr ""
-
-#: ../templates/meta_box_extras.php:110
-msgid "Hide permalink"
-msgstr ""
-
-#: ../templates/meta_box_extras.php:110
-msgid "Hide slug"
-msgstr ""
-
-#: ../templates/meta_box_extras.php:111
-msgid "Hide author"
-msgstr ""
-
-#: ../templates/meta_box_extras.php:112
-msgid "Hide custom fields"
-msgstr ""
-
-#: ../templates/meta_box_fields.php:60
-msgid "Add New Field"
-msgstr ""
-
-#: ../templates/meta_box_rules.php:5
-msgid "equals"
-msgstr ""
-
-#: ../templates/meta_box_rules.php:6
-msgid "is not"
-msgstr ""
-
-#: ../templates/meta_box_rules.php:57
-msgid "Standard"
-msgstr ""
-
-#: ../templates/meta_box_rules.php:70
-msgid "Administrator"
-msgstr ""
-
-#: ../templates/meta_box_rules.php:70
-msgid "Editor"
-msgstr ""
-
-#: ../templates/meta_box_rules.php:70
-msgid "Author"
-msgstr ""
-
-#: ../templates/meta_box_rules.php:70
-msgid "Contributor"
-msgstr ""
-
-#: ../templates/meta_box_rules.php:70
-msgid "Subscriber"
-msgstr ""
-
-#: ../templates/meta_box_rules.php:98 ../templates/meta_box_rules.php:103
-msgid "Leave blank to skip this rule"
-msgstr ""
-
-#: ../templates/meta_box_rules.php:248
-msgid "The results could not be loaded."
-msgstr ""
-
-#: ../templates/meta_box_rules.php:253
-msgid "Please enter 1 more character"
-msgstr ""
-
-#: ../templates/meta_box_rules.php:256
-msgid "Please enter %s or more characters"
-msgstr ""
-
-#: ../templates/meta_box_rules.php:259
-msgid "Loading more results..."
-msgstr ""
-
-#: ../templates/meta_box_rules.php:262
-msgid "No results found"
-msgstr ""
-
-#: ../templates/meta_box_rules.php:265
-msgid "Searching..."
-msgstr ""
-
-#: ../templates/meta_box_rules.php:282
-msgid "%s allowed"
-msgstr ""
-
-#: ../templates/meta_box_rules.php:258
-msgid "Taxonomy Terms"
-msgstr ""
-
-#: ../templates/page_tools.php:76 ../templates/page_tools.php:97
-msgid "Export"
-msgstr ""
-
-#: ../templates/page_tools.php:96
-msgid "Select the field groups you want to export, press the button, then save the displayed code. You can select multiple items."
-msgstr ""
-
-#: ../templates/page_tools.php:112
-msgid "Export Code"
-msgstr ""
-
-#: ../templates/page_tools.php:77 ../templates/page_tools.php:115
-msgid "Import"
-msgstr ""
-
-#: ../templates/page_tools.php:122
-msgid "Paste the exported field group code into the input field below, then press the button."
-msgstr ""
-
-#: ../templates/page_tools.php:125
-msgid "Import Code"
-msgstr ""
-
-#: ../templates/page_tools.php:120
-msgid "Paste the import code here"
-msgstr ""
-
-#: ../templates/page_tools.php:78
-msgid "Reset"
-msgstr ""
-
-#: ../templates/page_tools.php:122
-msgid "Reset and deactivate."
-msgstr ""
-
-#: ../templates/page_tools.php:123
-msgid "This will delete all at-shift CFS data and deactivate the plugin."
-msgstr ""
-
-#: ../templates/page_tools.php:24
-msgid "This will delete all at-shift CFS data. Are you sure?"
-msgstr ""
-
-#: ../templates/page_tools.php:124
-msgid "Delete everything"
-msgstr ""
-
-#: ../includes/fields/checkbox.php:8
-msgid "Checkbox"
-msgstr ""
-
-#: ../includes/fields/file.php:44
-msgid "File Type"
-msgstr ""
-
-#: ../includes/fields/file.php:53
-msgid "Any"
-msgstr ""
-
-#: ../includes/fields/file.php:54
-msgid "Image"
-msgstr ""
-
-#: ../includes/fields/file.php:55
-msgid "Audio"
-msgstr ""
-
-#: ../includes/fields/file.php:56
-msgid "Video"
-msgstr ""
-
-#: ../includes/fields/radio.php:8
-msgid "Radio Button"
-msgstr ""
-
-#: ../includes/fields/select.php:133
-msgid "Select2"
-msgstr ""
-
-msgid "Displays the select field with Select2. This makes long choice lists easier to search and select on edit screens."
-msgstr ""
-
-#: ../includes/fields/select.php:142
-msgid "Render this field with Select2"
-msgstr ""
-
-#: ../includes/fields/term.php:8
-msgid "Term"
-msgstr ""
-
-#: ../includes/fields/term.php:69
-msgid "Search terms"
-msgstr ""
-
-#: ../includes/fields/term.php:97
-msgid "Taxonomies"
-msgstr ""
-
-#: ../includes/fields/term.php:98
-msgid "Limit terms to the following taxonomies"
-msgstr ""
-
-#: ../includes/fields/post_publish.php:59
-msgid "The post was not saved because validation errors were found. Check the error list at the top of the field group."
-msgstr ""
-
-#: ../includes/fields/post_publish.php:60
-msgid "Go to error list"
-msgstr ""
-
-#: ../includes/fields/post_publish.php:61
-msgid "Validation errors have been resolved. You can save the post now."
-msgstr ""
-
-#: ../includes/form.php:247
-msgid "One (or more) of your fields had validation errors. More information is available below."
-msgstr ""
-
-#: ../includes/form.php:444
-msgid "Toggle row visibility"
-msgstr ""
-
-#: ../includes/fields/loop.php:465
-msgid "Add this row?"
-msgstr ""
-
-#: ../includes/fields/loop.php:444
-msgid "Remove this row?"
-msgstr ""
-
-#: ../includes/init.php:60
-msgid "Custom Field Suite"
-msgstr ""
-
-#: ../includes/init.php:154
-msgid "atshift Fields Tool"
-msgstr ""
-
-#: ../includes/fields/phone.php:8
-msgid "Phone"
-msgstr ""
-
-#: ../includes/fields/email.php:8
+#: includes/fields/email.php:12
 msgid "Email Address"
 msgstr ""
 
-#: ../includes/fields/number.php:8
-msgid "Number"
+#: includes/fields/email.php:24
+#: includes/fields/hyperlink.php:49
+#: includes/fields/phone.php:24
+#: includes/fields/post_title.php:42
+#: includes/fields/text.php:18
+#: includes/fields/url.php:24
+msgid "Placeholder"
 msgstr ""
 
-#: ../includes/fields/number.php:40
-msgid "Number Settings"
+#: includes/fields/email.php:24
+#: includes/fields/hyperlink.php:49
+#: includes/fields/phone.php:24
+#: includes/fields/post_title.php:44
+#: includes/fields/text.php:18
+#: includes/fields/url.php:24
+msgid "An input example or other helpful hint."
 msgstr ""
 
-msgid "Minimum sets the lowest allowed value. Maximum sets the highest allowed value. Step sets the allowed interval between values, such as 1, 0.1, or 5."
+#: includes/fields/embed_code.php:12
+msgid "Embed Code"
 msgstr ""
 
-msgid "Minimum"
+#: includes/fields/embed_code.php:23
+msgid "Paste iframe embed code here"
 msgstr ""
 
-msgid "Maximum"
+#: includes/fields/embed_code.php:37
+msgid "Allowed Providers"
 msgstr ""
 
-msgid "Step"
+#: includes/fields/embed_code.php:39
+msgid "Select the iframe embed providers allowed for this field. Script-based embeds are not supported."
 msgstr ""
 
-#: ../includes/fields/time.php:8
-msgid "Time"
+#: includes/fields/embed_code.php:53
+msgid "Default: all supported providers"
 msgstr ""
 
-#: ../includes/fields/time.php:54
-msgid "Minute Interval"
-msgstr ""
-
-#: ../includes/fields/time.php:64
-msgid "1 minute"
-msgstr ""
-
-#: ../includes/fields/time.php:65
-msgid "5 minutes"
-msgstr ""
-
-#: ../includes/fields/time.php:66
-msgid "10 minutes"
-msgstr ""
-
-#: ../includes/fields/time.php:67
-msgid "15 minutes"
-msgstr ""
-
-#: ../includes/fields/time.php:68
-msgid "30 minutes"
-msgstr ""
-
-#: ../includes/fields/group.php:8
-msgid "Horizontal Group"
-msgstr ""
-
-#: ../includes/fields/group.php:68
-msgid "Columns"
-msgstr ""
-
-msgid "Columns (default: 3)"
-msgstr ""
-
-#: ../includes/fields/group.php:77
-msgid "Auto"
-msgstr ""
-
-#: ../includes/fields/group.php:78
-msgid "2 columns"
-msgstr ""
-
-#: ../includes/fields/group.php:79
-msgid "3 columns"
-msgstr ""
-
-#: ../includes/fields/group.php:80
-msgid "4 columns"
-msgstr ""
-
-#: ../includes/fields/group.php:92
-msgid "Alignment"
-msgstr ""
-
-#: ../includes/fields/group.php:101
-msgid "Evenly distributed"
-msgstr ""
-
-#: ../includes/fields/group.php:102
-msgid "Left aligned"
-msgstr ""
-
-#: ../templates/field_html.php:84
-msgid "Add new field below"
-msgstr ""
-
-msgid "Add field inside"
-msgstr ""
-
-#: ../templates/admin_head.php:62
-msgid "Add this field?"
-msgstr ""
-
-#: ../templates/admin_head.php:63
-msgid "Delete this field? This action cannot be undone."
-msgstr ""
-
-msgid "CFS Field Groups"
-msgstr ""
-
-msgid "CFS Field Group: %s"
-msgstr ""
-
-msgid "Displays a CFS field group."
-msgstr ""
-
-msgid "No fields in this group."
-msgstr ""
-
-msgid "Post Title (Native)"
-msgstr ""
-
-msgid "You do not have permission to change the native title."
-msgstr ""
-
+#: includes/fields/embed_code.php:63
+#: includes/fields/post_title.php:61
+#: includes/fields/shortcode.php:35
 msgid "Allowed User Role Groups"
 msgstr ""
 
-msgid "Select the roles that can change the native title. Leave blank to allow any user role that can edit the post."
+#: includes/fields/embed_code.php:65
+msgid "Select the roles that can enter or change embed code. If left blank, only administrators can edit this field."
 msgstr ""
 
-msgid "Leave blank to allow any role that can edit this post"
+#: includes/fields/embed_code.php:79
+#: includes/fields/shortcode.php:51
+msgid "Default: administrators only"
 msgstr ""
 
-msgid "Post Categories"
+#: includes/fields/embed_code.php:291
+msgid "Google Maps"
 msgstr ""
 
-msgid "Post Tags"
+#: includes/fields/embed_code.php:292
+msgid "YouTube"
 msgstr ""
 
-msgid "Featured Image"
+#: includes/fields/embed_code.php:293
+msgid "Vimeo"
 msgstr ""
 
-msgid "No categories found"
+#: includes/fields/embed_code.php:294
+msgid "OpenStreetMap"
 msgstr ""
 
-msgid "Separate tags with commas"
+#: includes/fields/embed_code.php:295
+msgid "Google Calendar"
 msgstr ""
 
-msgid "Select Image"
+#: includes/fields/embed_code.php:296
+msgid "Google Forms"
 msgstr ""
 
-msgid "Remove Image"
+#: includes/fields/embed_code.php:297
+msgid "Spotify"
 msgstr ""
 
-msgid "Search categories"
+#: includes/fields/embed_code.php:298
+msgid "SoundCloud"
 msgstr ""
 
-msgid "Show selected only"
-msgstr ""
-
-msgid "Category Selection"
-msgstr ""
-
-msgid "Selecting a parent also selects all child categories"
-msgstr ""
-
-msgid "Selecting a child also selects its parent categories"
-msgstr ""
-
-msgid "CFS placement warning:"
-msgstr ""
-
-msgid "This field group has no placement rules. It will appear on all editable post screens, so set a Post Type or another placement rule unless that is intentional."
-msgstr ""
-
-msgid "Saved, but this field group has no placement rules. It will appear on all editable post screens, so set a Post Type or another placement rule unless that is intentional."
-msgstr ""
-
-msgid "No placement rules"
-msgstr ""
-
-msgid "This field group will appear on all editable post screens."
-msgstr ""
-
-msgid "A newer version %s is available on GitHub."
-msgstr ""
-
-msgid "Add at least one field to this tab group."
-msgstr ""
-
-msgid "Add two or more fields to this horizontal group."
-msgstr ""
-
-msgid "Add at least one field to this loop group."
-msgstr ""
-
-msgid "Add at least one field to this accordion group."
-msgstr ""
-
-msgid "Contains required fields"
-msgstr ""
-
-msgid "Set conditions and add fields to each condition."
-msgstr ""
-
-msgid "Add fields to each condition."
-msgstr ""
-
-msgid "Create two or more conditions, then add fields to each condition."
-msgstr ""
-
-msgid "Add fields to each empty condition."
-msgstr ""
-
-msgid "Tabs, loops, and horizontal groups cannot be placed inside a horizontal group."
-msgstr ""
-
-msgid "Code View"
-msgstr ""
-
-msgid "Shortcode"
-msgstr ""
-
-msgid "A meta box is a settings or input box added to the WordPress post edit screen by a third-party plugin. This field is only for repositioning and moving a third-party meta box into an atshift Fields field group."
-msgstr ""
-
+#: includes/fields/external_metabox.php:12
 msgid "Classic Meta Box Placement"
 msgstr ""
 
+#: includes/fields/external_metabox.php:25
 msgid "Meta box ID is not set."
 msgstr ""
 
+#: includes/fields/external_metabox.php:26
 msgid "The selected meta box was not found on this edit screen."
 msgstr ""
 
-msgid "This meta box is not recommended to move."
-msgstr ""
-
+#: includes/fields/external_metabox.php:28
 msgid "This meta box is already placed in another slot."
 msgstr ""
 
+#: includes/fields/external_metabox.php:42
 msgid "Meta Box ID"
 msgstr ""
 
+#: includes/fields/external_metabox.php:44
 msgid "Detect a classic third-party meta box from the post types selected in Placement Rules, or enter its HTML source id manually. The original plugin keeps handling saving."
 msgstr ""
 
-msgid "Classic meta boxes rendered in the edit screen can be moved. Block Editor-only panels are not supported."
-msgstr ""
-
-msgid "Display Width"
-msgstr ""
-
-msgid "Side width (320px)"
-msgstr ""
-
-msgid "50%"
-msgstr ""
-
-msgid "75%"
-msgstr ""
-
-msgid "100%"
-msgstr ""
-
-msgid "On narrow screens, the meta box is always displayed at 100% width."
-msgstr ""
-
+#: includes/fields/external_metabox.php:61
 msgid "Detect Meta Boxes"
 msgstr ""
 
+#: includes/fields/external_metabox.php:65
 msgid "Detected Meta Boxes"
 msgstr ""
 
-msgid "Select at least one post type in Placement Rules first."
+#: includes/fields/external_metabox.php:69
+msgid "Classic meta boxes rendered in the edit screen can be moved. Block Editor-only panels are not supported."
 msgstr ""
 
-msgid "Detecting meta boxes..."
+#: includes/fields/external_metabox.php:74
+msgid "Display Width"
 msgstr ""
 
-msgid "Meta box detection failed. Please try again."
+#: includes/fields/external_metabox.php:83
+msgid "Side width (320px)"
 msgstr ""
 
-msgid "No classic meta boxes were detected."
+#: includes/fields/external_metabox.php:84
+msgid "50%"
 msgstr ""
 
-msgid "Select a detected meta box"
+#: includes/fields/external_metabox.php:85
+msgid "75%"
 msgstr ""
 
-#. translators: %s: post type labels.
-msgid "Available on: %s"
+#: includes/fields/external_metabox.php:86
+msgid "100%"
 msgstr ""
 
-msgid "Already selected in another Classic Meta Box Placement field."
+#: includes/fields/external_metabox.php:93
+msgid "On narrow screens, the meta box is always displayed at 100% width."
 msgstr ""
 
-msgid "Plain text"
+#: includes/fields/featured_image.php:12
+msgid "Featured Image (Native)"
 msgstr ""
 
-msgid "Copy Button"
+#: includes/fields/featured_image.php:30
+#: includes/fields/featured_image.php:51
+msgid "Select Image"
 msgstr ""
 
-msgid "Show copy button"
+#: includes/fields/featured_image.php:31
+msgid "Remove Image"
 msgstr ""
 
-msgid "Copy"
+#: includes/fields/featured_image.php:49
+msgid "Featured Image"
 msgstr ""
 
-msgid "Copied"
+#: includes/fields/file.php:12
+msgid "File Upload"
 msgstr ""
 
-msgid "Language"
-msgstr ""
-msgid "This plugin is a maintained and extended version of Custom Field Suite that adds more effective and flexible input fields to WordPress edit screens."
-msgstr ""
-
-msgid "Accordion Group"
+#: includes/fields/file.php:41
+#: includes/fields/file.php:139
+#: includes/fields/file.php:140
+msgid "Add File"
 msgstr ""
 
-#: includes/fields/box.php
-#: templates/credits.php
-msgid "Related atshift plugins"
+#: includes/fields/file.php:42
+#: includes/fields/wp_tag.php:57
+msgid "Remove"
 msgstr ""
 
-#: templates/credits.php
-msgid "Add and organize user profile fields in an attractive layout."
+#: includes/fields/file.php:52
+msgid "File Type"
 msgstr ""
 
-#: templates/credits.php
-msgid "Customize your WordPress login screen with a stylish design."
+#: includes/fields/file.php:61
+msgid "Any"
 msgstr ""
 
-#: templates/credits.php
-msgid "Create feeds for your site content. Include values from atshift Fields."
+#: includes/fields/file.php:62
+msgid "Image"
 msgstr ""
 
-#: templates/credits.php
-msgid "Build organization and membership sites. Manage site members and access to content."
+#: includes/fields/file.php:63
+msgid "Audio"
 msgstr ""
 
-msgid "Box Group"
+#: includes/fields/file.php:64
+msgid "Video"
 msgstr ""
 
-#: templates/admin_head.php templates/field_html.php
-msgid "BOX"
+#: includes/fields/file.php:75
+#: includes/fields/gallery.php:65
+msgid "Return Value"
 msgstr ""
 
-#: templates/admin_head.php
-msgid "Add at least one field to this box group."
+#: includes/fields/file.php:84
+msgid "File URL"
 msgstr ""
 
-#: templates/admin_head.php
-msgid "A Box Group can contain input fields and conditional groups, but not tabs, loops, or other layout groups."
+#: includes/fields/file.php:85
+msgid "Attachment ID"
 msgstr ""
 
-#: templates/admin_head.php
-msgid "Box groups cannot be placed inside a horizontal group."
+#: includes/fields/gallery.php:12
+msgid "Photo Gallery"
 msgstr ""
 
-msgid "Initial State"
+#: includes/fields/gallery.php:27
+#: includes/fields/gallery.php:221
+msgid "Add Images"
 msgstr ""
 
-msgid "Open by default"
+#: includes/fields/gallery.php:28
+msgid "Clear Gallery"
 msgstr ""
 
-msgid "Tabs, loops, accordions, conditional groups, and horizontal groups cannot be placed inside a horizontal group."
+#: includes/fields/gallery.php:55
+#: includes/fields/gallery.php:219
+msgid "Remove image"
 msgstr ""
 
-msgid "Tabs cannot be placed inside an accordion."
+#: includes/fields/gallery.php:74
+msgid "Attachment IDs"
 msgstr ""
 
-msgid "Please enter a value"
+#: includes/fields/gallery.php:75
+msgid "Image URLs"
 msgstr ""
 
-msgid "Please enter a valid date (YYYY-MM-DD HH:MM)"
+#: includes/fields/gallery.php:76
+msgid "Image Data"
 msgstr ""
 
-msgid "Please enter a valid color HEX (#ff0000)"
+#: includes/fields/gallery.php:77
+msgid "Gallery HTML"
 msgstr ""
 
-msgid "Please enter a phone number"
+#: includes/fields/gallery.php:88
+msgid "Image Size"
 msgstr ""
 
-msgid "Please enter a valid phone number"
+#: includes/fields/gallery.php:106
+msgid "Gallery Display"
 msgstr ""
 
-msgid "Please enter an email address"
+#: includes/fields/gallery.php:108
+msgid "Used when the return value is Gallery HTML. Columns sets the number of columns in the generated gallery HTML. Image file links include modal-friendly data attributes."
 msgstr ""
 
-msgid "Please enter a valid email address"
+#: includes/fields/gallery.php:112
+msgid "Columns (default: 3)"
 msgstr ""
 
-msgid "Please enter a number"
+#: includes/fields/gallery.php:113
+msgid "CSS class"
 msgstr ""
 
-msgid "Please enter a valid number"
+#: includes/fields/gallery.php:118
+msgid "Link To"
 msgstr ""
 
-msgid "Please enter a URL"
+#: includes/fields/gallery.php:127
+msgid "Image File"
 msgstr ""
 
-msgid "Please enter a valid URL"
+#: includes/fields/gallery.php:128
+msgid "Attachment Page"
 msgstr ""
 
-msgid "Please select a condition"
+#: includes/fields/gallery.php:129
+#: includes/fields/textarea.php:51
+msgid "None"
 msgstr ""
 
-msgid "Please select a time"
+#: includes/fields/gallery.php:140
+#: includes/fields/loop.php:94
+#: includes/fields/relationship.php:123
+#: includes/fields/term.php:114
+#: includes/fields/user.php:72
+msgid "Limits"
 msgstr ""
 
-msgid "Please select a valid time"
+#: includes/fields/gallery.php:142
+msgid "Minimum sets the fewest images that can be selected. Maximum sets the most images that can be selected."
 msgstr ""
 
-msgid "Please select a language and enter code"
+#: includes/fields/gallery.php:146
+#: includes/fields/loop.php:100
+#: includes/fields/number.php:52
+#: includes/fields/relationship.php:129
+#: includes/fields/term.php:120
+#: includes/fields/user.php:78
+msgid "Minimum"
 msgstr ""
 
-msgid "Please select %s item(s)"
+#: includes/fields/gallery.php:147
+#: includes/fields/loop.php:101
+#: includes/fields/number.php:53
+#: includes/fields/relationship.php:130
+#: includes/fields/term.php:121
+#: includes/fields/user.php:79
+msgid "Maximum"
 msgstr ""
 
-msgid "Please select between %1$s and %2$s items"
+#: includes/fields/gallery.php:183
+msgid "Thumbnail"
 msgstr ""
 
-msgid "TAB"
+#: includes/fields/gallery.php:184
+msgid "Medium"
 msgstr ""
 
-msgid "LOOP"
+#: includes/fields/gallery.php:185
+msgid "Medium Large"
 msgstr ""
 
-msgid "GROUP"
+#: includes/fields/gallery.php:186
+msgid "Large"
 msgstr ""
 
-msgid "ACCORDION"
+#: includes/fields/gallery.php:187
+msgid "Full Size"
 msgstr ""
 
-msgid "CONDITION"
+#: includes/fields/gallery.php:220
+msgid "Select Gallery Images"
 msgstr ""
 
-msgid "This field name is duplicated. Use a unique field name."
+#: includes/fields/group.php:12
+msgid "Horizontal Group"
 msgstr ""
 
-msgid "Duplicate field names found: %s. Field names must be unique before saving."
+#: includes/fields/group.php:27
+#: templates/admin_head.php:72
+msgid "Add two or more fields to this horizontal group."
 msgstr ""
 
-msgid "Enter a tab label."
+#: includes/fields/group.php:88
+msgid "Columns"
 msgstr ""
 
-msgid "Some tab labels are empty. Saving will continue, but labels help identify tabs."
+#: includes/fields/group.php:97
+msgid "Not specified"
 msgstr ""
 
-msgid "Move here"
+#: includes/fields/group.php:98
+msgid "Auto"
 msgstr ""
 
-msgid "Move here: inside %s"
+#: includes/fields/group.php:99
+msgid "2 columns"
 msgstr ""
 
-msgid "Move here: inside the current Tab"
+#: includes/fields/group.php:100
+msgid "3 columns"
 msgstr ""
 
+#: includes/fields/group.php:101
+msgid "4 columns"
+msgstr ""
+
+#: includes/fields/group.php:112
+msgid "Alignment"
+msgstr ""
+
+#: includes/fields/group.php:121
+msgid "Evenly distributed"
+msgstr ""
+
+#: includes/fields/group.php:122
+msgid "Left aligned"
+msgstr ""
+
+#: includes/fields/hyperlink.php:13
+msgid "Hyperlink"
+msgstr ""
+
+#: includes/fields/hyperlink.php:27
+#: includes/fields/url.php:12
+msgid "URL"
+msgstr ""
+
+#: includes/fields/hyperlink.php:31
+msgid "Link Text"
+msgstr ""
+
+#: includes/fields/hyperlink.php:35
+msgid "Link Target"
+msgstr ""
+
+#: includes/fields/hyperlink.php:53
+msgid "Output format"
+msgstr ""
+
+#: includes/fields/hyperlink.php:62
+msgid "HTML"
+msgstr ""
+
+#: includes/fields/hyperlink.php:63
+msgid "PHP Array"
+msgstr ""
+
+#: includes/fields/loop.php:13
+msgid "Loop"
+msgstr ""
+
+#: includes/fields/loop.php:46
+msgid "Row Display"
+msgstr ""
+
+#: includes/fields/loop.php:55
+msgid "Show the values by default"
+msgstr ""
+
+#: includes/fields/loop.php:62
+msgid "Row Label"
+msgstr ""
+
+#: includes/fields/loop.php:64
+msgid "Leave blank to use the first child field value as the row heading. Enter a child field name wrapped in braces, such as {field_name}, to use that field value instead."
+msgstr ""
+
+#: includes/fields/loop.php:79
+msgid "Button Label"
+msgstr ""
+
+#: includes/fields/loop.php:86
+#: includes/fields/loop.php:182
+#: includes/fields/loop.php:332
+msgid "Add Row"
+msgstr ""
+
+#: includes/fields/loop.php:96
+msgid "Minimum sets the fewest rows that can be added. Maximum sets the most rows that can be added."
+msgstr ""
+
+#: includes/fields/loop.php:296
+msgid "Move row up"
+msgstr ""
+
+#: includes/fields/loop.php:297
+msgid "Move row down"
+msgstr ""
+
+#: includes/fields/loop.php:298
+#: includes/form.php:1134
+msgid "Toggle row visibility"
+msgstr ""
+
+#: includes/fields/loop.php:307
+#: templates/field_html.php:173
+msgid "Close"
+msgstr ""
+
+#: includes/fields/loop.php:308
+msgid "Add an item below"
+msgstr ""
+
+#: includes/fields/loop.php:309
+#: templates/field_html.php:188
+msgid "delete"
+msgstr ""
+
+#: includes/fields/loop.php:459
+msgid "Loop Row"
+msgstr ""
+
+#: includes/fields/loop.php:478
+msgid "Add this row?"
+msgstr ""
+
+#: includes/fields/loop.php:479
+msgid "Remove this row?"
+msgstr ""
+
+#: includes/fields/number.php:12
+msgid "Number"
+msgstr ""
+
+#: includes/fields/number.php:46
+msgid "Number Settings"
+msgstr ""
+
+#: includes/fields/number.php:48
+msgid "Minimum sets the lowest allowed value. Maximum sets the highest allowed value. Step sets the allowed interval between values, such as 1, 0.1, or 5."
+msgstr ""
+
+#: includes/fields/number.php:54
+msgid "Step"
+msgstr ""
+
+#: includes/fields/phone.php:12
+msgid "Phone Number"
+msgstr ""
+
+#: includes/fields/post_content.php:12
+msgid "Post Content (Native)"
+msgstr ""
+
+#: includes/fields/post_content.php:33
+msgid "You do not have permission to change the native content."
+msgstr ""
+
+#: includes/fields/post_content.php:70
+msgid "Content Editor"
+msgstr ""
+
+#: includes/fields/post_content.php:72
+msgid "Choose how editors edit the native WordPress content. This field saves to post_content and does not use the Gutenberg / block editor."
+msgstr ""
+
+#: includes/fields/post_content.php:83
+#: includes/fields/textarea.php:12
+msgid "Textarea"
+msgstr ""
+
+#: includes/fields/post_content.php:84
+msgid "Visual editor"
+msgstr ""
+
+#: includes/fields/post_publish.php:12
+msgid "Save / Publish (Native)"
+msgstr ""
+
+#: includes/fields/post_publish.php:42
+msgid "You do not have permission to change save / publish settings."
+msgstr ""
+
+#: includes/fields/post_publish.php:47
+#: includes/fields/post_publish.php:104
+#: includes/fields/post_publish.php:876
+msgid "Public"
+msgstr ""
+
+#: includes/fields/post_publish.php:48
+#: includes/fields/post_publish.php:861
+#: includes/fields/post_publish.php:865
+msgid "Scheduled"
+msgstr ""
+
+#: includes/fields/post_publish.php:49
+#: includes/fields/post_publish.php:857
+msgid "Draft"
+msgstr ""
+
+#: includes/fields/post_publish.php:50
+#: includes/fields/post_publish.php:873
+msgid "Pending Review"
+msgstr ""
+
+#: includes/fields/post_publish.php:51
+#: includes/fields/post_publish.php:106
+#: includes/fields/post_publish.php:869
+msgid "Private"
+msgstr ""
+
+#: includes/fields/post_publish.php:52
+msgid "Autosaving"
+msgstr ""
+
+#: includes/fields/post_publish.php:53
+#: includes/fields/post_publish.php:942
+msgid "Update"
+msgstr ""
+
+#: includes/fields/post_publish.php:54
+#: includes/fields/post_publish.php:949
+msgid "Publish"
+msgstr ""
+
+#: includes/fields/post_publish.php:55
+msgid "Schedule"
+msgstr ""
+
+#: includes/fields/post_publish.php:56
+#: includes/fields/post_publish.php:946
+msgid "Submit for Review"
+msgstr ""
+
+#: includes/fields/post_publish.php:57
+msgid "The post was not saved because validation errors were found. Check the error list at the top of the field group."
+msgstr ""
+
+#: includes/fields/post_publish.php:58
+msgid "Go to error list"
+msgstr ""
+
+#: includes/fields/post_publish.php:59
+msgid "Validation errors have been resolved. You can save the post now."
+msgstr ""
+
+#: includes/fields/post_publish.php:67
+msgid "Save Draft"
+msgstr ""
+
+#: includes/fields/post_publish.php:79
+msgid "Status"
+msgstr ""
+
+#: includes/fields/post_publish.php:84
+msgid "Change Status"
+msgstr ""
+
+#: includes/fields/post_publish.php:86
+msgid "Do not change"
+msgstr ""
+
+#: includes/fields/post_publish.php:88
+msgid "Change to Draft"
+msgstr ""
+
+#: includes/fields/post_publish.php:91
+msgid "Change to Pending Review"
+msgstr ""
+
+#: includes/fields/post_publish.php:101
+msgid "Visibility"
+msgstr ""
+
+#: includes/fields/post_publish.php:105
+msgid "Password protected"
+msgstr ""
+
+#: includes/fields/post_publish.php:108
+msgid "Password"
+msgstr ""
+
+#: includes/fields/post_publish.php:115
+msgid "Publish Date"
+msgstr ""
+
+#: includes/fields/post_publish.php:118
+msgid "Set to current date and time"
+msgstr ""
+
+#: includes/fields/post_publish.php:126
+msgid "Move to Trash"
+msgstr ""
+
+#: includes/fields/post_publish.php:632
+msgid "Save / Publish Settings"
+msgstr ""
+
+#: includes/fields/post_publish.php:634
+msgid "Choose which native WordPress save and publish controls are shown in this field."
+msgstr ""
+
+#: includes/fields/post_publish.php:638
+msgid "Allow status changes"
+msgstr ""
+
+#: includes/fields/post_publish.php:640
+msgid "Allow visibility changes"
+msgstr ""
+
+#: includes/fields/post_publish.php:642
+msgid "Allow publish date changes"
+msgstr ""
+
+#: includes/fields/post_publish.php:644
+msgid "Allow moving to trash"
+msgstr ""
+
+#: includes/fields/post_publish.php:650
+msgid "Allowed Trash Roles"
+msgstr ""
+
+#: includes/fields/post_publish.php:652
+msgid "Select the roles that can move posts to trash from this field. Leave blank to allow any user role that can delete the post."
+msgstr ""
+
+#: includes/fields/post_publish.php:666
+msgid "Leave blank to allow any role that can delete this post"
+msgstr ""
+
+#: includes/fields/post_publish.php:766
+msgid "Preview Changes"
+msgstr ""
+
+#: includes/fields/post_publish.php:769
+msgid "Preview"
+msgstr ""
+
+#: includes/fields/post_publish.php:775
+msgid "Publish or Schedule"
+msgstr ""
+
+#: includes/fields/post_publish.php:779
+msgid "Change to Scheduled"
+msgstr ""
+
+#: includes/fields/post_publish.php:782
+msgid "Change to Publish or Schedule"
+msgstr ""
+
+#: includes/fields/post_title.php:12
+msgid "Post Title (Native)"
+msgstr ""
+
+#: includes/fields/post_title.php:29
+msgid "You do not have permission to change the native title."
+msgstr ""
+
+#: includes/fields/post_title.php:63
+msgid "Select the roles that can change the native title. Leave blank to allow any user role that can edit the post."
+msgstr ""
+
+#: includes/fields/post_title.php:77
+msgid "Leave blank to allow any role that can edit this post"
+msgstr ""
+
+#: includes/fields/relationship.php:12
+msgid "Relationship"
+msgstr ""
+
+#: includes/fields/relationship.php:79
+msgid "Search posts"
+msgstr ""
+
+#: includes/fields/relationship.php:107
+#: includes/init.php:1081
+#: templates/meta_box_rules.php:383
+msgid "Post Types"
+msgstr ""
+
+#: includes/fields/relationship.php:108
+msgid "Limit posts to the following types"
+msgstr ""
+
+#: includes/fields/relationship.php:125
+msgid "Minimum sets the fewest related items that can be selected. Maximum sets the most related items that can be selected."
+msgstr ""
+
+#: includes/fields/select.php:13
+msgid "Select"
+msgstr ""
+
+#: includes/fields/select.php:131
+msgid "Multi-select?"
+msgstr ""
+
+#: includes/fields/select.php:140
+msgid "This is a multi-select field"
+msgstr ""
+
+#: includes/fields/select.php:147
+msgid "Select2"
+msgstr ""
+
+#: includes/fields/select.php:149
+msgid "Displays the select field with Select2. This makes long choice lists easier to search and select on edit screens."
+msgstr ""
+
+#: includes/fields/select.php:159
+msgid "Render this field with Select2"
+msgstr ""
+
+#: includes/fields/shortcode.php:12
+msgid "Shortcode"
+msgstr ""
+
+#: includes/fields/shortcode.php:37
+msgid "Select the roles that can enter or change shortcodes. If left blank, only administrators can edit this field."
+msgstr ""
+
+#: includes/fields/tab.php:12
+msgid "Tab Group"
+msgstr ""
+
+#: includes/fields/term.php:12
+msgid "Term"
+msgstr ""
+
+#: includes/fields/term.php:70
+msgid "Search terms"
+msgstr ""
+
+#: includes/fields/term.php:98
+msgid "Taxonomies"
+msgstr ""
+
+#: includes/fields/term.php:99
+msgid "Limit terms to the following taxonomies"
+msgstr ""
+
+#: includes/fields/term.php:116
+msgid "Minimum sets the fewest terms that can be selected. Maximum sets the most terms that can be selected."
+msgstr ""
+
+#: includes/fields/text.php:17
+msgid "The value specified from the beginning."
+msgstr ""
+
+#: includes/fields/textarea.php:42
+#: includes/fields/wysiwyg.php:38
+msgid "Formatting"
+msgstr ""
+
+#: includes/fields/textarea.php:52
+msgid "Convert newlines to <br />"
+msgstr ""
+
+#: includes/fields/time.php:12
+msgid "Time"
+msgstr ""
+
+#: includes/fields/time.php:62
+msgid "Minute Interval"
+msgstr ""
+
+#: includes/fields/time.php:72
+msgid "1 minute"
+msgstr ""
+
+#: includes/fields/time.php:73
+msgid "5 minutes"
+msgstr ""
+
+#: includes/fields/time.php:74
+msgid "10 minutes"
+msgstr ""
+
+#: includes/fields/time.php:75
+msgid "15 minutes"
+msgstr ""
+
+#: includes/fields/time.php:76
+msgid "30 minutes"
+msgstr ""
+
+#: includes/fields/true_false.php:12
+msgid "True / False"
+msgstr ""
+
+#: includes/fields/true_false.php:37
+msgid "Checkbox Label"
+msgstr ""
+
+#: includes/fields/true_false.php:39
+msgid "Displayed beside the checkbox on the edit screen."
+msgstr ""
+
+#: includes/fields/user.php:12
+msgid "User"
+msgstr ""
+
+#: includes/fields/user.php:47
+msgid "Search users"
+msgstr ""
+
+#: includes/fields/user.php:74
+msgid "Minimum sets the fewest users that can be selected. Maximum sets the most users that can be selected."
+msgstr ""
+
+#: includes/fields/wp_category.php:12
 msgid "Post Categories (Standard / Global)"
 msgstr ""
 
+#. translators: %s: taxonomy label.
+#: includes/fields/wp_category.php:47
 #, php-format
 msgid "No categories found in %s"
 msgstr ""
 
+#: includes/fields/wp_category.php:52
+msgid "Search categories"
+msgstr ""
+
+#: includes/fields/wp_category.php:124
+msgid "Show selected only"
+msgstr ""
+
+#: includes/fields/wp_category.php:179
+msgid "Uncategorized"
+msgstr ""
+
+#: includes/fields/wp_category.php:206
+msgid "+ Add category"
+msgstr ""
+
+#: includes/fields/wp_category.php:209
+msgid "Category name"
+msgstr ""
+
+#: includes/fields/wp_category.php:211
+msgid "Parent category"
+msgstr ""
+
+#: includes/fields/wp_category.php:215
+msgid "Add category"
+msgstr ""
+
+#: includes/fields/wp_category.php:216
+msgid "Cancel"
+msgstr ""
+
+#: includes/fields/wp_category.php:335
 msgid "Standard Category"
 msgstr ""
 
+#: includes/fields/wp_category.php:348
 msgid "Category Source"
 msgstr ""
 
+#: includes/fields/wp_category.php:350
 msgid "Choose the standard category or a registered Shared Taxonomy to show and save with this field."
 msgstr ""
 
-msgid "Photo Gallery"
-msgstr ""
-
-msgid "Add Images"
-msgstr ""
-
-msgid "Clear Gallery"
-msgstr ""
-
-msgid "Remove image"
-msgstr ""
-
-msgid "Attachment IDs"
-msgstr ""
-
-msgid "Image URLs"
-msgstr ""
-
-msgid "Image Data"
-msgstr ""
-
-msgid "Gallery HTML"
-msgstr ""
-
-msgid "Gallery Display"
-msgstr ""
-
-msgid "Used when the return value is Gallery HTML. Columns sets the number of columns in the generated gallery HTML. Image file links include modal-friendly data attributes."
-msgstr ""
-
-msgid "CSS class"
-msgstr ""
-
-msgid "Link To"
-msgstr ""
-
-msgid "Image File"
-msgstr ""
-
-msgid "Attachment Page"
-msgstr ""
-
-msgid "Select Gallery Images"
-msgstr ""
-
-msgid "After input"
-msgstr ""
-
-msgid "Shown after the input on edit screens. Use this for short units or separators such as kg, %, or ~. This text is not included in saved values or front-end output."
-msgstr ""
-
-#: ../includes/fields/gallery.php:88
-msgid "Image Size"
-msgstr ""
-
-#: ../includes/fields/gallery.php:183
-msgid "Thumbnail"
-msgstr ""
-
-#: ../includes/fields/gallery.php:184
-msgid "Medium"
-msgstr ""
-
-#: ../includes/fields/gallery.php:185
-msgid "Medium Large"
-msgstr ""
-
-#: ../includes/fields/gallery.php:186
-msgid "Large"
-msgstr ""
-
-#: ../includes/fields/gallery.php:187
-msgid "Full Size"
-msgstr ""
-
-#: ../includes/fields/gallery.php:142
-msgid "Minimum sets the fewest images that can be selected. Maximum sets the most images that can be selected."
-msgstr ""
-
-#: ../includes/fields/loop.php:93
-msgid "Minimum sets the fewest rows that can be added. Maximum sets the most rows that can be added."
-msgstr ""
-
-#: ../includes/fields/relationship.php:125
-msgid "Minimum sets the fewest related items that can be selected. Maximum sets the most related items that can be selected."
-msgstr ""
-
-#: ../includes/fields/user.php:74
-msgid "Minimum sets the fewest users that can be selected. Maximum sets the most users that can be selected."
-msgstr ""
-
-#: ../includes/fields/true_false.php:37
-msgid "Checkbox Label"
-msgstr ""
-
-#: ../includes/fields/true_false.php:39
-msgid "Displayed beside the checkbox on the edit screen."
-msgstr ""
-
-#: includes/fields/post_publish.php
-msgid "Save / Publish (Native)"
-msgstr ""
-
-#: includes/fields/post_publish.php
-msgid "You do not have permission to change save / publish settings."
-msgstr ""
-
-#: includes/fields/post_publish.php
-msgid "Status"
-msgstr ""
-
-#: includes/fields/post_publish.php
-msgid "Current Status"
-msgstr ""
-
-#: includes/fields/post_publish.php
-msgid "Change Status"
-msgstr ""
-
-#: includes/fields/post_publish.php
-msgid "Do not change"
-msgstr ""
-
-#: includes/fields/post_publish.php
-msgid "Change to Draft"
-msgstr ""
-
-#: includes/fields/post_publish.php
-msgid "Change to Pending Review"
-msgstr ""
-
-#: includes/fields/post_publish.php
-msgid "Publish / Schedule"
-msgstr ""
-
-#: includes/fields/post_publish.php
-msgid "Visibility"
-msgstr ""
-
-#: includes/fields/post_publish.php
-msgid "Public"
-msgstr ""
-
-#: includes/fields/post_publish.php
-msgid "Password protected"
-msgstr ""
-
-#: includes/fields/post_publish.php
-msgid "Private"
-msgstr ""
-
-#: includes/fields/post_publish.php
-msgid "Autosaving"
-msgstr ""
-
-#: includes/fields/post_publish.php
-msgid "Password"
-msgstr ""
-
-#: includes/fields/post_publish.php
-msgid "Publish Date"
-msgstr ""
-
-#: includes/fields/post_publish.php
-msgid "Set to current date and time"
-msgstr ""
-
-#: includes/fields/post_publish.php
-msgid "Save Draft"
-msgstr ""
-
-#: includes/fields/post_publish.php
-msgid "Update"
-msgstr ""
-
-#: includes/fields/post_publish.php
-msgid "Submit for Review"
-msgstr ""
-
-#: includes/fields/post_publish.php
-msgid "Publish"
-msgstr ""
-
-#: includes/fields/post_publish.php
-msgid "Schedule"
-msgstr ""
-
-#: includes/fields/post_publish.php
-msgid "Save / Publish Settings"
-msgstr ""
-
-#: includes/fields/post_publish.php
-msgid "Choose which native WordPress save and publish controls are shown in this field."
-msgstr ""
-
-#: includes/fields/post_publish.php
-msgid "Allow status changes"
-msgstr ""
-
-#: includes/fields/post_publish.php
-msgid "Allow visibility changes"
-msgstr ""
-
-#: includes/fields/post_publish.php
-msgid "Allow publish date changes"
-msgstr ""
-
-#: includes/fields/post_publish.php
-msgid "Draft"
-msgstr ""
-
-#: includes/fields/post_publish.php
-msgid "Pending Review"
-msgstr ""
-
-#: includes/fields/post_publish.php
-msgid "Scheduled"
-msgstr ""
-
-#: ../templates/field_html.php
-msgid "Actions"
-msgstr ""
-
-#: ../templates/field_html.php
-msgid "Duplicate"
-msgstr ""
-
-#: templates/admin_head.php
-#: templates/field_html.php
-msgid "Automatically named when saved"
-msgstr ""
-
-#: includes/fields/post_publish.php
-msgid "Allow moving to trash"
-msgstr ""
-
-#: includes/fields/post_publish.php
-msgid "Allowed Trash Roles"
-msgstr ""
-
-#: includes/fields/post_publish.php
-msgid "Select the roles that can move posts to trash from this field. Leave blank to allow any user role that can delete the post."
-msgstr ""
-
-#: includes/fields/post_publish.php
-msgid "Leave blank to allow any role that can delete this post"
-msgstr ""
-
-#: includes/fields/post_publish.php
-msgid "Move to Trash"
-msgstr ""
-
-#: includes/fields/group.php
-msgid "Not specified"
-msgstr ""
-
-#: includes/fields/wp_tag.php
-msgid "Post Tags (Native)"
-msgstr ""
-
-#: includes/fields/featured_image.php
-msgid "Featured Image (Native)"
-msgstr ""
-
-#: includes/fields/phone.php
-msgid "Phone Number"
-msgstr ""
-
-#: includes/fields/post_content.php
-msgid "Post Content (Native)"
-msgstr ""
-
-#: includes/fields/post_content.php
-msgid "Content Editor"
-msgstr ""
-
-#: includes/fields/post_content.php
-msgid "Choose how editors edit the native WordPress content. This field saves to post_content and does not use the Gutenberg / block editor."
-msgstr ""
-
-#: includes/fields/post_content.php
-msgid "Visual editor"
-msgstr ""
-
-#: includes/fields/post_content.php
-msgid "You do not have permission to change the native content."
-msgstr ""
-
-#: includes/fields/wp_category.php
+#: includes/fields/wp_category.php:369
 msgid "Category Display"
 msgstr ""
 
-#: includes/fields/wp_category.php
+#: includes/fields/wp_category.php:378
 msgid "Arrange parent categories horizontally"
 msgstr ""
 
-#: includes/fields/wp_category.php
+#: includes/fields/wp_category.php:388
 msgid "Arrange child and grandchild categories horizontally"
 msgstr ""
 
-#: includes/fields/wp_category.php
+#: includes/fields/wp_category.php:391
 msgid "Leave both unchecked to use the traditional category tree."
 msgstr ""
 
-#: includes/fields/wp_category.php
+#: includes/fields/wp_category.php:398
 msgid "Hide the category search box"
 msgstr ""
 
-#: includes/fields/wp_category.php
+#: includes/fields/wp_category.php:408
 msgid "Hide the selected-only filter"
 msgstr ""
 
-#: includes/fields/wp_tag.php:35
+#: includes/fields/wp_category.php:415
+msgid "Category Adding"
+msgstr ""
+
+#: includes/fields/wp_category.php:424
+msgid "Show + Add category"
+msgstr ""
+
+#: includes/fields/wp_category.php:427
+msgid "Users must also have permission to create terms for the selected taxonomy."
+msgstr ""
+
+#: includes/fields/wp_category.php:430
+msgid "Allowed Add Roles"
+msgstr ""
+
+#: includes/fields/wp_category.php:432
+msgid "Select the roles that can add categories from this field. Leave blank to allow any role that can create terms for this taxonomy."
+msgstr ""
+
+#: includes/fields/wp_category.php:444
+msgid "Leave blank to allow any role that can create categories"
+msgstr ""
+
+#: includes/fields/wp_category.php:470
+msgid "Category Selection"
+msgstr ""
+
+#: includes/fields/wp_category.php:479
+msgid "Selecting a parent also selects all child categories"
+msgstr ""
+
+#: includes/fields/wp_category.php:489
+msgid "Selecting a child also selects its parent categories"
+msgstr ""
+
+#: includes/fields/wp_category.php:577
+msgid "Adding category..."
+msgstr ""
+
+#: includes/fields/wp_category.php:578
+#: includes/init.php:1033
+msgid "Category added."
+msgstr ""
+
+#: includes/fields/wp_category.php:579
+#: includes/init.php:989
+msgid "Enter a category name."
+msgstr ""
+
+#: includes/fields/wp_category.php:580
+#: includes/init.php:976
+#: includes/init.php:995
+#: includes/init.php:1019
+#: includes/init.php:1028
+msgid "Failed to add category."
+msgstr ""
+
+#: includes/fields/wp_tag.php:12
+msgid "Post Tags (Native)"
+msgstr ""
+
+#: includes/fields/wp_tag.php:58
+msgid "Separate tags with commas"
+msgstr ""
+
+#: includes/fields/wp_tag.php:61
 msgid "Choose from the most used tags"
 msgstr ""
 
-#: includes/fields/wp_tag.php:45
+#: includes/fields/wp_tag.php:71
 msgid "No frequently used tags are available yet."
 msgstr ""
 
-#: includes/fields/post_publish.php
-msgid "Preview Changes"
+#: includes/fields/wysiwyg.php:12
+msgid "Wysiwyg Editor"
 msgstr ""
 
-#: includes/fields/post_publish.php
-msgid "Preview"
+#: includes/fields/wysiwyg.php:47
+#: includes/init.php:1216
+msgid "Default"
 msgstr ""
 
-#: includes/fields/post_publish.php
-msgid "Publish or Schedule"
+#: includes/fields/wysiwyg.php:48
+msgid "None (bypass filters)"
 msgstr ""
 
-#: includes/fields/post_publish.php
-msgid "Change to Scheduled"
+#: includes/field_group.php:128
+msgid "Imported"
 msgstr ""
 
-#: includes/fields/post_publish.php
-msgid "Change to Publish or Schedule"
+#: includes/field_group.php:131
+msgid "Skipped"
 msgstr ""
 
-#: templates/admin_head.php
+#: includes/field_group.php:136
+msgid "Nothing to import"
+msgstr ""
+
+#: includes/form.php:141
+#: includes/form.php:814
+#: includes/form.php:951
+msgid "One (or more) of your fields had validation errors. More information is available below."
+msgstr ""
+
+#: includes/form.php:767
+msgid "Please enter a value"
+msgstr ""
+
+#: includes/form.php:768
+msgid "Please enter a valid date (YYYY-MM-DD HH:MM)"
+msgstr ""
+
+#: includes/form.php:769
+msgid "Please enter a valid color HEX (#ff0000)"
+msgstr ""
+
+#: includes/form.php:770
+msgid "Please enter a phone number"
+msgstr ""
+
+#: includes/form.php:771
+msgid "Please enter a valid phone number"
+msgstr ""
+
+#: includes/form.php:772
+msgid "Please enter an email address"
+msgstr ""
+
+#: includes/form.php:773
+msgid "Please enter a valid email address"
+msgstr ""
+
+#: includes/form.php:774
+msgid "Please enter a number"
+msgstr ""
+
+#: includes/form.php:775
+msgid "Please enter a valid number"
+msgstr ""
+
+#: includes/form.php:776
+msgid "Please enter a URL"
+msgstr ""
+
+#: includes/form.php:777
+msgid "Please enter a valid URL"
+msgstr ""
+
+#: includes/form.php:778
+msgid "Please select a condition"
+msgstr ""
+
+#: includes/form.php:779
+msgid "Please select a time"
+msgstr ""
+
+#: includes/form.php:780
+msgid "Please select a valid time"
+msgstr ""
+
+#: includes/form.php:781
+msgid "Please select a language and enter code"
+msgstr ""
+
+#. translators: %s: required item count.
+#: includes/form.php:783
+#, php-format
+msgid "Please select %s item(s)"
+msgstr ""
+
+#. translators: 1: minimum item count, 2: maximum item count.
+#: includes/form.php:785
+#, php-format
+msgid "Please select between %1$s and %2$s items"
+msgstr ""
+
+#: includes/form.php:838
+msgid "Submit"
+msgstr ""
+
+#: includes/init.php:73
+#: templates/page_tools.php:39
+msgid "Field Groups"
+msgstr ""
+
+#: includes/init.php:74
+#: includes/init.php:541
+#: assets/js/block-editor.js:84
+msgid "Field Group"
+msgstr ""
+
+#: includes/init.php:75
+msgid "atshift Fields"
+msgstr ""
+
+#: includes/init.php:76
+msgid "Add New Field Group"
+msgstr ""
+
+#: includes/init.php:77
+msgid "Edit Field Group"
+msgstr ""
+
+#: includes/init.php:78
+msgid "New Field Group"
+msgstr ""
+
+#: includes/init.php:79
+msgid "View Field Group"
+msgstr ""
+
+#: includes/init.php:80
+msgid "Search Field Groups"
+msgstr ""
+
+#: includes/init.php:81
+msgid "No Field Groups found"
+msgstr ""
+
+#: includes/init.php:82
+msgid "No Field Groups found in Trash"
+msgstr ""
+
+#: includes/init.php:348
+msgid "This will delete all atshift Fields data. Are you sure?"
+msgstr ""
+
+#: includes/init.php:385
+msgid "CFS Field Groups"
+msgstr ""
+
+#. translators: %s: field group title.
+#: includes/init.php:521
+#, php-format
+msgid "CFS Field Group: %s"
+msgstr ""
+
+#: includes/init.php:540
+#: assets/js/block-editor.js:63
+msgid "Displays a CFS field group."
+msgstr ""
+
+#: includes/init.php:542
+#: includes/init.php:760
+#: assets/js/block-editor.js:85
+msgid "Fields"
+msgstr ""
+
+#: includes/init.php:543
+#: assets/js/block-editor.js:87
+msgid "No fields in this group."
+msgstr ""
+
+#: includes/init.php:544
+msgid "Fields could not be saved. Another edit may have changed them. Keep a copy of your changes and reload before saving."
+msgstr ""
+
+#: includes/init.php:748
+#: templates/page_tools.php:22
+msgid "atshift Fields Tool"
+msgstr ""
+
+#: includes/init.php:761
+msgid "Placement Rules"
+msgstr ""
+
+#: includes/init.php:762
+msgid "Extras"
+msgstr ""
+
+#: includes/init.php:874
+msgid "The field group form exceeded the server input limit, so field settings were not saved to avoid data loss. PHP max_input_vars is commonly 1000 by default. Placement Rules and Extras were saved only if they reached the server. Reduce the number of fields or increase max_input_vars in php.ini, .user.ini, .htaccess, or your server settings."
+msgstr ""
+
+#: includes/init.php:878
+msgid "CFS save warning:"
+msgstr ""
+
+#: includes/init.php:898
+msgid "Saved, but this field group has no placement rules. It will appear on all editable post screens, so set a Post Type or another placement rule unless that is intentional."
+msgstr ""
+
+#: includes/init.php:902
+msgid "CFS placement warning:"
+msgstr ""
+
+#: includes/init.php:1005
+msgid "You do not have permission to add categories."
+msgstr ""
+
+#: includes/init.php:1067
+msgid "Title"
+msgstr ""
+
+#: includes/init.php:1068
+msgid "Placement"
+msgstr ""
+
+#: includes/init.php:1082
+#: templates/meta_box_rules.php:449
+msgid "User Roles"
+msgstr ""
+
+#: includes/init.php:1083
+#: templates/meta_box_rules.php:481
+msgid "Posts"
+msgstr ""
+
+#: includes/init.php:1084
+msgid "Term IDs"
+msgstr ""
+
+#: includes/init.php:1085
+#: templates/meta_box_rules.php:541
+msgid "Page Templates"
+msgstr ""
+
+#: includes/init.php:1086
+#: templates/meta_box_rules.php:416
+msgid "Post Formats"
+msgstr ""
+
+#: includes/init.php:1098
+msgid "No placement rules"
+msgstr ""
+
+#: includes/init.php:1098
+msgid "This field group will appear on all editable post screens."
+msgstr ""
+
+#: includes/revision.php:30
+msgid "Post Meta"
+msgstr ""
+
+#: includes/write-guard.php:18
+msgid "Fields are being saved in another request. Please retry."
+msgstr ""
+
+#: includes/write-guard.php:81
+msgid "Fields changed since they were loaded. Reload before saving."
+msgstr ""
+
+#: templates/admin_head.php:32
+msgid "New Field"
+msgstr ""
+
+#: templates/admin_head.php:57
+msgid "Tabs, loops, accordions, conditional groups, and horizontal groups cannot be placed inside a horizontal group."
+msgstr ""
+
+#: templates/admin_head.php:58
+msgid "A Box Group can contain input fields and conditional groups, but not tabs, loops, or other layout groups."
+msgstr ""
+
+#: templates/admin_head.php:59
+msgid "Box groups cannot be placed inside a horizontal group."
+msgstr ""
+
+#: templates/admin_head.php:60
+msgid "Tabs cannot be placed inside an accordion."
+msgstr ""
+
+#: templates/admin_head.php:61
+msgid "Tabs and conditional groups cannot be placed inside a Conditional Group."
+msgstr ""
+
+#: templates/admin_head.php:62
+#: templates/field_html.php:174
+msgid "Add new field below"
+msgstr ""
+
+#: templates/admin_head.php:63
+msgid "Add field inside"
+msgstr ""
+
+#: templates/admin_head.php:64
+msgid "Add this field?"
+msgstr ""
+
+#: templates/admin_head.php:65
+msgid "Delete this field? This action cannot be undone."
+msgstr ""
+
+#: templates/admin_head.php:66
+msgid "This field name is duplicated. Use a unique field name."
+msgstr ""
+
+#. translators: %s: comma-separated duplicate field names.
+#: templates/admin_head.php:68
+#, php-format
+msgid "Duplicate field names found: %s. Field names must be unique before saving."
+msgstr ""
+
+#: templates/admin_head.php:69
+msgid "Enter a tab label."
+msgstr ""
+
+#: templates/admin_head.php:70
+msgid "Some tab labels are empty. Saving will continue, but labels help identify tabs."
+msgstr ""
+
+#: templates/admin_head.php:71
+msgid "Add at least one field to this tab group."
+msgstr ""
+
+#: templates/admin_head.php:73
+msgid "Add at least one field to this loop group."
+msgstr ""
+
+#: templates/admin_head.php:74
+msgid "Add at least one field to this accordion group."
+msgstr ""
+
+#: templates/admin_head.php:75
+msgid "Add at least one field to this box group."
+msgstr ""
+
+#: templates/admin_head.php:76
+msgid "Set conditions and add fields to each condition."
+msgstr ""
+
+#: templates/admin_head.php:77
+msgid "Add fields to each condition."
+msgstr ""
+
+#: templates/admin_head.php:78
+msgid "Create two or more conditions, then add fields to each condition."
+msgstr ""
+
+#: templates/admin_head.php:79
+msgid "Add fields to each empty condition."
+msgstr ""
+
+#: templates/admin_head.php:80
+#: templates/field_html.php:25
+msgid "Automatically named when saved"
+msgstr ""
+
+#: templates/admin_head.php:81
+msgid "Select at least one post type in Placement Rules first."
+msgstr ""
+
+#: templates/admin_head.php:82
+msgid "Detecting meta boxes..."
+msgstr ""
+
+#: templates/admin_head.php:83
+msgid "Meta box detection failed. Please try again."
+msgstr ""
+
+#: templates/admin_head.php:84
+msgid "No classic meta boxes were detected."
+msgstr ""
+
+#: templates/admin_head.php:85
+msgid "Select a detected meta box"
+msgstr ""
+
+#. translators: %s: post type labels.
+#: templates/admin_head.php:87
+#, php-format
+msgid "Available on: %s"
+msgstr ""
+
+#: templates/admin_head.php:89
+msgid "Already selected in another Classic Meta Box Placement field."
+msgstr ""
+
+#: templates/admin_head.php:90
+msgid "Unnamed condition"
+msgstr ""
+
+#. translators: %s: conditional choice label.
+#: templates/admin_head.php:92
+#, php-format
+msgid "Condition \"%s\""
+msgstr ""
+
+#: templates/admin_head.php:93
+#: templates/field_html.php:59
+msgid "Open field settings"
+msgstr ""
+
+#: templates/admin_head.php:94
+msgid "Close field settings"
+msgstr ""
+
+#: templates/admin_head.php:95
 msgid "The number of input fields is large, and some field group settings may not be saved. PHP max_input_vars is commonly 1000 by default. Reduce the number of fields or increase max_input_vars in php.ini, .user.ini, .htaccess, or your server settings."
 msgstr ""
 
-#: templates/admin_head.php
+#. translators: 1: current input count, 2: max_input_vars value.
+#: templates/admin_head.php:97
 #, php-format
 msgid "Current inputs: %1$s / max_input_vars: %2$s"
 msgstr ""
 
-#: templates/meta_box_extras.php
+#: templates/admin_head.php:99
+#: templates/field_html.php:30
+msgid "TAB"
+msgstr ""
+
+#: templates/admin_head.php:100
+#: templates/field_html.php:31
+msgid "LOOP"
+msgstr ""
+
+#: templates/admin_head.php:101
+#: templates/field_html.php:32
+msgid "GROUP"
+msgstr ""
+
+#: templates/admin_head.php:102
+#: templates/field_html.php:33
+msgid "BOX"
+msgstr ""
+
+#: templates/admin_head.php:103
+#: templates/field_html.php:34
+msgid "ACCORDION"
+msgstr ""
+
+#: templates/admin_head.php:104
+#: templates/field_html.php:35
+msgid "CONDITION"
+msgstr ""
+
+#: templates/credits.php:12
+msgid "Add and organize user profile fields in an attractive layout."
+msgstr ""
+
+#: templates/credits.php:13
+msgid "Customize your WordPress login screen with a stylish design."
+msgstr ""
+
+#: templates/credits.php:14
+msgid "Create feeds for your site content. Include values from atshift Fields."
+msgstr ""
+
+#: templates/credits.php:15
+msgid "Build organization and membership sites. Manage site members and access to content."
+msgstr ""
+
+#: templates/credits.php:19
+msgid "Related atshift plugins"
+msgstr ""
+
+#: templates/field_html.php:73
+msgid "A meta box is a settings or input box added to the WordPress post edit screen by a third-party plugin. This field is only for repositioning and moving a third-party meta box into an atshift Fields field group."
+msgstr ""
+
+#: templates/field_html.php:84
+msgid "Label"
+msgstr ""
+
+#: templates/field_html.php:86
+msgid "The field label that editors will see."
+msgstr ""
+
+#: templates/field_html.php:93
+msgid "Name"
+msgstr ""
+
+#: templates/field_html.php:96
+msgid "The field name is passed into get() to retrieve values. Use only lowercase letters, numbers, and underscores."
+msgstr ""
+
+#: templates/field_html.php:120
+msgid "Field Type"
+msgstr ""
+
+#: templates/field_html.php:136
+msgid "Display for choice"
+msgstr ""
+
+#: templates/field_html.php:137
+msgid "Choose the parent Conditional Group value that displays this field."
+msgstr ""
+
+#: templates/field_html.php:154
+msgid "Notes"
+msgstr ""
+
+#: templates/field_html.php:156
+msgid "Notes for editors during data entry"
+msgstr ""
+
+#: templates/field_html.php:177
+msgid "Actions"
+msgstr ""
+
+#: templates/field_html.php:183
+msgid "Duplicate"
+msgstr ""
+
+#: templates/meta_box_extras.php:58
+msgid "All roles"
+msgstr ""
+
+#: templates/meta_box_extras.php:59
+msgid "All roles except Administrators / Web administrators"
+msgstr ""
+
+#: templates/meta_box_extras.php:60
+msgid "Selected roles only"
+msgstr ""
+
+#: templates/meta_box_extras.php:185
+msgid "Already controlled by a native field in this field group."
+msgstr ""
+
+#. translators: %s: Field group title.
+#: templates/meta_box_extras.php:190
+#, php-format
+msgid "Already controlled by \"%s\"."
+msgstr ""
+
+#: templates/meta_box_extras.php:249
+msgid "Select roles when using selected roles only"
+msgstr ""
+
+#: templates/meta_box_extras.php:283
+msgid "Order"
+msgstr ""
+
+#: templates/meta_box_extras.php:285
+msgid "The field group with the lowest order will appear first."
+msgstr ""
+
+#: templates/meta_box_extras.php:295
+msgid "Field Group Position"
+msgstr ""
+
+#: templates/meta_box_extras.php:301
+msgid "Controls where this field group appears on the edit screen."
+msgstr ""
+
+#: templates/meta_box_extras.php:309
+msgid "Native Editor Display Settings"
+msgstr ""
+
+#: templates/meta_box_extras.php:313
+msgid "These settings hide native WordPress editor sections for matching posts, regardless of where this field group is displayed."
+msgstr ""
+
+#: templates/meta_box_extras.php:317
+msgid "Screen Layout"
+msgstr ""
+
+#: templates/meta_box_extras.php:319
+msgid "Hide the content editor (also hides the Gutenberg / block editor for matching posts)"
+msgstr ""
+
+#: templates/meta_box_extras.php:321
+msgid "Force the post edit screen layout to 1 column"
+msgstr ""
+
+#: templates/meta_box_extras.php:322
+msgid "Third-party side meta boxes are not hidden; in the 1-column layout, they appear below the main editor area."
+msgstr ""
+
+#: templates/meta_box_extras.php:328
+msgid "Side Sections"
+msgstr ""
+
+#: templates/meta_box_extras.php:330
+msgid "Hide categories"
+msgstr ""
+
+#: templates/meta_box_extras.php:331
+msgid "Hide global categories"
+msgstr ""
+
+#: templates/meta_box_extras.php:332
+msgid "Hide tags"
+msgstr ""
+
+#: templates/meta_box_extras.php:333
+msgid "Hide featured image"
+msgstr ""
+
+#: templates/meta_box_extras.php:334
+msgid "Hide page attributes"
+msgstr ""
+
+#: templates/meta_box_extras.php:335
+msgid "Hide format"
+msgstr ""
+
+#: templates/meta_box_extras.php:338
+#: templates/meta_box_extras.php:356
+msgid "Hiding behavior"
+msgstr ""
+
+#: templates/meta_box_extras.php:343
+msgid "Main Sections"
+msgstr ""
+
+#: templates/meta_box_extras.php:345
+msgid "Hide permalink"
+msgstr ""
+
+#: templates/meta_box_extras.php:346
+msgid "Hide excerpt"
+msgstr ""
+
+#: templates/meta_box_extras.php:347
+msgid "Hide discussion"
+msgstr ""
+
+#: templates/meta_box_extras.php:348
+msgid "Hide trackbacks"
+msgstr ""
+
+#: templates/meta_box_extras.php:349
+msgid "Hide comments"
+msgstr ""
+
+#: templates/meta_box_extras.php:350
 msgid "Hide revisions"
 msgstr ""
 
-#: includes/init.php
-msgid "The field group form exceeded the server input limit, so field settings were not saved to avoid data loss. PHP max_input_vars is commonly 1000 by default. Placement Rules and Extras were saved only if they reached the server. Reduce the number of fields or increase max_input_vars in php.ini, .user.ini, .htaccess, or your server settings."
+#: templates/meta_box_extras.php:351
+msgid "Hide author"
 msgstr ""
 
-#: includes/init.php
-msgid "CFS save warning:"
+#: templates/meta_box_extras.php:352
+msgid "Hide slug"
 msgstr ""
 
-#: includes/fields/wp_category.php
-msgid "+ Add category"
+#: templates/meta_box_extras.php:353
+msgid "Hide custom fields"
 msgstr ""
 
-#: includes/fields/wp_category.php
-msgid "Category name"
+#: templates/meta_box_fields.php:68
+msgid "Add New Field"
 msgstr ""
 
-#: includes/fields/wp_category.php
-msgid "Parent category"
+#: templates/meta_box_rules.php:9
+msgid "equals"
 msgstr ""
 
-#: includes/fields/wp_category.php
-msgid "Add category"
+#: templates/meta_box_rules.php:10
+msgid "is not"
 msgstr ""
 
-#: includes/fields/wp_category.php
-msgid "Cancel"
+#: templates/meta_box_rules.php:62
+msgid "Standard"
 msgstr ""
 
-#: includes/fields/wp_category.php
-msgid "Category Adding"
+#. translators: %s: Maximum number of selected items.
+#: templates/meta_box_rules.php:278
+#, php-format
+msgid "%s allowed"
 msgstr ""
 
-#: includes/fields/wp_category.php
-msgid "Show + Add category"
+#: templates/meta_box_rules.php:291
+msgid "The results could not be loaded."
 msgstr ""
 
-#: includes/fields/wp_category.php
-msgid "Users must also have permission to create terms for the selected taxonomy."
+#: templates/meta_box_rules.php:297
+#: templates/meta_box_rules.php:322
+msgid "Please enter 1 more character"
 msgstr ""
 
-#: includes/fields/wp_category.php
-msgid "Allowed Add Roles"
+#. translators: %s: Number of additional characters required.
+#: templates/meta_box_rules.php:301
+#: templates/meta_box_rules.php:326
+#, php-format
+msgid "Please enter %s or more characters"
 msgstr ""
 
-#: includes/fields/wp_category.php
-msgid "Select the roles that can add categories from this field. Leave blank to allow any role that can create terms for this taxonomy."
+#: templates/meta_box_rules.php:304
+msgid "Loading more results..."
 msgstr ""
 
-#: includes/fields/wp_category.php
-msgid "Leave blank to allow any role that can create categories"
+#: templates/meta_box_rules.php:307
+#: templates/meta_box_rules.php:332
+msgid "No results found"
 msgstr ""
 
-#: includes/fields/wp_category.php
-msgid "Adding category..."
+#: templates/meta_box_rules.php:310
+#: templates/meta_box_rules.php:335
+msgid "Searching..."
 msgstr ""
 
-#: includes/fields/wp_category.php includes/init.php
-msgid "Category added."
+#: templates/meta_box_rules.php:344
+#: templates/meta_box_rules.php:352
+msgid "Leave blank to skip this rule"
 msgstr ""
 
-#: includes/fields/wp_category.php includes/init.php
-msgid "Enter a category name."
+#: templates/meta_box_rules.php:509
+msgid "Taxonomy Terms"
 msgstr ""
 
-#: includes/fields/wp_category.php includes/init.php
-msgid "Failed to add category."
+#: templates/page_ai.php:6
+msgid "Use WordPress 6.9 or later and activate the official MCP Adapter before connecting your AI. All access is off by default and respects the connected account and applicable Fields groups."
 msgstr ""
 
-#: includes/init.php
-msgid "You do not have permission to add categories."
+#: templates/page_ai.php:9
+msgid "The Abilities API or MCP Adapter is unavailable. Ordinary Fields editing is unaffected."
 msgstr ""
 
-#: includes/fields/embed_code.php
-msgid "Embed Code"
+#: templates/page_ai.php:15
+msgid "Enable field reading and validation"
 msgstr ""
 
-#: includes/fields/embed_code.php
-msgid "Paste iframe embed code here"
+#: templates/page_ai.php:16
+msgid "Allow saving draft fields and Loop rows"
 msgstr ""
 
-#: includes/fields/embed_code.php
-msgid "Allowed Providers"
+#: templates/page_ai.php:17
+msgid "Allow file uploads for configured media fields"
 msgstr ""
 
-#: includes/fields/embed_code.php
-msgid "Select the iframe embed providers allowed for this field. Script-based embeds are not supported."
+#: templates/page_ai.php:18
+msgid "Allow term creation for configured taxonomy fields"
 msgstr ""
 
-#: includes/fields/embed_code.php
-msgid "Default: all supported providers"
+#: templates/page_ai.php:19
+msgid "Allow explicit publication through a configured Save / Publish field"
 msgstr ""
 
-#: includes/fields/embed_code.php
-msgid "Select the roles that can enter or change embed code. If left blank, only administrators can edit this field."
+#: templates/page_ai.php:20
+msgid "Allow confirmed updates to published, private and scheduled articles"
 msgstr ""
 
-#: includes/fields/shortcode.php
-msgid "Select the roles that can enter or change shortcodes. If left blank, only administrators can edit this field."
+#: templates/page_ai.php:29
+msgid "Connect your AI"
 msgstr ""
 
-#: includes/fields/embed_code.php includes/fields/shortcode.php
-msgid "Default: administrators only"
+#: templates/page_ai.php:31
+msgid "Use HTTPS and a dedicated WordPress account with only the permissions needed. Create an application password in that account profile and enter it only in the AI client connection settings, never in a chat. The default Adapter uses HTTP Basic authentication, not a Bearer key or OAuth."
 msgstr ""
 
-#: includes/fields/embed_code.php
-msgid "Google Maps"
+#: templates/page_ai.php:32
+msgid "Profile and application passwords"
 msgstr ""
 
-#: includes/fields/embed_code.php
-msgid "YouTube"
+#: templates/page_ai.php:33
+msgid "Download AI guide"
 msgstr ""
 
-#: includes/fields/embed_code.php
-msgid "Vimeo"
+#: templates/page_tools.php:25
+#: templates/page_tools.php:46
+msgid "Export"
 msgstr ""
 
-#: includes/fields/embed_code.php
-msgid "OpenStreetMap"
+#: templates/page_tools.php:26
+#: templates/page_tools.php:66
+msgid "Import"
 msgstr ""
 
-#: includes/fields/embed_code.php
-msgid "Google Calendar"
+#: templates/page_tools.php:27
+msgid "Reset"
 msgstr ""
 
-#: includes/fields/embed_code.php
-msgid "Google Forms"
+#: templates/page_tools.php:35
+msgid "Select the field groups you want to export, press the button, then save the displayed code. You can select multiple items."
 msgstr ""
 
-#: includes/fields/embed_code.php
-msgid "Spotify"
+#: templates/page_tools.php:51
+msgid "Export Code"
 msgstr ""
 
-#: includes/fields/embed_code.php
-msgid "SoundCloud"
+#: templates/page_tools.php:60
+msgid "Paste the exported field group code into the input field below, then press the button."
 msgstr ""
 
-#: ../cfs.php:198
-msgid "Translate"
+#: templates/page_tools.php:63
+msgid "Import Code"
 msgstr ""
 
-#: ../cfs.php:204
-msgid "Output Reference"
+#: templates/page_tools.php:64
+msgid "Paste the import code here"
 msgstr ""
 
-#: ../includes/fields/loop.php
-msgid "Move row up"
+#: templates/page_tools.php:75
+msgid "Reset and deactivate."
 msgstr ""
 
-#: ../includes/fields/loop.php
-msgid "Move row down"
+#: templates/page_tools.php:76
+msgid "This will delete all atshift Fields data and deactivate the plugin."
+msgstr ""
+
+#: templates/page_tools.php:77
+msgid "Delete everything"
 msgstr ""

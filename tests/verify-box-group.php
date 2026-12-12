@@ -27,7 +27,7 @@ $check( 'Accordion value' === $values['accordion_text'] && 'Conditional value' =
 $check( ! isset( $values[ $names['contact_box'] ] ) && ! isset( $values['items'][0][ $names['item_box'] ] ), 'Box groups create no value wrappers or metadata' );
 
 $method = new ReflectionMethod( CFS()->form, 'validate_submission' );
-$method->setAccessible( true );
+if ( PHP_VERSION_ID < 80100 ) { $method->setAccessible( true ); }
 $data = [
     $ids['contact_name'] => [ 'value' => 'Alex' ],
     $ids['contact_email'] => [ 'value' => 'alex@example.invalid' ],
@@ -114,7 +114,7 @@ wp_delete_post( $restrictions, true );
 
 foreach ( [ 'submission_errors' => [ 'contact_email' ], 'submitted_values' => [ $ids['contact_name'] => 'Unsaved corrected name' ] ] as $property => $value ) {
     $reflection = new ReflectionProperty( CFS()->form, $property );
-    $reflection->setAccessible( true );
+    if ( PHP_VERSION_ID < 80100 ) { $reflection->setAccessible( true ); }
     $reflection->setValue( CFS()->form, $value );
 }
 add_filter( 'atshift_cfs_get_input_fields', [ CFS()->form, 'restore_submitted_values' ], 20, 2 );

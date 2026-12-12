@@ -56,8 +56,7 @@ msgstr ""
 
 #: ../templates/admin_head.php:50
 #, fuzzy
-msgid ""
-"Tabs and conditional groups cannot be placed inside a Conditional Group."
+msgid "Tabs and conditional groups cannot be placed inside a Conditional Group."
 msgstr "زبانه‌ها، حلقه‌ها و گروه‌های افقی را نمی‌توان داخل یک گروه افقی قرار داد."
 
 #: ../includes/field.php:16 ../includes/fields/text.php:8
@@ -189,12 +188,8 @@ msgstr "افزودن ردیف"
 msgid "Limits"
 msgstr "محدودیت ها"
 
-msgid ""
-"Minimum sets the fewest terms that can be selected. Maximum sets the most "
-"terms that can be selected."
-msgstr ""
-"حداقل کمترین تعداد واژه‌هایی را تعیین می‌کند که می‌توان انتخاب کرد. حداکثر "
-"بیشترین تعداد واژه‌هایی را تعیین می‌کند که می‌توان انتخاب کرد."
+msgid "Minimum sets the fewest terms that can be selected. Maximum sets the most terms that can be selected."
+msgstr "حداقل کمترین تعداد واژه‌هایی را تعیین می‌کند که می‌توان انتخاب کرد. حداکثر بیشترین تعداد واژه‌هایی را تعیین می‌کند که می‌توان انتخاب کرد."
 
 #: ../includes/fields/relationship.php:8
 msgid "Relationship"
@@ -427,12 +422,8 @@ msgid "Name"
 msgstr "نام"
 
 #: ../templates/field_html.php:42
-msgid ""
-"The field name is passed into get() to retrieve values. Use only lowercase "
-"letters, numbers, and underscores."
-msgstr ""
-"نام فیلد توسط فرمان get() جهت بازیابی مقادیر ارسال می شود. لطفا فقط از حروف "
-"کوچک، اعداد و علائم تاکیدی استفاده کنید."
+msgid "The field name is passed into get() to retrieve values. Use only lowercase letters, numbers, and underscores."
+msgstr "نام فیلد توسط فرمان get() جهت بازیابی مقادیر ارسال می شود. لطفا فقط از حروف کوچک، اعداد و علائم تاکیدی استفاده کنید."
 
 #: ../templates/field_html.php:49
 msgid "Field Type"
@@ -482,8 +473,7 @@ msgstr "سیده"
 #: ../templates/meta_box_extras.php:287
 #, fuzzy
 msgid "Controls where this field group appears on the edit screen."
-msgstr ""
-"این گروه فیلد می‌تواند با همه صفحه‌های قابل ویرایش نوشته مطابقت پیدا کند."
+msgstr "این گروه فیلد می‌تواند با همه صفحه‌های قابل ویرایش نوشته مطابقت پیدا کند."
 
 #: ../templates/meta_box_extras.php:293
 #, fuzzy
@@ -491,9 +481,7 @@ msgid "Native Editor Display Settings"
 msgstr "نمایش تنظیمات"
 
 #: ../templates/meta_box_extras.php:298
-msgid ""
-"These settings hide native WordPress editor sections for matching posts, "
-"regardless of where this field group is displayed."
+msgid "These settings hide native WordPress editor sections for matching posts, regardless of where this field group is displayed."
 msgstr ""
 
 #  msgid "Use This File"
@@ -542,12 +530,8 @@ msgstr ""
 #  msgid "Attach file"
 #  msgstr "پیوست فایل"
 #: ../templates/meta_box_extras.php:64
-msgid ""
-"Hide the content editor (also hides the Gutenberg / block editor for "
-"matching posts)"
-msgstr ""
-"پنهان کردن ویرایشگر محتوا (برای نوشته‌های منطبق، Gutenberg / ویرایشگر بلوک را "
-"نیز پنهان می‌کند)"
+msgid "Hide the content editor (also hides the Gutenberg / block editor for matching posts)"
+msgstr "پنهان کردن ویرایشگر محتوا (برای نوشته‌های منطبق، Gutenberg / ویرایشگر بلوک را نیز پنهان می‌کند)"
 
 #: ../templates/meta_box_extras.php:78
 msgid "Hide page attributes"
@@ -558,9 +542,7 @@ msgid "Force the post edit screen layout to 1 column"
 msgstr ""
 
 #: ../templates/meta_box_extras.php:309
-msgid ""
-"Third-party side meta boxes are not hidden; in the 1-column layout, they "
-"appear below the main editor area."
+msgid "Third-party side meta boxes are not hidden; in the 1-column layout, they appear below the main editor area."
 msgstr ""
 
 #: ../templates/meta_box_extras.php:93
@@ -736,12 +718,8 @@ msgid "Export"
 msgstr "دریافت خروجی"
 
 #: ../templates/page_tools.php:96
-msgid ""
-"Select the field groups you want to export, press the button, then save the "
-"displayed code. You can select multiple items."
-msgstr ""
-"گروه‌های فیلدی را که می‌خواهید برون‌بری کنید انتخاب کنید، دکمه را فشار دهید و "
-"کد نمایش‌داده‌شده را ذخیره کنید. می‌توانید چند مورد را هم‌زمان انتخاب کنید."
+msgid "Select the field groups you want to export, press the button, then save the displayed code. You can select multiple items."
+msgstr "گروه‌های فیلدی را که می‌خواهید برون‌بری کنید انتخاب کنید، دکمه را فشار دهید و کد نمایش‌داده‌شده را ذخیره کنید. می‌توانید چند مورد را هم‌زمان انتخاب کنید."
 
 #: ../templates/page_tools.php:112
 msgid "Export Code"
@@ -752,12 +730,8 @@ msgid "Import"
 msgstr "وارد کردن"
 
 #: ../templates/page_tools.php:122
-msgid ""
-"Paste the exported field group code into the input field below, then press "
-"the button."
-msgstr ""
-"کد گروه فیلد برون‌بری‌شده را در فیلد ورودی زیر جای‌گذاری کنید و سپس دکمه را "
-"فشار دهید."
+msgid "Paste the exported field group code into the input field below, then press the button."
+msgstr "کد گروه فیلد برون‌بری‌شده را در فیلد ورودی زیر جای‌گذاری کنید و سپس دکمه را فشار دهید."
 
 #: ../templates/page_tools.php:125
 msgid "Import Code"
@@ -777,9 +751,7 @@ msgstr "بازنشانی و غیرفعال سازی."
 
 #: ../templates/page_tools.php:123
 msgid "This will delete all at-shift CFS data and deactivate the plugin."
-msgstr ""
-"با این کار همهٔ داده‌های at-shift CFS به‌طور کامل حذف می‌شود و افزونه غیرفعال و "
-"بازنشانی می‌شود."
+msgstr "با این کار همهٔ داده‌های at-shift CFS به‌طور کامل حذف می‌شود و افزونه غیرفعال و بازنشانی می‌شود."
 
 #: ../templates/page_tools.php:24
 msgid "This will delete all at-shift CFS data. Are you sure?"
@@ -821,12 +793,8 @@ msgstr "دکمه رادیویی"
 msgid "Select2"
 msgstr "Select2"
 
-msgid ""
-"Displays the select field with Select2. This makes long choice lists easier "
-"to search and select on edit screens."
-msgstr ""
-"فیلد انتخاب را با Select2 نمایش می‌دهد. این کار جست‌وجو و انتخاب در فهرست‌های "
-"طولانی گزینه‌ها را در صفحه‌های ویرایش آسان‌تر می‌کند."
+msgid "Displays the select field with Select2. This makes long choice lists easier to search and select on edit screens."
+msgstr "فیلد انتخاب را با Select2 نمایش می‌دهد. این کار جست‌وجو و انتخاب در فهرست‌های طولانی گزینه‌ها را در صفحه‌های ویرایش آسان‌تر می‌کند."
 
 #: ../includes/fields/select.php:142
 msgid "Render this field with Select2"
@@ -849,11 +817,8 @@ msgid "Limit terms to the following taxonomies"
 msgstr "محدود کردن ترم‌ها به طبقه‌بندی‌های زیر"
 
 #: ../includes/form.php:247
-msgid ""
-"One (or more) of your fields had validation errors. More information is "
-"available below."
-msgstr ""
-"یک یا چند فیلد دارای خطای اعتبارسنجی است. اطلاعات بیشتر در ادامه موجود است."
+msgid "One (or more) of your fields had validation errors. More information is available below."
+msgstr "یک یا چند فیلد دارای خطای اعتبارسنجی است. اطلاعات بیشتر در ادامه موجود است."
 
 #: ../includes/form.php:444
 msgid "Toggle row visibility"
@@ -887,12 +852,8 @@ msgstr "Number"
 msgid "Number Settings"
 msgstr "Number Settings"
 
-msgid ""
-"Minimum sets the lowest allowed value. Maximum sets the highest allowed "
-"value. Step sets the allowed interval between values, such as 1, 0.1, or 5."
-msgstr ""
-"حداقل پایین‌ترین مقدار مجاز را تعیین می‌کند. حداکثر بالاترین مقدار مجاز را "
-"تعیین می‌کند. گام فاصلهٔ مجاز بین مقدارها را تعیین می‌کند، مانند 1، 0.1 یا 5."
+msgid "Minimum sets the lowest allowed value. Maximum sets the highest allowed value. Step sets the allowed interval between values, such as 1, 0.1, or 5."
+msgstr "حداقل پایین‌ترین مقدار مجاز را تعیین می‌کند. حداکثر بالاترین مقدار مجاز را تعیین می‌کند. گام فاصلهٔ مجاز بین مقدارها را تعیین می‌کند، مانند 1، 0.1 یا 5."
 
 msgid "Minimum"
 msgstr "حداقل"
@@ -998,16 +959,11 @@ msgstr "شما مجوز تغییر عنوان بومی را ندارید."
 msgid "Allowed User Role Groups"
 msgstr "گروه‌های نقش کاربری مجاز"
 
-msgid ""
-"Select the roles that can change the native title. Leave blank to allow any "
-"user role that can edit the post."
-msgstr ""
-"نقش‌هایی را انتخاب کنید که می‌توانند عنوان بومی را تغییر دهند. برای اجازه دادن "
-"به هر نقش کاربری که می‌تواند نوشته را ویرایش کند، خالی بگذارید."
+msgid "Select the roles that can change the native title. Leave blank to allow any user role that can edit the post."
+msgstr "نقش‌هایی را انتخاب کنید که می‌توانند عنوان بومی را تغییر دهند. برای اجازه دادن به هر نقش کاربری که می‌تواند نوشته را ویرایش کند، خالی بگذارید."
 
 msgid "Leave blank to allow any role that can edit this post"
-msgstr ""
-"برای اجازه دادن به هر نقشی که می‌تواند این نوشته را ویرایش کند، خالی بگذارید"
+msgstr "برای اجازه دادن به هر نقشی که می‌تواند این نوشته را ویرایش کند، خالی بگذارید"
 
 msgid "Post Categories"
 msgstr "دسته‌های نوشته"
@@ -1048,30 +1004,17 @@ msgstr "با انتخاب دسته فرزند، دسته‌های والد آن 
 msgid "CFS placement warning:"
 msgstr "هشدار جای‌گذاری CFS:"
 
-msgid ""
-"This field group has no placement rules. It will appear on all editable post "
-"screens, so set a Post Type or another placement rule unless that is "
-"intentional."
-msgstr ""
-"این گروه فیلد هیچ قانون جای‌گذاری ندارد. ممکن است با همه صفحه‌های قابل ویرایش "
-"نوشته مطابقت پیدا کند؛ بنابراین اگر عمدی نیست، یک نوع نوشته یا قانون "
-"جای‌گذاری دیگر تعیین کنید."
+msgid "This field group has no placement rules. It will appear on all editable post screens, so set a Post Type or another placement rule unless that is intentional."
+msgstr "این گروه فیلد هیچ قانون جای‌گذاری ندارد. ممکن است با همه صفحه‌های قابل ویرایش نوشته مطابقت پیدا کند؛ بنابراین اگر عمدی نیست، یک نوع نوشته یا قانون جای‌گذاری دیگر تعیین کنید."
 
-msgid ""
-"Saved, but this field group has no placement rules. It will appear on all "
-"editable post screens, so set a Post Type or another placement rule unless "
-"that is intentional."
-msgstr ""
-"ذخیره شد، اما این گروه فیلد هیچ قانون جای‌گذاری ندارد. ممکن است با همه "
-"صفحه‌های قابل ویرایش نوشته مطابقت پیدا کند؛ بنابراین اگر عمدی نیست، یک نوع "
-"نوشته یا قانون جای‌گذاری دیگر تعیین کنید."
+msgid "Saved, but this field group has no placement rules. It will appear on all editable post screens, so set a Post Type or another placement rule unless that is intentional."
+msgstr "ذخیره شد، اما این گروه فیلد هیچ قانون جای‌گذاری ندارد. ممکن است با همه صفحه‌های قابل ویرایش نوشته مطابقت پیدا کند؛ بنابراین اگر عمدی نیست، یک نوع نوشته یا قانون جای‌گذاری دیگر تعیین کنید."
 
 msgid "No placement rules"
 msgstr "بدون قانون جای‌گذاری"
 
 msgid "This field group will appear on all editable post screens."
-msgstr ""
-"این گروه فیلد می‌تواند با همه صفحه‌های قابل ویرایش نوشته مطابقت پیدا کند."
+msgstr "این گروه فیلد می‌تواند با همه صفحه‌های قابل ویرایش نوشته مطابقت پیدا کند."
 
 msgid "A newer version %s is available on GitHub."
 msgstr "نسخه جدیدتر %s در GitHub در دسترس است."
@@ -1105,9 +1048,7 @@ msgstr ""
 msgid "Add fields to each empty condition."
 msgstr ""
 
-msgid ""
-"Tabs, loops, and horizontal groups cannot be placed inside a horizontal "
-"group."
+msgid "Tabs, loops, and horizontal groups cannot be placed inside a horizontal group."
 msgstr "زبانه‌ها، حلقه‌ها و گروه‌های افقی را نمی‌توان داخل یک گروه افقی قرار داد."
 
 msgid "Code View"
@@ -1116,14 +1057,8 @@ msgstr "نمایش کد"
 msgid "Shortcode"
 msgstr "کد کوتاه"
 
-msgid ""
-"A meta box is a settings or input box added to the WordPress post edit "
-"screen by a third-party plugin. This field is only for repositioning and "
-"moving a third-party meta box into an atshift Fields field group."
-msgstr ""
-"متاباکس یک جعبه تنظیمات یا ورودی است که توسط افزونه‌های شخص ثالث به صفحه "
-"ویرایش نوشته وردپرس اضافه می‌شود. این فیلد فقط برای جابه‌جایی و انتقال متاباکس "
-"شخص ثالث به داخل یک گروه فیلد atshift Fields است."
+msgid "A meta box is a settings or input box added to the WordPress post edit screen by a third-party plugin. This field is only for repositioning and moving a third-party meta box into an atshift Fields field group."
+msgstr "متاباکس یک جعبه تنظیمات یا ورودی است که توسط افزونه‌های شخص ثالث به صفحه ویرایش نوشته وردپرس اضافه می‌شود. این فیلد فقط برای جابه‌جایی و انتقال متاباکس شخص ثالث به داخل یک گروه فیلد atshift Fields است."
 
 msgid "Classic Meta Box Placement"
 msgstr "جایگذاری متاباکس کلاسیک"
@@ -1143,21 +1078,11 @@ msgstr "این متاباکس قبلاً در جایگاه دیگری قرار �
 msgid "Meta Box ID"
 msgstr "شناسه متاباکس"
 
-msgid ""
-"Detect a classic third-party meta box from the post types selected in "
-"Placement Rules, or enter its HTML source id manually. The original plugin "
-"keeps handling saving."
-msgstr ""
-"یک متاباکس کلاسیک افزونه‌های دیگر را از نوع‌های نوشته انتخاب شده در قوانین "
-"جایگذاری تشخیص دهید، یا id آن در منبع HTML را دستی وارد کنید. ذخیره‌سازی "
-"همچنان توسط افزونه اصلی انجام می‌شود."
+msgid "Detect a classic third-party meta box from the post types selected in Placement Rules, or enter its HTML source id manually. The original plugin keeps handling saving."
+msgstr "یک متاباکس کلاسیک افزونه‌های دیگر را از نوع‌های نوشته انتخاب شده در قوانین جایگذاری تشخیص دهید، یا id آن در منبع HTML را دستی وارد کنید. ذخیره‌سازی همچنان توسط افزونه اصلی انجام می‌شود."
 
-msgid ""
-"Classic meta boxes rendered in the edit screen can be moved. Block Editor-"
-"only panels are not supported."
-msgstr ""
-"متاباکس‌های کلاسیکی که در صفحه ویرایش نمایش داده می‌شوند قابل جابجایی هستند. "
-"پنل‌های مخصوص ویرایشگر بلوکی پشتیبانی نمی‌شوند."
+msgid "Classic meta boxes rendered in the edit screen can be moved. Block Editor-only panels are not supported."
+msgstr "متاباکس‌های کلاسیکی که در صفحه ویرایش نمایش داده می‌شوند قابل جابجایی هستند. پنل‌های مخصوص ویرایشگر بلوکی پشتیبانی نمی‌شوند."
 
 msgid "Display Width"
 msgstr "عرض نمایش"
@@ -1223,12 +1148,8 @@ msgstr "کپی شد"
 msgid "Language"
 msgstr "زبان"
 
-msgid ""
-"This plugin is a maintained and extended version of Custom Field Suite that "
-"adds more effective and flexible input fields to WordPress edit screens."
-msgstr ""
-"این افزونه نسخه‌ای نگهداری‌شده و توسعه‌یافته از Custom Field Suite است که "
-"فیلدهای ورودی مؤثرتر و منعطف‌تری را به صفحه‌های ویرایش وردپرس اضافه می‌کند."
+msgid "This plugin is a maintained and extended version of Custom Field Suite that adds more effective and flexible input fields to WordPress edit screens."
+msgstr "این افزونه نسخه‌ای نگهداری‌شده و توسعه‌یافته از Custom Field Suite است که فیلدهای ورودی مؤثرتر و منعطف‌تری را به صفحه‌های ویرایش وردپرس اضافه می‌کند."
 
 msgid "Accordion Group"
 msgstr "گروه آکاردئونی"
@@ -1275,9 +1196,7 @@ msgid "Open by default"
 msgstr ""
 
 #, fuzzy
-msgid ""
-"Tabs, loops, accordions, conditional groups, and horizontal groups cannot be "
-"placed inside a horizontal group."
+msgid "Tabs, loops, accordions, conditional groups, and horizontal groups cannot be placed inside a horizontal group."
 msgstr "زبانه‌ها، حلقه‌ها و گروه‌های افقی را نمی‌توان داخل یک گروه افقی قرار داد."
 
 #, fuzzy
@@ -1364,8 +1283,7 @@ msgstr "شرط"
 msgid "This field name is duplicated. Use a unique field name."
 msgstr ""
 
-msgid ""
-"Duplicate field names found: %s. Field names must be unique before saving."
+msgid "Duplicate field names found: %s. Field names must be unique before saving."
 msgstr ""
 
 msgid "Move here"
@@ -1390,12 +1308,8 @@ msgstr "دسته استاندارد"
 msgid "Category Source"
 msgstr "منبع دسته"
 
-msgid ""
-"Choose the standard category or a registered Shared Taxonomy to show and "
-"save with this field."
-msgstr ""
-"دسته استاندارد یا یک Shared Taxonomy ثبت‌شده را برای نمایش و ذخیره با این "
-"فیلد انتخاب کنید."
+msgid "Choose the standard category or a registered Shared Taxonomy to show and save with this field."
+msgstr "دسته استاندارد یا یک Shared Taxonomy ثبت‌شده را برای نمایش و ذخیره با این فیلد انتخاب کنید."
 
 msgid "Photo Gallery"
 msgstr "گالری عکس"
@@ -1424,14 +1338,8 @@ msgstr "HTML گالری"
 msgid "Gallery Display"
 msgstr "نمایش گالری"
 
-msgid ""
-"Used when the return value is Gallery HTML. Columns sets the number of "
-"columns in the generated gallery HTML. Image file links include modal-"
-"friendly data attributes."
-msgstr ""
-"زمانی استفاده می‌شود که مقدار بازگشتی Gallery HTML باشد. ستون‌ها تعداد ستون‌ها "
-"را در HTML گالری تولیدشده تعیین می‌کند. پیوندهای فایل تصویر شامل ویژگی‌های "
-"داده مناسب برای مودال هستند."
+msgid "Used when the return value is Gallery HTML. Columns sets the number of columns in the generated gallery HTML. Image file links include modal-friendly data attributes."
+msgstr "زمانی استفاده می‌شود که مقدار بازگشتی Gallery HTML باشد. ستون‌ها تعداد ستون‌ها را در HTML گالری تولیدشده تعیین می‌کند. پیوندهای فایل تصویر شامل ویژگی‌های داده مناسب برای مودال هستند."
 
 msgid "CSS class"
 msgstr "کلاس CSS"
@@ -1451,14 +1359,8 @@ msgstr "انتخاب تصاویر گالری"
 msgid "After input"
 msgstr "پس از فیلد ورودی"
 
-msgid ""
-"Shown after the input on edit screens. Use this for short units or "
-"separators such as kg, %, or ~. This text is not included in saved values or "
-"front-end output."
-msgstr ""
-"در صفحه‌های ویرایش پس از فیلد ورودی نمایش داده می‌شود. برای واحدها یا "
-"جداکننده‌های کوتاه مانند kg، % یا ~ استفاده کنید. این متن در مقادیر ذخیره‌شده "
-"یا خروجی فرانت‌اند قرار نمی‌گیرد."
+msgid "Shown after the input on edit screens. Use this for short units or separators such as kg, %, or ~. This text is not included in saved values or front-end output."
+msgstr "در صفحه‌های ویرایش پس از فیلد ورودی نمایش داده می‌شود. برای واحدها یا جداکننده‌های کوتاه مانند kg، % یا ~ استفاده کنید. این متن در مقادیر ذخیره‌شده یا خروجی فرانت‌اند قرار نمی‌گیرد."
 
 #: ../includes/fields/gallery.php:88
 msgid "Image Size"
@@ -1485,36 +1387,20 @@ msgid "Full Size"
 msgstr "اندازه کامل"
 
 #: ../includes/fields/gallery.php:142
-msgid ""
-"Minimum sets the fewest images that can be selected. Maximum sets the most "
-"images that can be selected."
-msgstr ""
-"حداقل کمترین تعداد تصویرهایی را تعیین می‌کند که می‌توان انتخاب کرد. حداکثر "
-"بیشترین تعداد تصویرهایی را تعیین می‌کند که می‌توان انتخاب کرد."
+msgid "Minimum sets the fewest images that can be selected. Maximum sets the most images that can be selected."
+msgstr "حداقل کمترین تعداد تصویرهایی را تعیین می‌کند که می‌توان انتخاب کرد. حداکثر بیشترین تعداد تصویرهایی را تعیین می‌کند که می‌توان انتخاب کرد."
 
 #: ../includes/fields/loop.php:93
-msgid ""
-"Minimum sets the fewest rows that can be added. Maximum sets the most rows "
-"that can be added."
-msgstr ""
-"حداقل کمترین تعداد ردیف‌هایی را تعیین می‌کند که می‌توان اضافه کرد. حداکثر "
-"بیشترین تعداد ردیف‌هایی را تعیین می‌کند که می‌توان اضافه کرد."
+msgid "Minimum sets the fewest rows that can be added. Maximum sets the most rows that can be added."
+msgstr "حداقل کمترین تعداد ردیف‌هایی را تعیین می‌کند که می‌توان اضافه کرد. حداکثر بیشترین تعداد ردیف‌هایی را تعیین می‌کند که می‌توان اضافه کرد."
 
 #: ../includes/fields/relationship.php:125
-msgid ""
-"Minimum sets the fewest related items that can be selected. Maximum sets the "
-"most related items that can be selected."
-msgstr ""
-"حداقل کمترین تعداد آیتم‌های مرتبط را تعیین می‌کند که می‌توان انتخاب کرد. حداکثر "
-"بیشترین تعداد آیتم‌های مرتبط را تعیین می‌کند که می‌توان انتخاب کرد."
+msgid "Minimum sets the fewest related items that can be selected. Maximum sets the most related items that can be selected."
+msgstr "حداقل کمترین تعداد آیتم‌های مرتبط را تعیین می‌کند که می‌توان انتخاب کرد. حداکثر بیشترین تعداد آیتم‌های مرتبط را تعیین می‌کند که می‌توان انتخاب کرد."
 
 #: ../includes/fields/user.php:74
-msgid ""
-"Minimum sets the fewest users that can be selected. Maximum sets the most "
-"users that can be selected."
-msgstr ""
-"حداقل کمترین تعداد کاربرانی را تعیین می‌کند که می‌توان انتخاب کرد. حداکثر "
-"بیشترین تعداد کاربرانی را تعیین می‌کند که می‌توان انتخاب کرد."
+msgid "Minimum sets the fewest users that can be selected. Maximum sets the most users that can be selected."
+msgstr "حداقل کمترین تعداد کاربرانی را تعیین می‌کند که می‌توان انتخاب کرد. حداکثر بیشترین تعداد کاربرانی را تعیین می‌کند که می‌توان انتخاب کرد."
 
 #: ../includes/fields/true_false.php:37
 msgid "Checkbox Label"
@@ -1625,12 +1511,8 @@ msgid "Save / Publish Settings"
 msgstr "تنظیمات ذخیره / انتشار"
 
 #: includes/fields/post_publish.php
-msgid ""
-"Choose which native WordPress save and publish controls are shown in this "
-"field."
-msgstr ""
-"انتخاب کنید کدام کنترل‌های بومی وردپرس برای ذخیره و انتشار در این فیلد نمایش "
-"داده شوند."
+msgid "Choose which native WordPress save and publish controls are shown in this field."
+msgstr "انتخاب کنید کدام کنترل‌های بومی وردپرس برای ذخیره و انتشار در این فیلد نمایش داده شوند."
 
 #: includes/fields/post_publish.php
 msgid "Allow status changes"
@@ -1677,12 +1559,8 @@ msgid "Allowed Trash Roles"
 msgstr "نقش‌های مجاز برای زباله‌دان"
 
 #: includes/fields/post_publish.php
-msgid ""
-"Select the roles that can move posts to trash from this field. Leave blank "
-"to allow any user role that can delete the post."
-msgstr ""
-"نقش‌هایی را انتخاب کنید که می‌توانند از این فیلد نوشته‌ها را به زباله‌دان منتقل "
-"کنند. برای اجازه به هر نقش کاربری که می‌تواند نوشته را حذف کند، خالی بگذارید."
+msgid "Select the roles that can move posts to trash from this field. Leave blank to allow any user role that can delete the post."
+msgstr "نقش‌هایی را انتخاب کنید که می‌توانند از این فیلد نوشته‌ها را به زباله‌دان منتقل کنند. برای اجازه به هر نقش کاربری که می‌تواند نوشته را حذف کند، خالی بگذارید."
 
 #: includes/fields/post_publish.php
 msgid "Leave blank to allow any role that can delete this post"
@@ -1717,12 +1595,8 @@ msgid "Content Editor"
 msgstr "ویرایشگر محتوا"
 
 #: includes/fields/post_content.php
-msgid ""
-"Choose how editors edit the native WordPress content. This field saves to "
-"post_content and does not use the Gutenberg / block editor."
-msgstr ""
-"نحوه ویرایش محتوای بومی وردپرس توسط ویرایشگران را انتخاب کنید. این فیلد در "
-"post_content ذخیره می‌شود و از Gutenberg / ویرایشگر بلوک استفاده نمی‌کند."
+msgid "Choose how editors edit the native WordPress content. This field saves to post_content and does not use the Gutenberg / block editor."
+msgstr "نحوه ویرایش محتوای بومی وردپرس توسط ویرایشگران را انتخاب کنید. این فیلد در post_content ذخیره می‌شود و از Gutenberg / ویرایشگر بلوک استفاده نمی‌کند."
 
 #: includes/fields/post_content.php
 msgid "Visual editor"
@@ -1746,8 +1620,7 @@ msgstr "دسته‌های فرزند و نوه را افقی بچینید"
 
 #: includes/fields/wp_category.php
 msgid "Leave both unchecked to use the traditional category tree."
-msgstr ""
-"برای استفاده از درخت دسته‌بندی سنتی، هر دو گزینه را بدون انتخاب بگذارید."
+msgstr "برای استفاده از درخت دسته‌بندی سنتی، هر دو گزینه را بدون انتخاب بگذارید."
 
 #: includes/fields/wp_category.php
 msgid "Hide the category search box"
@@ -1786,11 +1659,7 @@ msgid "Change to Publish or Schedule"
 msgstr "تغییر به انتشار یا زمان‌بندی"
 
 #: templates/admin_head.php
-msgid ""
-"The number of input fields is large, and some field group settings may not "
-"be saved. PHP max_input_vars is commonly 1000 by default. Reduce the number "
-"of fields or increase max_input_vars in php.ini, .user.ini, .htaccess, or "
-"your server settings."
+msgid "The number of input fields is large, and some field group settings may not be saved. PHP max_input_vars is commonly 1000 by default. Reduce the number of fields or increase max_input_vars in php.ini, .user.ini, .htaccess, or your server settings."
 msgstr ""
 
 #: templates/admin_head.php
@@ -1803,12 +1672,7 @@ msgid "Hide revisions"
 msgstr ""
 
 #: includes/init.php
-msgid ""
-"The field group form exceeded the server input limit, so field settings were "
-"not saved to avoid data loss. PHP max_input_vars is commonly 1000 by "
-"default. Placement Rules and Extras were saved only if they reached the "
-"server. Reduce the number of fields or increase max_input_vars in "
-"php.ini, .user.ini, .htaccess, or your server settings."
+msgid "The field group form exceeded the server input limit, so field settings were not saved to avoid data loss. PHP max_input_vars is commonly 1000 by default. Placement Rules and Extras were saved only if they reached the server. Reduce the number of fields or increase max_input_vars in php.ini, .user.ini, .htaccess, or your server settings."
 msgstr ""
 
 #: includes/init.php
@@ -1847,8 +1711,7 @@ msgid "Show + Add category"
 msgstr "دسته استاندارد"
 
 #: includes/fields/wp_category.php
-msgid ""
-"Users must also have permission to create terms for the selected taxonomy."
+msgid "Users must also have permission to create terms for the selected taxonomy."
 msgstr ""
 
 #: includes/fields/wp_category.php
@@ -1858,12 +1721,8 @@ msgstr "نقش‌های مجاز برای زباله‌دان"
 
 #: includes/fields/wp_category.php
 #, fuzzy
-msgid ""
-"Select the roles that can add categories from this field. Leave blank to "
-"allow any role that can create terms for this taxonomy."
-msgstr ""
-"نقش‌هایی را انتخاب کنید که می‌توانند از این فیلد نوشته‌ها را به زباله‌دان منتقل "
-"کنند. برای اجازه به هر نقش کاربری که می‌تواند نوشته را حذف کند، خالی بگذارید."
+msgid "Select the roles that can add categories from this field. Leave blank to allow any role that can create terms for this taxonomy."
+msgstr "نقش‌هایی را انتخاب کنید که می‌توانند از این فیلد نوشته‌ها را به زباله‌دان منتقل کنند. برای اجازه به هر نقش کاربری که می‌تواند نوشته را حذف کند، خالی بگذارید."
 
 #: includes/fields/wp_category.php
 #, fuzzy
@@ -1893,12 +1752,10 @@ msgstr "دسته استاندارد"
 msgid "You do not have permission to add categories."
 msgstr "شما مجوز تغییر عنوان بومی را ندارید."
 
-#~ msgid "Position"
-#~ msgstr "موقعیت"
-
-#~ msgid "Hide the content editor"
-#~ msgstr "مخفی سازی محتوای ویرایشگر"
-
+#  msgid "Position"
+#  msgstr "موقعیت"
+#  msgid "Hide the content editor"
+#  msgstr "مخفی سازی محتوای ویرایشگر"
 #: ../includes/fields/loop.php
 msgid "Move row up"
 msgstr "انتقال ردیف به بالا"
@@ -1906,3 +1763,57 @@ msgstr "انتقال ردیف به بالا"
 #: ../includes/fields/loop.php
 msgid "Move row down"
 msgstr "انتقال ردیف به پایین"
+
+msgid "Field structure and revision-checked field operations."
+msgstr "ساختار فیلدها و عملیات فیلد با بررسی تغییرات هم‌زمان."
+
+msgid "AI connection"
+msgstr "اتصال هوش مصنوعی"
+
+msgid "You do not have permission to change these settings."
+msgstr "شما اجازهٔ تغییر این تنظیمات را ندارید."
+
+msgid "Fields could not be saved. Another edit may have changed them. Keep a copy of your changes and reload before saving."
+msgstr "فیلدها ذخیره نشدند. ممکن است در ویرایش دیگری تغییر کرده باشند. یک نسخه از تغییرات خود نگه دارید و پیش از ذخیره، صفحه را دوباره بارگذاری کنید."
+
+msgid "Fields are being saved in another request. Please retry."
+msgstr "فیلدها در درخواست دیگری در حال ذخیره شدن هستند. دوباره تلاش کنید."
+
+msgid "Fields changed since they were loaded. Reload before saving."
+msgstr "فیلدها پس از بارگذاری تغییر کرده‌اند. پیش از ذخیره، صفحه را دوباره بارگذاری کنید."
+
+msgid "Use WordPress 6.9 or later and activate the official MCP Adapter before connecting your AI. All access is off by default and respects the connected account and applicable Fields groups."
+msgstr "پیش از اتصال هوش مصنوعی، از وردپرس ۶٫۹ یا جدیدتر استفاده و افزونهٔ رسمی MCP Adapter را فعال کنید. همهٔ دسترسی‌ها به‌طور پیش‌فرض غیرفعال‌اند و از مجوزهای حساب متصل و گروه‌های مرتبط Fields پیروی می‌کنند."
+
+msgid "The Abilities API or MCP Adapter is unavailable. Ordinary Fields editing is unaffected."
+msgstr "Abilities API یا MCP Adapter در دسترس نیست. ویرایش معمول با Fields تحت تأثیر قرار نمی‌گیرد."
+
+msgid "Enable field reading and validation"
+msgstr "فعال‌سازی خواندن و اعتبارسنجی فیلدها"
+
+msgid "Allow saving draft fields and Loop rows"
+msgstr "اجازهٔ ذخیرهٔ فیلدها و ردیف‌های تکرارشونده در پیش‌نویس‌ها"
+
+msgid "Allow file uploads for configured media fields"
+msgstr "اجازهٔ بارگذاری پرونده برای فیلدهای رسانهٔ پیکربندی‌شده"
+
+msgid "Allow term creation for configured taxonomy fields"
+msgstr "اجازهٔ ایجاد رده برای فیلدهای رده‌بندی پیکربندی‌شده"
+
+msgid "Allow explicit publication through a configured Save / Publish field"
+msgstr "اجازهٔ انتشار صریح از طریق فیلد ذخیره / انتشار پیکربندی‌شده"
+
+msgid "Allow confirmed updates to published, private and scheduled articles"
+msgstr "اجازهٔ اعمال تغییرات تأییدشده در نوشته‌های منتشرشده، خصوصی و زمان‌بندی‌شده"
+
+msgid "Connect your AI"
+msgstr "اتصال هوش مصنوعی"
+
+msgid "Use HTTPS and a dedicated WordPress account with only the permissions needed. Create an application password in that account profile and enter it only in the AI client connection settings, never in a chat. The default Adapter uses HTTP Basic authentication, not a Bearer key or OAuth."
+msgstr "از HTTPS و یک حساب وردپرس اختصاصی با تنها مجوزهای لازم استفاده کنید. در شناسنامهٔ آن حساب یک رمز برنامه بسازید و آن را فقط در تنظیمات اتصال کارخواه هوش مصنوعی وارد کنید، هرگز در گفتگو وارد نکنید. Adapter پیش‌فرض از احراز هویت HTTP Basic استفاده می‌کند، نه کلید Bearer یا OAuth."
+
+msgid "Profile and application passwords"
+msgstr "شناسنامه و رمزهای برنامه"
+
+msgid "Download AI guide"
+msgstr "دریافت راهنمای هوش مصنوعی"
