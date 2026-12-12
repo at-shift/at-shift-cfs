@@ -55,11 +55,8 @@ msgstr ""
 
 #: ../templates/admin_head.php:50
 #, fuzzy
-msgid ""
-"Tabs and conditional groups cannot be placed inside a Conditional Group."
-msgstr ""
-"Tabs, loops en horizontale groepen kunnen niet in een horizontale groep "
-"worden geplaatst."
+msgid "Tabs and conditional groups cannot be placed inside a Conditional Group."
+msgstr "Tabs, loops en horizontale groepen kunnen niet in een horizontale groep worden geplaatst."
 
 #: ../includes/field.php:16 ../includes/fields/text.php:8
 msgid "Text"
@@ -190,12 +187,8 @@ msgstr "Voeg rij toe"
 msgid "Limits"
 msgstr "Limieten"
 
-msgid ""
-"Minimum sets the fewest terms that can be selected. Maximum sets the most "
-"terms that can be selected."
-msgstr ""
-"Minimum stelt het kleinste aantal termen in dat kan worden geselecteerd. "
-"Maximum stelt het grootste aantal termen in dat kan worden geselecteerd."
+msgid "Minimum sets the fewest terms that can be selected. Maximum sets the most terms that can be selected."
+msgstr "Minimum stelt het kleinste aantal termen in dat kan worden geselecteerd. Maximum stelt het grootste aantal termen in dat kan worden geselecteerd."
 
 #: ../includes/fields/relationship.php:8
 msgid "Relationship"
@@ -428,12 +421,8 @@ msgid "Name"
 msgstr "Naam"
 
 #: ../templates/field_html.php:42
-msgid ""
-"The field name is passed into get() to retrieve values. Use only lowercase "
-"letters, numbers, and underscores."
-msgstr ""
-"De veldnaam wordt doorgegeven naar get() om waarden op te halen. Gebruik "
-"alleen kleinte letters, en liggende streepjes."
+msgid "The field name is passed into get() to retrieve values. Use only lowercase letters, numbers, and underscores."
+msgstr "De veldnaam wordt doorgegeven naar get() om waarden op te halen. Gebruik alleen kleinte letters, en liggende streepjes."
 
 #: ../templates/field_html.php:49
 msgid "Field Type"
@@ -491,9 +480,7 @@ msgid "Native Editor Display Settings"
 msgstr "Weergave instellingen"
 
 #: ../templates/meta_box_extras.php:298
-msgid ""
-"These settings hide native WordPress editor sections for matching posts, "
-"regardless of where this field group is displayed."
+msgid "These settings hide native WordPress editor sections for matching posts, regardless of where this field group is displayed."
 msgstr ""
 
 #  msgid "Use This File"
@@ -511,12 +498,8 @@ msgstr ""
 #  msgid "Learn more"
 #  msgstr "Lees er meer over"
 #: ../templates/meta_box_extras.php:64
-msgid ""
-"Hide the content editor (also hides the Gutenberg / block editor for "
-"matching posts)"
-msgstr ""
-"Verberg de inhoudseditor (verbergt ook Gutenberg / de blok-editor voor "
-"overeenkomende berichten)"
+msgid "Hide the content editor (also hides the Gutenberg / block editor for matching posts)"
+msgstr "Verberg de inhoudseditor (verbergt ook Gutenberg / de blok-editor voor overeenkomende berichten)"
 
 #: ../templates/meta_box_extras.php:78
 msgid "Hide page attributes"
@@ -527,9 +510,7 @@ msgid "Force the post edit screen layout to 1 column"
 msgstr ""
 
 #: ../templates/meta_box_extras.php:309
-msgid ""
-"Third-party side meta boxes are not hidden; in the 1-column layout, they "
-"appear below the main editor area."
+msgid "Third-party side meta boxes are not hidden; in the 1-column layout, they appear below the main editor area."
 msgstr ""
 
 #: ../templates/meta_box_extras.php:93
@@ -705,12 +686,8 @@ msgid "Export"
 msgstr "Export"
 
 #: ../templates/page_tools.php:96
-msgid ""
-"Select the field groups you want to export, press the button, then save the "
-"displayed code. You can select multiple items."
-msgstr ""
-"Selecteer de veldgroepen die je wilt exporteren, klik op de knop en sla de "
-"weergegeven code op. Je kunt meerdere items selecteren."
+msgid "Select the field groups you want to export, press the button, then save the displayed code. You can select multiple items."
+msgstr "Selecteer de veldgroepen die je wilt exporteren, klik op de knop en sla de weergegeven code op. Je kunt meerdere items selecteren."
 
 #: ../templates/page_tools.php:112
 msgid "Export Code"
@@ -721,12 +698,8 @@ msgid "Import"
 msgstr "Import"
 
 #: ../templates/page_tools.php:122
-msgid ""
-"Paste the exported field group code into the input field below, then press "
-"the button."
-msgstr ""
-"Plak de geëxporteerde veldgroepcode in het invoerveld hieronder en klik op "
-"de knop."
+msgid "Paste the exported field group code into the input field below, then press the button."
+msgstr "Plak de geëxporteerde veldgroepcode in het invoerveld hieronder en klik op de knop."
 
 #: ../templates/page_tools.php:125
 msgid "Import Code"
@@ -746,15 +719,11 @@ msgstr "Herstel en deactiveer"
 
 #: ../templates/page_tools.php:123
 msgid "This will delete all at-shift CFS data and deactivate the plugin."
-msgstr ""
-"Hiermee worden alle at-shift CFS-gegevens volledig verwijderd en wordt de "
-"plugin gedeactiveerd en opnieuw ingesteld."
+msgstr "Hiermee worden alle at-shift CFS-gegevens volledig verwijderd en wordt de plugin gedeactiveerd en opnieuw ingesteld."
 
 #: ../templates/page_tools.php:24
 msgid "This will delete all at-shift CFS data. Are you sure?"
-msgstr ""
-"Hiermee worden alle at-shift CFS-gegevens volledig verwijderd. Weet je het "
-"zeker?"
+msgstr "Hiermee worden alle at-shift CFS-gegevens volledig verwijderd. Weet je het zeker?"
 
 #: ../templates/page_tools.php:124
 msgid "Delete everything"
@@ -792,12 +761,8 @@ msgstr "Keuzerondje"
 msgid "Select2"
 msgstr "Select2"
 
-msgid ""
-"Displays the select field with Select2. This makes long choice lists easier "
-"to search and select on edit screens."
-msgstr ""
-"Geeft het selectieveld weer met Select2. Dit maakt lange keuzelijsten "
-"makkelijker te doorzoeken en te selecteren op bewerkingsschermen."
+msgid "Displays the select field with Select2. This makes long choice lists easier to search and select on edit screens."
+msgstr "Geeft het selectieveld weer met Select2. Dit maakt lange keuzelijsten makkelijker te doorzoeken en te selecteren op bewerkingsschermen."
 
 #: ../includes/fields/select.php:142
 msgid "Render this field with Select2"
@@ -820,12 +785,8 @@ msgid "Limit terms to the following taxonomies"
 msgstr "Beperk termen tot de volgende taxonomieën"
 
 #: ../includes/form.php:247
-msgid ""
-"One (or more) of your fields had validation errors. More information is "
-"available below."
-msgstr ""
-"Een of meer velden bevatten validatiefouten. Meer informatie is hieronder "
-"beschikbaar."
+msgid "One (or more) of your fields had validation errors. More information is available below."
+msgstr "Een of meer velden bevatten validatiefouten. Meer informatie is hieronder beschikbaar."
 
 #: ../includes/form.php:444
 msgid "Toggle row visibility"
@@ -859,13 +820,8 @@ msgstr "Number"
 msgid "Number Settings"
 msgstr "Number Settings"
 
-msgid ""
-"Minimum sets the lowest allowed value. Maximum sets the highest allowed "
-"value. Step sets the allowed interval between values, such as 1, 0.1, or 5."
-msgstr ""
-"Minimum stelt de laagst toegestane waarde in. Maximum stelt de hoogst "
-"toegestane waarde in. Stap stelt het toegestane interval tussen waarden in, "
-"zoals 1, 0.1 of 5."
+msgid "Minimum sets the lowest allowed value. Maximum sets the highest allowed value. Step sets the allowed interval between values, such as 1, 0.1, or 5."
+msgstr "Minimum stelt de laagst toegestane waarde in. Maximum stelt de hoogst toegestane waarde in. Stap stelt het toegestane interval tussen waarden in, zoals 1, 0.1 of 5."
 
 msgid "Minimum"
 msgstr "Minimum"
@@ -971,12 +927,8 @@ msgstr "Je hebt geen toestemming om de native titel te wijzigen."
 msgid "Allowed User Role Groups"
 msgstr "Toegestane gebruikersrolgroepen"
 
-msgid ""
-"Select the roles that can change the native title. Leave blank to allow any "
-"user role that can edit the post."
-msgstr ""
-"Selecteer de rollen die de native titel mogen wijzigen. Laat leeg om elke "
-"gebruikersrol toe te staan die het bericht kan bewerken."
+msgid "Select the roles that can change the native title. Leave blank to allow any user role that can edit the post."
+msgstr "Selecteer de rollen die de native titel mogen wijzigen. Laat leeg om elke gebruikersrol toe te staan die het bericht kan bewerken."
 
 msgid "Leave blank to allow any role that can edit this post"
 msgstr "Laat leeg om elke rol toe te staan die dit bericht kan bewerken"
@@ -1012,35 +964,19 @@ msgid "Category Selection"
 msgstr "Categorieselectie"
 
 msgid "Selecting a parent also selects all child categories"
-msgstr ""
-"Als je een bovenliggende categorie selecteert, worden ook alle onderliggende "
-"categorieen geselecteerd"
+msgstr "Als je een bovenliggende categorie selecteert, worden ook alle onderliggende categorieen geselecteerd"
 
 msgid "Selecting a child also selects its parent categories"
-msgstr ""
-"Als je een onderliggende categorie selecteert, worden ook de bovenliggende "
-"categorieen geselecteerd"
+msgstr "Als je een onderliggende categorie selecteert, worden ook de bovenliggende categorieen geselecteerd"
 
 msgid "CFS placement warning:"
 msgstr "CFS-plaatsingswaarschuwing:"
 
-msgid ""
-"This field group has no placement rules. It will appear on all editable post "
-"screens, so set a Post Type or another placement rule unless that is "
-"intentional."
-msgstr ""
-"Deze veldgroep heeft geen plaatsingsregels. Daardoor kan deze op elk "
-"bewerkbaar berichtscherm verschijnen. Stel daarom een berichttype of een "
-"andere plaatsingsregel in, tenzij dit de bedoeling is."
+msgid "This field group has no placement rules. It will appear on all editable post screens, so set a Post Type or another placement rule unless that is intentional."
+msgstr "Deze veldgroep heeft geen plaatsingsregels. Daardoor kan deze op elk bewerkbaar berichtscherm verschijnen. Stel daarom een berichttype of een andere plaatsingsregel in, tenzij dit de bedoeling is."
 
-msgid ""
-"Saved, but this field group has no placement rules. It will appear on all "
-"editable post screens, so set a Post Type or another placement rule unless "
-"that is intentional."
-msgstr ""
-"Opgeslagen, maar deze veldgroep heeft geen plaatsingsregels. Daardoor kan "
-"deze op elk bewerkbaar berichtscherm verschijnen. Stel daarom een "
-"berichttype of een andere plaatsingsregel in, tenzij dit de bedoeling is."
+msgid "Saved, but this field group has no placement rules. It will appear on all editable post screens, so set a Post Type or another placement rule unless that is intentional."
+msgstr "Opgeslagen, maar deze veldgroep heeft geen plaatsingsregels. Daardoor kan deze op elk bewerkbaar berichtscherm verschijnen. Stel daarom een berichttype of een andere plaatsingsregel in, tenzij dit de bedoeling is."
 
 msgid "No placement rules"
 msgstr "Geen plaatsingsregels"
@@ -1080,12 +1016,8 @@ msgstr ""
 msgid "Add fields to each empty condition."
 msgstr ""
 
-msgid ""
-"Tabs, loops, and horizontal groups cannot be placed inside a horizontal "
-"group."
-msgstr ""
-"Tabs, loops en horizontale groepen kunnen niet in een horizontale groep "
-"worden geplaatst."
+msgid "Tabs, loops, and horizontal groups cannot be placed inside a horizontal group."
+msgstr "Tabs, loops en horizontale groepen kunnen niet in een horizontale groep worden geplaatst."
 
 msgid "Code View"
 msgstr "Codeweergave"
@@ -1093,15 +1025,8 @@ msgstr "Codeweergave"
 msgid "Shortcode"
 msgstr "Shortcode"
 
-msgid ""
-"A meta box is a settings or input box added to the WordPress post edit "
-"screen by a third-party plugin. This field is only for repositioning and "
-"moving a third-party meta box into an atshift Fields field group."
-msgstr ""
-"Een metabox is een instellingen- of invoervak dat door een plugin van derden "
-"aan het WordPress bewerkingsscherm wordt toegevoegd. Dit veld is alleen "
-"bedoeld om een metabox van derden opnieuw te plaatsen en te verplaatsen naar "
-"een atshift Fields veldgroep."
+msgid "A meta box is a settings or input box added to the WordPress post edit screen by a third-party plugin. This field is only for repositioning and moving a third-party meta box into an atshift Fields field group."
+msgstr "Een metabox is een instellingen- of invoervak dat door een plugin van derden aan het WordPress bewerkingsscherm wordt toegevoegd. Dit veld is alleen bedoeld om een metabox van derden opnieuw te plaatsen en te verplaatsen naar een atshift Fields veldgroep."
 
 msgid "Classic Meta Box Placement"
 msgstr "Klassieke metabox-plaatsing"
@@ -1121,22 +1046,11 @@ msgstr "Deze metabox is al in een ander vak geplaatst."
 msgid "Meta Box ID"
 msgstr "Metabox-ID"
 
-msgid ""
-"Detect a classic third-party meta box from the post types selected in "
-"Placement Rules, or enter its HTML source id manually. The original plugin "
-"keeps handling saving."
-msgstr ""
-"Detecteer een klassieke metabox van derden uit de berichttypes die in de "
-"plaatsingsregels zijn geselecteerd, of voer de id uit de HTML-bron handmatig "
-"in. De oorspronkelijke plugin blijft het opslaan afhandelen."
+msgid "Detect a classic third-party meta box from the post types selected in Placement Rules, or enter its HTML source id manually. The original plugin keeps handling saving."
+msgstr "Detecteer een klassieke metabox van derden uit de berichttypes die in de plaatsingsregels zijn geselecteerd, of voer de id uit de HTML-bron handmatig in. De oorspronkelijke plugin blijft het opslaan afhandelen."
 
-msgid ""
-"Classic meta boxes rendered in the edit screen can be moved. Block Editor-"
-"only panels are not supported."
-msgstr ""
-"Klassieke metaboxen die in het bewerkingsscherm worden weergegeven, kunnen "
-"worden verplaatst. Panelen die alleen voor de blok-editor zijn bedoeld, "
-"worden niet ondersteund."
+msgid "Classic meta boxes rendered in the edit screen can be moved. Block Editor-only panels are not supported."
+msgstr "Klassieke metaboxen die in het bewerkingsscherm worden weergegeven, kunnen worden verplaatst. Panelen die alleen voor de blok-editor zijn bedoeld, worden niet ondersteund."
 
 msgid "Display Width"
 msgstr "Weergavebreedte"
@@ -1154,8 +1068,7 @@ msgid "100%"
 msgstr "100%"
 
 msgid "On narrow screens, the meta box is always displayed at 100% width."
-msgstr ""
-"Op smalle schermen wordt de metabox altijd op 100% breedte weergegeven."
+msgstr "Op smalle schermen wordt de metabox altijd op 100% breedte weergegeven."
 
 msgid "Detect Meta Boxes"
 msgstr "Metaboxen detecteren"
@@ -1203,13 +1116,8 @@ msgstr "Gekopieerd"
 msgid "Language"
 msgstr "Taal"
 
-msgid ""
-"This plugin is a maintained and extended version of Custom Field Suite that "
-"adds more effective and flexible input fields to WordPress edit screens."
-msgstr ""
-"Deze plugin is een onderhouds- en uitbreidingsversie van Custom Field Suite "
-"waarmee je effectievere en flexibelere invoervelden aan WordPress-"
-"bewerkingsschermen kunt toevoegen."
+msgid "This plugin is a maintained and extended version of Custom Field Suite that adds more effective and flexible input fields to WordPress edit screens."
+msgstr "Deze plugin is een onderhouds- en uitbreidingsversie van Custom Field Suite waarmee je effectievere en flexibelere invoervelden aan WordPress-bewerkingsschermen kunt toevoegen."
 
 msgid "Accordion Group"
 msgstr "Accordeongroep"
@@ -1256,18 +1164,12 @@ msgid "Open by default"
 msgstr ""
 
 #, fuzzy
-msgid ""
-"Tabs, loops, accordions, conditional groups, and horizontal groups cannot be "
-"placed inside a horizontal group."
-msgstr ""
-"Tabs, loops en horizontale groepen kunnen niet in een horizontale groep "
-"worden geplaatst."
+msgid "Tabs, loops, accordions, conditional groups, and horizontal groups cannot be placed inside a horizontal group."
+msgstr "Tabs, loops en horizontale groepen kunnen niet in een horizontale groep worden geplaatst."
 
 #, fuzzy
 msgid "Tabs cannot be placed inside an accordion."
-msgstr ""
-"Tabs, loops en horizontale groepen kunnen niet in een horizontale groep "
-"worden geplaatst."
+msgstr "Tabs, loops en horizontale groepen kunnen niet in een horizontale groep worden geplaatst."
 
 #, fuzzy
 msgid "Please enter a value"
@@ -1349,8 +1251,7 @@ msgstr "Voorwaarde"
 msgid "This field name is duplicated. Use a unique field name."
 msgstr ""
 
-msgid ""
-"Duplicate field names found: %s. Field names must be unique before saving."
+msgid "Duplicate field names found: %s. Field names must be unique before saving."
 msgstr ""
 
 msgid "Move here"
@@ -1375,12 +1276,8 @@ msgstr "Standaardcategorie"
 msgid "Category Source"
 msgstr "Categoriebron"
 
-msgid ""
-"Choose the standard category or a registered Shared Taxonomy to show and "
-"save with this field."
-msgstr ""
-"Kies de standaardcategorie of een geregistreerde Shared Taxonomy om met dit "
-"veld te tonen en op te slaan."
+msgid "Choose the standard category or a registered Shared Taxonomy to show and save with this field."
+msgstr "Kies de standaardcategorie of een geregistreerde Shared Taxonomy om met dit veld te tonen en op te slaan."
 
 msgid "Photo Gallery"
 msgstr "Fotogalerij"
@@ -1409,14 +1306,8 @@ msgstr "Galerij-HTML"
 msgid "Gallery Display"
 msgstr "Galerijweergave"
 
-msgid ""
-"Used when the return value is Gallery HTML. Columns sets the number of "
-"columns in the generated gallery HTML. Image file links include modal-"
-"friendly data attributes."
-msgstr ""
-"Wordt gebruikt wanneer de retourwaarde Gallery HTML is. Kolommen stelt het "
-"aantal kolommen in de gegenereerde galerij-HTML in. Links naar "
-"afbeeldingsbestanden bevatten data-attributen die handig zijn voor modals."
+msgid "Used when the return value is Gallery HTML. Columns sets the number of columns in the generated gallery HTML. Image file links include modal-friendly data attributes."
+msgstr "Wordt gebruikt wanneer de retourwaarde Gallery HTML is. Kolommen stelt het aantal kolommen in de gegenereerde galerij-HTML in. Links naar afbeeldingsbestanden bevatten data-attributen die handig zijn voor modals."
 
 msgid "CSS class"
 msgstr "CSS-klasse"
@@ -1436,14 +1327,8 @@ msgstr "Galerijafbeeldingen selecteren"
 msgid "After input"
 msgstr "Na het invoerveld"
 
-msgid ""
-"Shown after the input on edit screens. Use this for short units or "
-"separators such as kg, %, or ~. This text is not included in saved values or "
-"front-end output."
-msgstr ""
-"Wordt na het invoerveld getoond op bewerkingsschermen. Gebruik dit voor "
-"korte eenheden of scheidingstekens, zoals kg, %, of ~. Deze tekst wordt niet "
-"opgenomen in opgeslagen waarden of front-enduitvoer."
+msgid "Shown after the input on edit screens. Use this for short units or separators such as kg, %, or ~. This text is not included in saved values or front-end output."
+msgstr "Wordt na het invoerveld getoond op bewerkingsschermen. Gebruik dit voor korte eenheden of scheidingstekens, zoals kg, %, of ~. Deze tekst wordt niet opgenomen in opgeslagen waarden of front-enduitvoer."
 
 #: ../includes/fields/gallery.php:88
 msgid "Image Size"
@@ -1470,38 +1355,20 @@ msgid "Full Size"
 msgstr "Volledige grootte"
 
 #: ../includes/fields/gallery.php:142
-msgid ""
-"Minimum sets the fewest images that can be selected. Maximum sets the most "
-"images that can be selected."
-msgstr ""
-"Minimum stelt het kleinste aantal afbeeldingen in dat kan worden "
-"geselecteerd. Maximum stelt het grootste aantal afbeeldingen in dat kan "
-"worden geselecteerd."
+msgid "Minimum sets the fewest images that can be selected. Maximum sets the most images that can be selected."
+msgstr "Minimum stelt het kleinste aantal afbeeldingen in dat kan worden geselecteerd. Maximum stelt het grootste aantal afbeeldingen in dat kan worden geselecteerd."
 
 #: ../includes/fields/loop.php:93
-msgid ""
-"Minimum sets the fewest rows that can be added. Maximum sets the most rows "
-"that can be added."
-msgstr ""
-"Minimum stelt het kleinste aantal rijen in dat kan worden toegevoegd. "
-"Maximum stelt het grootste aantal rijen in dat kan worden toegevoegd."
+msgid "Minimum sets the fewest rows that can be added. Maximum sets the most rows that can be added."
+msgstr "Minimum stelt het kleinste aantal rijen in dat kan worden toegevoegd. Maximum stelt het grootste aantal rijen in dat kan worden toegevoegd."
 
 #: ../includes/fields/relationship.php:125
-msgid ""
-"Minimum sets the fewest related items that can be selected. Maximum sets the "
-"most related items that can be selected."
-msgstr ""
-"Minimum stelt het kleinste aantal gerelateerde items in dat kan worden "
-"geselecteerd. Maximum stelt het grootste aantal gerelateerde items in dat "
-"kan worden geselecteerd."
+msgid "Minimum sets the fewest related items that can be selected. Maximum sets the most related items that can be selected."
+msgstr "Minimum stelt het kleinste aantal gerelateerde items in dat kan worden geselecteerd. Maximum stelt het grootste aantal gerelateerde items in dat kan worden geselecteerd."
 
 #: ../includes/fields/user.php:74
-msgid ""
-"Minimum sets the fewest users that can be selected. Maximum sets the most "
-"users that can be selected."
-msgstr ""
-"Minimum stelt het kleinste aantal gebruikers in dat kan worden geselecteerd. "
-"Maximum stelt het grootste aantal gebruikers in dat kan worden geselecteerd."
+msgid "Minimum sets the fewest users that can be selected. Maximum sets the most users that can be selected."
+msgstr "Minimum stelt het kleinste aantal gebruikers in dat kan worden geselecteerd. Maximum stelt het grootste aantal gebruikers in dat kan worden geselecteerd."
 
 #: ../includes/fields/true_false.php:37
 msgid "Checkbox Label"
@@ -1517,9 +1384,7 @@ msgstr "Opslaan / Publiceren (native)"
 
 #: includes/fields/post_publish.php
 msgid "You do not have permission to change save / publish settings."
-msgstr ""
-"Je hebt geen toestemming om instellingen voor opslaan / publiceren te "
-"wijzigen."
+msgstr "Je hebt geen toestemming om instellingen voor opslaan / publiceren te wijzigen."
 
 #: includes/fields/post_publish.php
 msgid "Status"
@@ -1614,12 +1479,8 @@ msgid "Save / Publish Settings"
 msgstr "Instellingen voor opslaan / publiceren"
 
 #: includes/fields/post_publish.php
-msgid ""
-"Choose which native WordPress save and publish controls are shown in this "
-"field."
-msgstr ""
-"Kies welke native WordPress-bediening voor opslaan en publiceren in dit veld "
-"wordt getoond."
+msgid "Choose which native WordPress save and publish controls are shown in this field."
+msgstr "Kies welke native WordPress-bediening voor opslaan en publiceren in dit veld wordt getoond."
 
 #: includes/fields/post_publish.php
 msgid "Allow status changes"
@@ -1666,13 +1527,8 @@ msgid "Allowed Trash Roles"
 msgstr "Toegestane rollen voor prullenbak"
 
 #: includes/fields/post_publish.php
-msgid ""
-"Select the roles that can move posts to trash from this field. Leave blank "
-"to allow any user role that can delete the post."
-msgstr ""
-"Selecteer de rollen die berichten vanuit dit veld naar de prullenbak mogen "
-"verplaatsen. Laat leeg om elke gebruikersrol toe te staan die het bericht "
-"kan verwijderen."
+msgid "Select the roles that can move posts to trash from this field. Leave blank to allow any user role that can delete the post."
+msgstr "Selecteer de rollen die berichten vanuit dit veld naar de prullenbak mogen verplaatsen. Laat leeg om elke gebruikersrol toe te staan die het bericht kan verwijderen."
 
 #: includes/fields/post_publish.php
 msgid "Leave blank to allow any role that can delete this post"
@@ -1707,12 +1563,8 @@ msgid "Content Editor"
 msgstr "Inhoudseditor"
 
 #: includes/fields/post_content.php
-msgid ""
-"Choose how editors edit the native WordPress content. This field saves to "
-"post_content and does not use the Gutenberg / block editor."
-msgstr ""
-"Kies hoe redacteuren de native WordPress-inhoud bewerken. Dit veld slaat op "
-"in post_content en gebruikt niet Gutenberg / de blok-editor."
+msgid "Choose how editors edit the native WordPress content. This field saves to post_content and does not use the Gutenberg / block editor."
+msgstr "Kies hoe redacteuren de native WordPress-inhoud bewerken. Dit veld slaat op in post_content en gebruikt niet Gutenberg / de blok-editor."
 
 #: includes/fields/post_content.php
 msgid "Visual editor"
@@ -1736,9 +1588,7 @@ msgstr "Sub- en kleinkindcategorieën horizontaal rangschikken"
 
 #: includes/fields/wp_category.php
 msgid "Leave both unchecked to use the traditional category tree."
-msgstr ""
-"Laat beide opties uitgeschakeld om de traditionele categorieboom te "
-"gebruiken."
+msgstr "Laat beide opties uitgeschakeld om de traditionele categorieboom te gebruiken."
 
 #: includes/fields/wp_category.php
 msgid "Hide the category search box"
@@ -1777,11 +1627,7 @@ msgid "Change to Publish or Schedule"
 msgstr "Wijzigen naar publiceren of plannen"
 
 #: templates/admin_head.php
-msgid ""
-"The number of input fields is large, and some field group settings may not "
-"be saved. PHP max_input_vars is commonly 1000 by default. Reduce the number "
-"of fields or increase max_input_vars in php.ini, .user.ini, .htaccess, or "
-"your server settings."
+msgid "The number of input fields is large, and some field group settings may not be saved. PHP max_input_vars is commonly 1000 by default. Reduce the number of fields or increase max_input_vars in php.ini, .user.ini, .htaccess, or your server settings."
 msgstr ""
 
 #: templates/admin_head.php
@@ -1794,12 +1640,7 @@ msgid "Hide revisions"
 msgstr ""
 
 #: includes/init.php
-msgid ""
-"The field group form exceeded the server input limit, so field settings were "
-"not saved to avoid data loss. PHP max_input_vars is commonly 1000 by "
-"default. Placement Rules and Extras were saved only if they reached the "
-"server. Reduce the number of fields or increase max_input_vars in "
-"php.ini, .user.ini, .htaccess, or your server settings."
+msgid "The field group form exceeded the server input limit, so field settings were not saved to avoid data loss. PHP max_input_vars is commonly 1000 by default. Placement Rules and Extras were saved only if they reached the server. Reduce the number of fields or increase max_input_vars in php.ini, .user.ini, .htaccess, or your server settings."
 msgstr ""
 
 #: includes/init.php
@@ -1838,8 +1679,7 @@ msgid "Show + Add category"
 msgstr "Standaardcategorie"
 
 #: includes/fields/wp_category.php
-msgid ""
-"Users must also have permission to create terms for the selected taxonomy."
+msgid "Users must also have permission to create terms for the selected taxonomy."
 msgstr ""
 
 #: includes/fields/wp_category.php
@@ -1849,13 +1689,8 @@ msgstr "Toegestane rollen voor prullenbak"
 
 #: includes/fields/wp_category.php
 #, fuzzy
-msgid ""
-"Select the roles that can add categories from this field. Leave blank to "
-"allow any role that can create terms for this taxonomy."
-msgstr ""
-"Selecteer de rollen die berichten vanuit dit veld naar de prullenbak mogen "
-"verplaatsen. Laat leeg om elke gebruikersrol toe te staan die het bericht "
-"kan verwijderen."
+msgid "Select the roles that can add categories from this field. Leave blank to allow any role that can create terms for this taxonomy."
+msgstr "Selecteer de rollen die berichten vanuit dit veld naar de prullenbak mogen verplaatsen. Laat leeg om elke gebruikersrol toe te staan die het bericht kan verwijderen."
 
 #: includes/fields/wp_category.php
 #, fuzzy
@@ -1885,12 +1720,10 @@ msgstr "Standaardcategorie"
 msgid "You do not have permission to add categories."
 msgstr "Je hebt geen toestemming om de native titel te wijzigen."
 
-#~ msgid "Position"
-#~ msgstr "Positie"
-
-#~ msgid "Hide the content editor"
-#~ msgstr "Verberg de inhoudseditor"
-
+#  msgid "Position"
+#  msgstr "Positie"
+#  msgid "Hide the content editor"
+#  msgstr "Verberg de inhoudseditor"
 #: ../includes/fields/loop.php
 msgid "Move row up"
 msgstr "Rij omhoog verplaatsen"
@@ -1898,3 +1731,66 @@ msgstr "Rij omhoog verplaatsen"
 #: ../includes/fields/loop.php
 msgid "Move row down"
 msgstr "Rij omlaag verplaatsen"
+
+msgid "Field structure and revision-checked field operations."
+msgstr "Veldstructuur en veldbewerkingen met controle op gelijktijdige wijzigingen."
+
+msgid "AI connection"
+msgstr "AI-verbinding"
+
+msgid "You do not have permission to change these settings."
+msgstr "Je hebt geen toestemming om deze instellingen te wijzigen."
+
+msgid "Fields could not be saved. Another edit may have changed them. Keep a copy of your changes and reload before saving."
+msgstr "De velden konden niet worden opgeslagen. Ze zijn mogelijk intussen gewijzigd. Bewaar een kopie van je wijzigingen en herlaad de pagina voordat je opslaat."
+
+msgid "Fields are being saved in another request. Please retry."
+msgstr "De velden worden via een ander verzoek opgeslagen. Probeer het opnieuw."
+
+msgid "Fields changed since they were loaded. Reload before saving."
+msgstr "De velden zijn gewijzigd sinds het laden. Herlaad de pagina voordat je opslaat."
+
+msgid "Use WordPress 6.9 or later and activate the official MCP Adapter before connecting your AI. All access is off by default and respects the connected account and applicable Fields groups."
+msgstr "Gebruik WordPress 6.9 of nieuwer en activeer de officiële MCP Adapter voordat je je AI verbindt. Alle toegang staat standaard uit en volgt de rechten van het verbonden account en de toepasselijke Fields-groepen."
+
+msgid "The Abilities API or MCP Adapter is unavailable. Ordinary Fields editing is unaffected."
+msgstr "De Abilities API of MCP Adapter is niet beschikbaar. Normaal bewerken met Fields blijft mogelijk."
+
+msgid "Enable field reading and validation"
+msgstr "Velden lezen en valideren inschakelen"
+
+msgid "Allow saving draft fields and Loop rows"
+msgstr "Opslaan van conceptvelden en Loop-rijen toestaan"
+
+msgid "Allow file uploads for configured media fields"
+msgstr "Bestandsuploads voor ingestelde mediavelden toestaan"
+
+msgid "Allow term creation for configured taxonomy fields"
+msgstr "Aanmaken van termen voor ingestelde taxonomievelden toestaan"
+
+msgid "Allow explicit publication through a configured Save / Publish field"
+msgstr "Expliciet publiceren via een ingesteld Opslaan / Publiceren-veld toestaan"
+
+msgid "Allow confirmed updates to published, private and scheduled articles"
+msgstr "Bevestigde wijzigingen aan gepubliceerde, privé- en geplande artikelen toestaan"
+
+msgid "Connect your AI"
+msgstr "Verbind je AI"
+
+msgid "Use HTTPS and a dedicated WordPress account with only the permissions needed. Create an application password in that account profile and enter it only in the AI client connection settings, never in a chat. The default Adapter uses HTTP Basic authentication, not a Bearer key or OAuth."
+msgstr "Gebruik HTTPS en een apart WordPress-account met alleen de benodigde rechten. Maak in het profiel van dat account een applicatiewachtwoord aan en voer het uitsluitend in bij de verbindingsinstellingen van de AI-client, nooit in een chat. De standaard Adapter gebruikt HTTP Basic-authenticatie, geen Bearer-sleutel of OAuth."
+
+msgid "Profile and application passwords"
+msgstr "Profiel en applicatiewachtwoorden"
+
+msgid "Download AI guide"
+msgstr "AI-handleiding downloaden"
+
+msgid "Field group setup guide"
+msgstr "Handleiding voor het instellen van veldgroepen"
+
+msgid "Field value output reference"
+msgstr "Naslagwerk voor het weergeven van veldwaarden"
+
+msgid "AI connection and input guide"
+msgstr "Handleiding voor AI-verbinding en gegevensinvoer"

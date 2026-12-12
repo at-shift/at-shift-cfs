@@ -3,7 +3,7 @@ Contributors: mgibbs189, atshift
 Tags: custom fields, postmeta, relationship, repeater, fields
 Requires at least: 5.0
 Tested up to: 7.2
-Stable tag: 3.0.8
+Stable tag: 3.1.0
 License: GPLv2
 License URI: https://www.gnu.org/licenses/old-licenses/gpl-2.0.html
 
@@ -20,6 +20,19 @@ Tab Groups, Horizontal Groups, Box Groups, Accordion Groups, Conditional Groups,
 Version 3 also brings native WordPress fields into field groups, including post title, content, save and publish controls, categories, tags, featured image, and post editing screen display controls. Code View, Shortcode fields, role-aware editing controls, and Classic Meta Box Placement add more options for safer, more flexible real-world editing workflows.
 
 For setup instructions, field value output examples, migration notes, and implementation examples, see the [atshift Fields website](https://plugins.at-shift.net/en/fields/).
+
+= Optional AI editing through MCP =
+
+AI clients can read and edit applicable Fields, including nested Loop rows and WordPress title, content, categories, tags and featured image when configured in a Fields group. WordPress items outside Fields are not exposed. Existing CFS data and template APIs are unchanged.
+
+1. Use WordPress 6.9 or later and install and activate the official [MCP Adapter](https://wordpress.org/plugins/mcp-adapter/). The Adapter is not required for ordinary Fields editing.
+2. Open Settings > Fields: AI connection. Reading, draft saving, file uploads, term creation, publication and live updates are separate options, all disabled by default.
+3. Download the AI guide from that screen and give it to your AI. Configure the site endpoint with a dedicated WordPress account and application password over HTTPS. Never paste credentials into a chat. The default Adapter uses HTTP Basic authentication; OAuth-only clients need a compatible bridge or integration.
+4. Choose an existing draft or post. The AI reads its field definitions and current values, proposes changes, validates them and saves using a revision check. It can add, edit, delete and reorder Loop rows without introducing permanent row IDs.
+
+Publication or scheduling requires a configured Save / Publish field, separate site permission, the account's publication capability and explicit confirmation. Direct changes to published, private or scheduled articles require separate live-update permission and confirmation; status and publication time are preserved. Published changes are immediately visible. On conflicts, reload and review the changes rather than retrying blindly.
+
+Reference search, small local file uploads (up to 1 MiB) and term creation are limited to configured fields. Uploads do not automatically assign the new file to a field. Media URLs are normally public even for drafts, so do not upload confidential documents. External metaboxes and unknown third-party field types remain read-only. No arbitrary post creation, account management or field-definition editing is provided.
 
 = Things to know =
 
@@ -210,6 +223,13 @@ Yes. It preserves the main APIs used by existing themes, including `CFS()->get()
 See the [atshift Fields website](https://plugins.at-shift.net/en/fields/) for setup guides, output examples, API notes, and implementation examples.
 
 == Changelog ==
+
+= 3.1.0 =
+
+* Added opt-in MCP editing for configured Fields, including nested Loop rows.
+* Added field-scoped media and reference operations, confirmed publication/scheduling, and separately enabled live updates.
+* Added revision checks to protect against conflicting AI and manual edits.
+* Added connection settings, an AI guide, documentation links, and translated notices.
 
 = 3.0.8 =
 

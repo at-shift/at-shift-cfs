@@ -55,10 +55,8 @@ msgstr ""
 
 #: ../templates/admin_head.php:50
 #, fuzzy
-msgid ""
-"Tabs and conditional groups cannot be placed inside a Conditional Group."
-msgstr ""
-"Lapok, ismetlok es vizszintes csoportok nem helyezhetok vizszintes csoportba."
+msgid "Tabs and conditional groups cannot be placed inside a Conditional Group."
+msgstr "Lapok, ismetlok es vizszintes csoportok nem helyezhetok vizszintes csoportba."
 
 #: ../includes/field.php:16 ../includes/fields/text.php:8
 msgid "Text"
@@ -189,12 +187,8 @@ msgstr "Sor hozzáadása"
 msgid "Limits"
 msgstr "Korlátok"
 
-msgid ""
-"Minimum sets the fewest terms that can be selected. Maximum sets the most "
-"terms that can be selected."
-msgstr ""
-"A minimum a kiválasztható kifejezések legkisebb számát állítja be. A maximum "
-"a kiválasztható kifejezések legnagyobb számát állítja be."
+msgid "Minimum sets the fewest terms that can be selected. Maximum sets the most terms that can be selected."
+msgstr "A minimum a kiválasztható kifejezések legkisebb számát állítja be. A maximum a kiválasztható kifejezések legnagyobb számát állítja be."
 
 #: ../includes/fields/relationship.php:8
 msgid "Relationship"
@@ -427,12 +421,8 @@ msgid "Name"
 msgstr "Név"
 
 #: ../templates/field_html.php:42
-msgid ""
-"The field name is passed into get() to retrieve values. Use only lowercase "
-"letters, numbers, and underscores."
-msgstr ""
-"A mező neve amit a get() függvénynek kell átadni az értékek eléréséhez. Csak "
-"kisbetűk, számok és aláhúzás használható."
+msgid "The field name is passed into get() to retrieve values. Use only lowercase letters, numbers, and underscores."
+msgstr "A mező neve amit a get() függvénynek kell átadni az értékek eléréséhez. Csak kisbetűk, számok és aláhúzás használható."
 
 #: ../templates/field_html.php:49
 msgid "Field Type"
@@ -482,8 +472,7 @@ msgstr "Oldalsáv"
 #: ../templates/meta_box_extras.php:287
 #, fuzzy
 msgid "Controls where this field group appears on the edit screen."
-msgstr ""
-"Ez a mezocsoport minden szerkesztheto bejegyzeskepernyore illeszkedhet."
+msgstr "Ez a mezocsoport minden szerkesztheto bejegyzeskepernyore illeszkedhet."
 
 #: ../templates/meta_box_extras.php:293
 #, fuzzy
@@ -491,18 +480,12 @@ msgid "Native Editor Display Settings"
 msgstr "Megjelenítési beállítás"
 
 #: ../templates/meta_box_extras.php:298
-msgid ""
-"These settings hide native WordPress editor sections for matching posts, "
-"regardless of where this field group is displayed."
+msgid "These settings hide native WordPress editor sections for matching posts, regardless of where this field group is displayed."
 msgstr ""
 
 #: ../templates/meta_box_extras.php:64
-msgid ""
-"Hide the content editor (also hides the Gutenberg / block editor for "
-"matching posts)"
-msgstr ""
-"A tartalomszerkesztő elrejtése (az egyező bejegyzéseknél a Gutenberg / "
-"blokkszerkesztőt is elrejti)"
+msgid "Hide the content editor (also hides the Gutenberg / block editor for matching posts)"
+msgstr "A tartalomszerkesztő elrejtése (az egyező bejegyzéseknél a Gutenberg / blokkszerkesztőt is elrejti)"
 
 #: ../templates/meta_box_extras.php:78
 msgid "Hide page attributes"
@@ -513,9 +496,7 @@ msgid "Force the post edit screen layout to 1 column"
 msgstr ""
 
 #: ../templates/meta_box_extras.php:309
-msgid ""
-"Third-party side meta boxes are not hidden; in the 1-column layout, they "
-"appear below the main editor area."
+msgid "Third-party side meta boxes are not hidden; in the 1-column layout, they appear below the main editor area."
 msgstr ""
 
 #: ../templates/meta_box_extras.php:93
@@ -691,12 +672,8 @@ msgid "Export"
 msgstr "Exportálás"
 
 #: ../templates/page_tools.php:96
-msgid ""
-"Select the field groups you want to export, press the button, then save the "
-"displayed code. You can select multiple items."
-msgstr ""
-"Válassza ki az exportálni kívánt mezőcsoportokat, nyomja meg a gombot, majd "
-"mentse el a megjelenő kódot. Több elem is kijelölhető."
+msgid "Select the field groups you want to export, press the button, then save the displayed code. You can select multiple items."
+msgstr "Válassza ki az exportálni kívánt mezőcsoportokat, nyomja meg a gombot, majd mentse el a megjelenő kódot. Több elem is kijelölhető."
 
 #: ../templates/page_tools.php:112
 msgid "Export Code"
@@ -707,12 +684,8 @@ msgid "Import"
 msgstr "Importálás"
 
 #: ../templates/page_tools.php:122
-msgid ""
-"Paste the exported field group code into the input field below, then press "
-"the button."
-msgstr ""
-"Illessze be az exportált mezőcsoport kódját az alábbi beviteli mezőbe, majd "
-"nyomja meg a gombot."
+msgid "Paste the exported field group code into the input field below, then press the button."
+msgstr "Illessze be az exportált mezőcsoport kódját az alábbi beviteli mezőbe, majd nyomja meg a gombot."
 
 #: ../templates/page_tools.php:125
 msgid "Import Code"
@@ -732,9 +705,7 @@ msgstr "Visszaállítás és kikapcsolás"
 
 #: ../templates/page_tools.php:123
 msgid "This will delete all at-shift CFS data and deactivate the plugin."
-msgstr ""
-"Ez teljesen törli az összes at-shift CFS-adatot, majd deaktiválja és "
-"alaphelyzetbe állítja a bővítményt."
+msgstr "Ez teljesen törli az összes at-shift CFS-adatot, majd deaktiválja és alaphelyzetbe állítja a bővítményt."
 
 #: ../templates/page_tools.php:24
 msgid "This will delete all at-shift CFS data. Are you sure?"
@@ -776,12 +747,8 @@ msgstr "Választógomb"
 msgid "Select2"
 msgstr "Select2"
 
-msgid ""
-"Displays the select field with Select2. This makes long choice lists easier "
-"to search and select on edit screens."
-msgstr ""
-"A kiválasztó mezőt Select2-vel jeleníti meg. Ez megkönnyíti a hosszú "
-"választéklisták keresését és kiválasztását a szerkesztőképernyőkön."
+msgid "Displays the select field with Select2. This makes long choice lists easier to search and select on edit screens."
+msgstr "A kiválasztó mezőt Select2-vel jeleníti meg. Ez megkönnyíti a hosszú választéklisták keresését és kiválasztását a szerkesztőképernyőkön."
 
 #: ../includes/fields/select.php:142
 msgid "Render this field with Select2"
@@ -804,12 +771,8 @@ msgid "Limit terms to the following taxonomies"
 msgstr "Kifejezések korlátozása a következő taxonómiákra"
 
 #: ../includes/form.php:247
-msgid ""
-"One (or more) of your fields had validation errors. More information is "
-"available below."
-msgstr ""
-"Egy vagy több mező érvényesítési hibát tartalmaz. További információ alább "
-"található."
+msgid "One (or more) of your fields had validation errors. More information is available below."
+msgstr "Egy vagy több mező érvényesítési hibát tartalmaz. További információ alább található."
 
 #: ../includes/form.php:444
 msgid "Toggle row visibility"
@@ -843,13 +806,8 @@ msgstr "Number"
 msgid "Number Settings"
 msgstr "Number Settings"
 
-msgid ""
-"Minimum sets the lowest allowed value. Maximum sets the highest allowed "
-"value. Step sets the allowed interval between values, such as 1, 0.1, or 5."
-msgstr ""
-"A minimum a legalacsonyabb megengedett értéket állítja be. A maximum a "
-"legmagasabb megengedett értéket állítja be. A lépésköz az értékek közötti "
-"megengedett intervallumot adja meg, például 1, 0.1 vagy 5."
+msgid "Minimum sets the lowest allowed value. Maximum sets the highest allowed value. Step sets the allowed interval between values, such as 1, 0.1, or 5."
+msgstr "A minimum a legalacsonyabb megengedett értéket állítja be. A maximum a legmagasabb megengedett értéket állítja be. A lépésköz az értékek közötti megengedett intervallumot adja meg, például 1, 0.1 vagy 5."
 
 msgid "Minimum"
 msgstr "Minimum"
@@ -955,18 +913,11 @@ msgstr "Nincs jogosultságod a natív cím módosításához."
 msgid "Allowed User Role Groups"
 msgstr "Engedélyezett felhasználói szerepkörcsoportok"
 
-msgid ""
-"Select the roles that can change the native title. Leave blank to allow any "
-"user role that can edit the post."
-msgstr ""
-"Válaszd ki azokat a szerepköröket, amelyek módosíthatják a natív címet. "
-"Hagyd üresen, hogy bármely, a bejegyzést szerkeszteni képes felhasználói "
-"szerepkör engedélyezve legyen."
+msgid "Select the roles that can change the native title. Leave blank to allow any user role that can edit the post."
+msgstr "Válaszd ki azokat a szerepköröket, amelyek módosíthatják a natív címet. Hagyd üresen, hogy bármely, a bejegyzést szerkeszteni képes felhasználói szerepkör engedélyezve legyen."
 
 msgid "Leave blank to allow any role that can edit this post"
-msgstr ""
-"Hagyd üresen, hogy bármely szerepkör engedélyezve legyen, amely "
-"szerkesztheti ezt a bejegyzést"
+msgstr "Hagyd üresen, hogy bármely szerepkör engedélyezve legyen, amely szerkesztheti ezt a bejegyzést"
 
 msgid "Post Categories"
 msgstr "Bejegyzes kategoriai"
@@ -999,41 +950,25 @@ msgid "Category Selection"
 msgstr "Kategoriavalasztas"
 
 msgid "Selecting a parent also selects all child categories"
-msgstr ""
-"Szulokategoria kivalasztasakor az osszes gyermekkategoria is kijelolesre "
-"kerul"
+msgstr "Szulokategoria kivalasztasakor az osszes gyermekkategoria is kijelolesre kerul"
 
 msgid "Selecting a child also selects its parent categories"
-msgstr ""
-"Gyermekkategoria kivalasztasakor a szulokategoriak is kijelolesre kerulnek"
+msgstr "Gyermekkategoria kivalasztasakor a szulokategoriak is kijelolesre kerulnek"
 
 msgid "CFS placement warning:"
 msgstr "CFS elhelyezesi figyelmeztetes:"
 
-msgid ""
-"This field group has no placement rules. It will appear on all editable post "
-"screens, so set a Post Type or another placement rule unless that is "
-"intentional."
-msgstr ""
-"Ennek a mezocsoportnak nincsenek elhelyezesi szabalyai. Minden szerkesztheto "
-"bejegyzeskepernyore illeszkedhet, ezert allitson be bejegyzestipust vagy mas "
-"elhelyezesi szabalyt, hacsak ez nem szandekos."
+msgid "This field group has no placement rules. It will appear on all editable post screens, so set a Post Type or another placement rule unless that is intentional."
+msgstr "Ennek a mezocsoportnak nincsenek elhelyezesi szabalyai. Minden szerkesztheto bejegyzeskepernyore illeszkedhet, ezert allitson be bejegyzestipust vagy mas elhelyezesi szabalyt, hacsak ez nem szandekos."
 
-msgid ""
-"Saved, but this field group has no placement rules. It will appear on all "
-"editable post screens, so set a Post Type or another placement rule unless "
-"that is intentional."
-msgstr ""
-"Mentve, de ennek a mezocsoportnak nincsenek elhelyezesi szabalyai. Minden "
-"szerkesztheto bejegyzeskepernyore illeszkedhet, ezert allitson be "
-"bejegyzestipust vagy mas elhelyezesi szabalyt, hacsak ez nem szandekos."
+msgid "Saved, but this field group has no placement rules. It will appear on all editable post screens, so set a Post Type or another placement rule unless that is intentional."
+msgstr "Mentve, de ennek a mezocsoportnak nincsenek elhelyezesi szabalyai. Minden szerkesztheto bejegyzeskepernyore illeszkedhet, ezert allitson be bejegyzestipust vagy mas elhelyezesi szabalyt, hacsak ez nem szandekos."
 
 msgid "No placement rules"
 msgstr "Nincsenek elhelyezesi szabalyok"
 
 msgid "This field group will appear on all editable post screens."
-msgstr ""
-"Ez a mezocsoport minden szerkesztheto bejegyzeskepernyore illeszkedhet."
+msgstr "Ez a mezocsoport minden szerkesztheto bejegyzeskepernyore illeszkedhet."
 
 msgid "A newer version %s is available on GitHub."
 msgstr "Elérhető egy újabb verzió (%s) a GitHubon."
@@ -1067,11 +1002,8 @@ msgstr ""
 msgid "Add fields to each empty condition."
 msgstr ""
 
-msgid ""
-"Tabs, loops, and horizontal groups cannot be placed inside a horizontal "
-"group."
-msgstr ""
-"Lapok, ismetlok es vizszintes csoportok nem helyezhetok vizszintes csoportba."
+msgid "Tabs, loops, and horizontal groups cannot be placed inside a horizontal group."
+msgstr "Lapok, ismetlok es vizszintes csoportok nem helyezhetok vizszintes csoportba."
 
 msgid "Code View"
 msgstr "Kod nezet"
@@ -1079,14 +1011,8 @@ msgstr "Kod nezet"
 msgid "Shortcode"
 msgstr "Rövidkód"
 
-msgid ""
-"A meta box is a settings or input box added to the WordPress post edit "
-"screen by a third-party plugin. This field is only for repositioning and "
-"moving a third-party meta box into an atshift Fields field group."
-msgstr ""
-"A metabox egy beallitasi vagy adatbeviteli doboz, amelyet kulso bovítmeny ad "
-"hozza a WordPress bejegyzes szerkeszto kepernyojehez. Ez a mezo csak arra "
-"szolgal, hogy egy kulso metaboxot athelyezz egy atshift Fields mezocsoportba."
+msgid "A meta box is a settings or input box added to the WordPress post edit screen by a third-party plugin. This field is only for repositioning and moving a third-party meta box into an atshift Fields field group."
+msgstr "A metabox egy beallitasi vagy adatbeviteli doboz, amelyet kulso bovítmeny ad hozza a WordPress bejegyzes szerkeszto kepernyojehez. Ez a mezo csak arra szolgal, hogy egy kulso metaboxot athelyezz egy atshift Fields mezocsoportba."
 
 msgid "Classic Meta Box Placement"
 msgstr "Klasszikus metabox elhelyezese"
@@ -1106,21 +1032,11 @@ msgstr "Ez a metabox mar egy masik helyen van elhelyezve."
 msgid "Meta Box ID"
 msgstr "Metabox azonosito"
 
-msgid ""
-"Detect a classic third-party meta box from the post types selected in "
-"Placement Rules, or enter its HTML source id manually. The original plugin "
-"keeps handling saving."
-msgstr ""
-"Klasszikus, kulso bovítmenyhez tartozo metabox felismerese az elhelyezesi "
-"szabalyokban kivalasztott bejegyzestipusok alapjan, vagy az id kezi megadasa "
-"a HTML-forrasbol. A mentest tovabbra is az eredeti bovítmeny kezeli."
+msgid "Detect a classic third-party meta box from the post types selected in Placement Rules, or enter its HTML source id manually. The original plugin keeps handling saving."
+msgstr "Klasszikus, kulso bovítmenyhez tartozo metabox felismerese az elhelyezesi szabalyokban kivalasztott bejegyzestipusok alapjan, vagy az id kezi megadasa a HTML-forrasbol. A mentest tovabbra is az eredeti bovítmeny kezeli."
 
-msgid ""
-"Classic meta boxes rendered in the edit screen can be moved. Block Editor-"
-"only panels are not supported."
-msgstr ""
-"A szerkeszto kepernyon megjeleno klasszikus metaboxok athelyezhetok. A csak "
-"blokk-szerkeszto paneljei nem tamogatottak."
+msgid "Classic meta boxes rendered in the edit screen can be moved. Block Editor-only panels are not supported."
+msgstr "A szerkeszto kepernyon megjeleno klasszikus metaboxok athelyezhetok. A csak blokk-szerkeszto paneljei nem tamogatottak."
 
 msgid "Display Width"
 msgstr "Megjelenitesi szelesseg"
@@ -1147,8 +1063,7 @@ msgid "Detected Meta Boxes"
 msgstr "Felismert metaboxok"
 
 msgid "Select at least one post type in Placement Rules first."
-msgstr ""
-"Eloszor valassz legalabb egy bejegyzestipust az elhelyezesi szabalyokban."
+msgstr "Eloszor valassz legalabb egy bejegyzestipust az elhelyezesi szabalyokban."
 
 msgid "Detecting meta boxes..."
 msgstr "Metaboxok felismerese..."
@@ -1187,13 +1102,8 @@ msgstr "Masolva"
 msgid "Language"
 msgstr "Nyelv"
 
-msgid ""
-"This plugin is a maintained and extended version of Custom Field Suite that "
-"adds more effective and flexible input fields to WordPress edit screens."
-msgstr ""
-"Ez a bővítmény a Custom Field Suite karbantartott és kibővített változata, "
-"amely hatékonyabb és rugalmasabb beviteli mezőket ad a WordPress "
-"szerkesztőképernyőihez."
+msgid "This plugin is a maintained and extended version of Custom Field Suite that adds more effective and flexible input fields to WordPress edit screens."
+msgstr "Ez a bővítmény a Custom Field Suite karbantartott és kibővített változata, amely hatékonyabb és rugalmasabb beviteli mezőket ad a WordPress szerkesztőképernyőihez."
 
 msgid "Accordion Group"
 msgstr "Harmonikacsoport"
@@ -1240,16 +1150,12 @@ msgid "Open by default"
 msgstr ""
 
 #, fuzzy
-msgid ""
-"Tabs, loops, accordions, conditional groups, and horizontal groups cannot be "
-"placed inside a horizontal group."
-msgstr ""
-"Lapok, ismetlok es vizszintes csoportok nem helyezhetok vizszintes csoportba."
+msgid "Tabs, loops, accordions, conditional groups, and horizontal groups cannot be placed inside a horizontal group."
+msgstr "Lapok, ismetlok es vizszintes csoportok nem helyezhetok vizszintes csoportba."
 
 #, fuzzy
 msgid "Tabs cannot be placed inside an accordion."
-msgstr ""
-"Lapok, ismetlok es vizszintes csoportok nem helyezhetok vizszintes csoportba."
+msgstr "Lapok, ismetlok es vizszintes csoportok nem helyezhetok vizszintes csoportba."
 
 #, fuzzy
 msgid "Please enter a value"
@@ -1331,8 +1237,7 @@ msgstr "Feltétel"
 msgid "This field name is duplicated. Use a unique field name."
 msgstr ""
 
-msgid ""
-"Duplicate field names found: %s. Field names must be unique before saving."
+msgid "Duplicate field names found: %s. Field names must be unique before saving."
 msgstr ""
 
 msgid "Move here"
@@ -1357,12 +1262,8 @@ msgstr "Alapertelmezett kategoria"
 msgid "Category Source"
 msgstr "Kategoria forrasa"
 
-msgid ""
-"Choose the standard category or a registered Shared Taxonomy to show and "
-"save with this field."
-msgstr ""
-"Valaszd az alapertelmezett kategoriat vagy egy regisztralt Shared Taxonomy "
-"elemet, amelyet ez a mezo megjelenit es ment."
+msgid "Choose the standard category or a registered Shared Taxonomy to show and save with this field."
+msgstr "Valaszd az alapertelmezett kategoriat vagy egy regisztralt Shared Taxonomy elemet, amelyet ez a mezo megjelenit es ment."
 
 msgid "Photo Gallery"
 msgstr "Fotogaleria"
@@ -1391,14 +1292,8 @@ msgstr "Galeria HTML"
 msgid "Gallery Display"
 msgstr "Galeria megjelenitese"
 
-msgid ""
-"Used when the return value is Gallery HTML. Columns sets the number of "
-"columns in the generated gallery HTML. Image file links include modal-"
-"friendly data attributes."
-msgstr ""
-"Akkor használatos, ha a visszatérési érték Gallery HTML. Az oszlopok száma a "
-"generált galéria HTML oszlopszámát állítja be. A képfájlokra mutató "
-"hivatkozások modálokhoz hasznos adatattribútumokat tartalmaznak."
+msgid "Used when the return value is Gallery HTML. Columns sets the number of columns in the generated gallery HTML. Image file links include modal-friendly data attributes."
+msgstr "Akkor használatos, ha a visszatérési érték Gallery HTML. Az oszlopok száma a generált galéria HTML oszlopszámát állítja be. A képfájlokra mutató hivatkozások modálokhoz hasznos adatattribútumokat tartalmaznak."
 
 msgid "CSS class"
 msgstr "CSS osztaly"
@@ -1418,14 +1313,8 @@ msgstr "Galeriakepek kivalasztasa"
 msgid "After input"
 msgstr "A beviteli mező után"
 
-msgid ""
-"Shown after the input on edit screens. Use this for short units or "
-"separators such as kg, %, or ~. This text is not included in saved values or "
-"front-end output."
-msgstr ""
-"A szerkesztőképernyőkön a beviteli mező után jelenik meg. Rövid "
-"mértékegységekhez vagy elválasztókhoz használható, például kg, %, vagy ~. Ez "
-"a szöveg nem kerül bele a mentett értékekbe vagy a frontend kimenetbe."
+msgid "Shown after the input on edit screens. Use this for short units or separators such as kg, %, or ~. This text is not included in saved values or front-end output."
+msgstr "A szerkesztőképernyőkön a beviteli mező után jelenik meg. Rövid mértékegységekhez vagy elválasztókhoz használható, például kg, %, vagy ~. Ez a szöveg nem kerül bele a mentett értékekbe vagy a frontend kimenetbe."
 
 #: ../includes/fields/gallery.php:88
 msgid "Image Size"
@@ -1452,36 +1341,20 @@ msgid "Full Size"
 msgstr "Teljes méret"
 
 #: ../includes/fields/gallery.php:142
-msgid ""
-"Minimum sets the fewest images that can be selected. Maximum sets the most "
-"images that can be selected."
-msgstr ""
-"A minimum a kiválasztható képek legkisebb számát állítja be. A maximum a "
-"kiválasztható képek legnagyobb számát állítja be."
+msgid "Minimum sets the fewest images that can be selected. Maximum sets the most images that can be selected."
+msgstr "A minimum a kiválasztható képek legkisebb számát állítja be. A maximum a kiválasztható képek legnagyobb számát állítja be."
 
 #: ../includes/fields/loop.php:93
-msgid ""
-"Minimum sets the fewest rows that can be added. Maximum sets the most rows "
-"that can be added."
-msgstr ""
-"A minimum a hozzáadható sorok legkisebb számát állítja be. A maximum a "
-"hozzáadható sorok legnagyobb számát állítja be."
+msgid "Minimum sets the fewest rows that can be added. Maximum sets the most rows that can be added."
+msgstr "A minimum a hozzáadható sorok legkisebb számát állítja be. A maximum a hozzáadható sorok legnagyobb számát állítja be."
 
 #: ../includes/fields/relationship.php:125
-msgid ""
-"Minimum sets the fewest related items that can be selected. Maximum sets the "
-"most related items that can be selected."
-msgstr ""
-"A minimum a kiválasztható kapcsolódó elemek legkisebb számát állítja be. A "
-"maximum a kiválasztható kapcsolódó elemek legnagyobb számát állítja be."
+msgid "Minimum sets the fewest related items that can be selected. Maximum sets the most related items that can be selected."
+msgstr "A minimum a kiválasztható kapcsolódó elemek legkisebb számát állítja be. A maximum a kiválasztható kapcsolódó elemek legnagyobb számát állítja be."
 
 #: ../includes/fields/user.php:74
-msgid ""
-"Minimum sets the fewest users that can be selected. Maximum sets the most "
-"users that can be selected."
-msgstr ""
-"A minimum a kiválasztható felhasználók legkisebb számát állítja be. A "
-"maximum a kiválasztható felhasználók legnagyobb számát állítja be."
+msgid "Minimum sets the fewest users that can be selected. Maximum sets the most users that can be selected."
+msgstr "A minimum a kiválasztható felhasználók legkisebb számát állítja be. A maximum a kiválasztható felhasználók legnagyobb számát állítja be."
 
 #: ../includes/fields/true_false.php:37
 msgid "Checkbox Label"
@@ -1592,12 +1465,8 @@ msgid "Save / Publish Settings"
 msgstr "Mentési / közzétételi beállítások"
 
 #: includes/fields/post_publish.php
-msgid ""
-"Choose which native WordPress save and publish controls are shown in this "
-"field."
-msgstr ""
-"Válaszd ki, mely natív WordPress mentési és közzétételi vezérlők jelenjenek "
-"meg ebben a mezőben."
+msgid "Choose which native WordPress save and publish controls are shown in this field."
+msgstr "Válaszd ki, mely natív WordPress mentési és közzétételi vezérlők jelenjenek meg ebben a mezőben."
 
 #: includes/fields/post_publish.php
 msgid "Allow status changes"
@@ -1644,19 +1513,12 @@ msgid "Allowed Trash Roles"
 msgstr "Lomtárhoz engedélyezett szerepkörök"
 
 #: includes/fields/post_publish.php
-msgid ""
-"Select the roles that can move posts to trash from this field. Leave blank "
-"to allow any user role that can delete the post."
-msgstr ""
-"Válassza ki azokat a szerepköröket, amelyek ebből a mezőből a lomtárba "
-"helyezhetik a bejegyzéseket. Hagyja üresen, ha minden olyan szerepkört "
-"engedélyez, amely törölheti a bejegyzést."
+msgid "Select the roles that can move posts to trash from this field. Leave blank to allow any user role that can delete the post."
+msgstr "Válassza ki azokat a szerepköröket, amelyek ebből a mezőből a lomtárba helyezhetik a bejegyzéseket. Hagyja üresen, ha minden olyan szerepkört engedélyez, amely törölheti a bejegyzést."
 
 #: includes/fields/post_publish.php
 msgid "Leave blank to allow any role that can delete this post"
-msgstr ""
-"Hagyja üresen, ha minden olyan szerepkört engedélyez, amely törölheti ezt a "
-"bejegyzést"
+msgstr "Hagyja üresen, ha minden olyan szerepkört engedélyez, amely törölheti ezt a bejegyzést"
 
 #: includes/fields/post_publish.php
 msgid "Move to Trash"
@@ -1687,13 +1549,8 @@ msgid "Content Editor"
 msgstr "Tartalomszerkesztő"
 
 #: includes/fields/post_content.php
-msgid ""
-"Choose how editors edit the native WordPress content. This field saves to "
-"post_content and does not use the Gutenberg / block editor."
-msgstr ""
-"Válassza ki, hogyan szerkesszék a szerkesztők a natív WordPress-tartalmat. "
-"Ez a mező a post_content mezőbe ment, és nem használja a Gutenberg / blokk "
-"szerkesztőt."
+msgid "Choose how editors edit the native WordPress content. This field saves to post_content and does not use the Gutenberg / block editor."
+msgstr "Válassza ki, hogyan szerkesszék a szerkesztők a natív WordPress-tartalmat. Ez a mező a post_content mezőbe ment, és nem használja a Gutenberg / blokk szerkesztőt."
 
 #: includes/fields/post_content.php
 msgid "Visual editor"
@@ -1717,8 +1574,7 @@ msgstr "Gyermek és unoka kategóriák vízszintes elrendezése"
 
 #: includes/fields/wp_category.php
 msgid "Leave both unchecked to use the traditional category tree."
-msgstr ""
-"Hagyja mindkettőt jelöletlenül a hagyományos kategóriafa használatához."
+msgstr "Hagyja mindkettőt jelöletlenül a hagyományos kategóriafa használatához."
 
 #: includes/fields/wp_category.php
 msgid "Hide the category search box"
@@ -1757,11 +1613,7 @@ msgid "Change to Publish or Schedule"
 msgstr "Közzétételre vagy ütemezésre módosítás"
 
 #: templates/admin_head.php
-msgid ""
-"The number of input fields is large, and some field group settings may not "
-"be saved. PHP max_input_vars is commonly 1000 by default. Reduce the number "
-"of fields or increase max_input_vars in php.ini, .user.ini, .htaccess, or "
-"your server settings."
+msgid "The number of input fields is large, and some field group settings may not be saved. PHP max_input_vars is commonly 1000 by default. Reduce the number of fields or increase max_input_vars in php.ini, .user.ini, .htaccess, or your server settings."
 msgstr ""
 
 #: templates/admin_head.php
@@ -1774,12 +1626,7 @@ msgid "Hide revisions"
 msgstr ""
 
 #: includes/init.php
-msgid ""
-"The field group form exceeded the server input limit, so field settings were "
-"not saved to avoid data loss. PHP max_input_vars is commonly 1000 by "
-"default. Placement Rules and Extras were saved only if they reached the "
-"server. Reduce the number of fields or increase max_input_vars in "
-"php.ini, .user.ini, .htaccess, or your server settings."
+msgid "The field group form exceeded the server input limit, so field settings were not saved to avoid data loss. PHP max_input_vars is commonly 1000 by default. Placement Rules and Extras were saved only if they reached the server. Reduce the number of fields or increase max_input_vars in php.ini, .user.ini, .htaccess, or your server settings."
 msgstr ""
 
 #: includes/init.php
@@ -1818,8 +1665,7 @@ msgid "Show + Add category"
 msgstr "Alapertelmezett kategoria"
 
 #: includes/fields/wp_category.php
-msgid ""
-"Users must also have permission to create terms for the selected taxonomy."
+msgid "Users must also have permission to create terms for the selected taxonomy."
 msgstr ""
 
 #: includes/fields/wp_category.php
@@ -1829,20 +1675,13 @@ msgstr "Lomtárhoz engedélyezett szerepkörök"
 
 #: includes/fields/wp_category.php
 #, fuzzy
-msgid ""
-"Select the roles that can add categories from this field. Leave blank to "
-"allow any role that can create terms for this taxonomy."
-msgstr ""
-"Válassza ki azokat a szerepköröket, amelyek ebből a mezőből a lomtárba "
-"helyezhetik a bejegyzéseket. Hagyja üresen, ha minden olyan szerepkört "
-"engedélyez, amely törölheti a bejegyzést."
+msgid "Select the roles that can add categories from this field. Leave blank to allow any role that can create terms for this taxonomy."
+msgstr "Válassza ki azokat a szerepköröket, amelyek ebből a mezőből a lomtárba helyezhetik a bejegyzéseket. Hagyja üresen, ha minden olyan szerepkört engedélyez, amely törölheti a bejegyzést."
 
 #: includes/fields/wp_category.php
 #, fuzzy
 msgid "Leave blank to allow any role that can create categories"
-msgstr ""
-"Hagyja üresen, ha minden olyan szerepkört engedélyez, amely törölheti ezt a "
-"bejegyzést"
+msgstr "Hagyja üresen, ha minden olyan szerepkört engedélyez, amely törölheti ezt a bejegyzést"
 
 #: includes/fields/wp_category.php
 msgid "Adding category..."
@@ -1867,12 +1706,10 @@ msgstr "Alapertelmezett kategoria"
 msgid "You do not have permission to add categories."
 msgstr "Nincs jogosultságod a natív cím módosításához."
 
-#~ msgid "Position"
-#~ msgstr "Pozíció"
-
-#~ msgid "Hide the content editor"
-#~ msgstr "Tartalom szerkesztő elrejtése"
-
+#  msgid "Position"
+#  msgstr "Pozíció"
+#  msgid "Hide the content editor"
+#  msgstr "Tartalom szerkesztő elrejtése"
 #: ../includes/fields/loop.php
 msgid "Move row up"
 msgstr "Sor mozgatása felfelé"
@@ -1880,3 +1717,66 @@ msgstr "Sor mozgatása felfelé"
 #: ../includes/fields/loop.php
 msgid "Move row down"
 msgstr "Sor mozgatása lefelé"
+
+msgid "Field structure and revision-checked field operations."
+msgstr "Mezőstruktúra és mezőműveletek az egyidejű módosítások ellenőrzésével."
+
+msgid "AI connection"
+msgstr "MI-kapcsolat"
+
+msgid "You do not have permission to change these settings."
+msgstr "Nincs jogosultság ezeknek a beállításoknak a módosításához."
+
+msgid "Fields could not be saved. Another edit may have changed them. Keep a copy of your changes and reload before saving."
+msgstr "A mezőket nem sikerült menteni. Egy másik szerkesztés módosíthatta őket. Őrizzük meg a változtatások másolatát, és mentés előtt töltsük újra az oldalt."
+
+msgid "Fields are being saved in another request. Please retry."
+msgstr "A mezőket egy másik kérés éppen menti. Próbáljuk újra."
+
+msgid "Fields changed since they were loaded. Reload before saving."
+msgstr "A mezők a betöltés óta megváltoztak. Mentés előtt töltsük újra az oldalt."
+
+msgid "Use WordPress 6.9 or later and activate the official MCP Adapter before connecting your AI. All access is off by default and respects the connected account and applicable Fields groups."
+msgstr "Az MI csatlakoztatása előtt használjunk WordPress 6.9 vagy újabb verziót, és kapcsoljuk be a hivatalos MCP Adapter bővítményt. Alapértelmezés szerint minden hozzáférés ki van kapcsolva, és követi a kapcsolódó fiók jogosultságait, valamint az alkalmazandó Fields-mezőcsoportokat."
+
+msgid "The Abilities API or MCP Adapter is unavailable. Ordinary Fields editing is unaffected."
+msgstr "Az Abilities API vagy az MCP Adapter nem érhető el. A Fields szokásos szerkesztési funkcióit ez nem érinti."
+
+msgid "Enable field reading and validation"
+msgstr "Mezők olvasásának és ellenőrzésének engedélyezése"
+
+msgid "Allow saving draft fields and Loop rows"
+msgstr "Vázlatmezők és ismétlődő sorok mentésének engedélyezése"
+
+msgid "Allow file uploads for configured media fields"
+msgstr "Fájlfeltöltés engedélyezése a beállított médiamezőkhöz"
+
+msgid "Allow term creation for configured taxonomy fields"
+msgstr "Kifejezések létrehozásának engedélyezése a beállított taxonómiamezőkhöz"
+
+msgid "Allow explicit publication through a configured Save / Publish field"
+msgstr "Kifejezett közzététel engedélyezése a beállított Mentés / Közzététel mezőn keresztül"
+
+msgid "Allow confirmed updates to published, private and scheduled articles"
+msgstr "Jóváhagyott módosítások engedélyezése közzétett, magánjellegű és időzített cikkeken"
+
+msgid "Connect your AI"
+msgstr "MI csatlakoztatása"
+
+msgid "Use HTTPS and a dedicated WordPress account with only the permissions needed. Create an application password in that account profile and enter it only in the AI client connection settings, never in a chat. The default Adapter uses HTTP Basic authentication, not a Bearer key or OAuth."
+msgstr "Használjunk HTTPS-t és külön WordPress-fiókot, csak a szükséges jogosultságokkal. Hozzunk létre alkalmazásjelszót a fiók profiljában, és azt kizárólag az MI-kliens kapcsolati beállításaiban adjuk meg, soha ne a csevegésben. Az alapértelmezett Adapter HTTP Basic hitelesítést használ, nem Bearer-kulcsot vagy OAuth-ot."
+
+msgid "Profile and application passwords"
+msgstr "Profil és alkalmazásjelszavak"
+
+msgid "Download AI guide"
+msgstr "MI-útmutató letöltése"
+
+msgid "Field group setup guide"
+msgstr "Mezőcsoportok beállítási útmutatója"
+
+msgid "Field value output reference"
+msgstr "Mezőértékek megjelenítési referenciája"
+
+msgid "AI connection and input guide"
+msgstr "Útmutató az MI-kapcsolathoz és az adatbevitelhez"

@@ -128,7 +128,8 @@ class Atshift_CFS_post_content extends Atshift_CFS_field
 
                 if (window.wp && wp.data && wp.data.dispatch) {
                     var editor = wp.data.dispatch('core/editor');
-                    if (editor && 'function' === typeof editor.editPost) {
+                    var selector = wp.data.select && wp.data.select('core/editor');
+                    if (editor && 'function' === typeof editor.editPost && selector && 'function' === typeof selector.getCurrentPostType && selector.getCurrentPostType()) {
                         editor.editPost({ content: content });
                     }
                 }
@@ -161,7 +162,7 @@ class Atshift_CFS_post_content extends Atshift_CFS_field
         $post_id = isset( $field->post_id ) ? absint( $field->post_id ) : 0;
         $content = is_array( $value ) ? reset( $value ) : $value;
         $content = is_scalar( $content ) ? (string) $content : '';
-        $content = $this->normalize_editor_input_value( $content );
+        $content = $this->normalize_content( $content );
 
         if ( 0 < $post_id && current_user_can( 'edit_post', $post_id ) ) {
             $post = get_post( $post_id );
@@ -175,6 +176,10 @@ class Atshift_CFS_post_content extends Atshift_CFS_field
         }
 
         return [];
+    }
+
+    public function normalize_content( $value ) {
+        return $this->normalize_editor_input_value( $value );
     }
 
 

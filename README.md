@@ -40,7 +40,7 @@ Formal WordPress.org name: **atshift Fields (Maintenance for Custom Field Suite)
 - WordPress 5.0 or later
 - PHP 7.4 or later
 
-Verified locally with WordPress 7.2 RC, PHP 8.6, and MySQL 8.4. These are verification versions, not strict minimum requirements.
+Verified locally with WordPress 7.2, PHP 8.3 / 8.6, and MySQL 8.4. Ordinary Fields also passed focused checks on WordPress 6.8 without the Abilities API or MCP Adapter. These are verification versions, not strict minimum requirements.
 
 ## Installation
 
@@ -95,7 +95,51 @@ For field-specific examples and context-appropriate escaping, see the [field out
 - [atshift User Profile Fields](https://wordpress.org/plugins/atshift-user-profile-fields/) organizes WordPress user profile fields with a similar field-building experience.
 - [atshift Freeform Login](https://wordpress.org/plugins/atshift-freeform-login/) designs the WordPress login screen and provides a matching login form shortcode for site pages.
 
+## AI Field Editing
+
+Version 3.1.0 adds opt-in AI field operations, including
+nested Loop edits with conflict detection and transactional storage.
+See [MCP Loop operations](docs/MCP-LOOP-WRITES.md)
+for supported field types, connection policy, limitations and tests.
+This includes typed rich-text/media/reference selections and native
+WordPress title/content/category/tag/featured-image inputs **only when configured
+in applicable Fields groups**. WordPress properties outside Fields remain out of
+scope. Settings > Fields: AI connection separates reading, draft saving, file
+uploads, term creation, publication and live updates, all disabled by default.
+Configured Save / Publish controls authorize explicit publication or scheduling;
+published/private/scheduled field updates require a separate permission and
+confirmation. Neither operation changes unconfigured WordPress properties.
+
+### Connecting an AI Client
+
+1. For this optional feature, use WordPress 6.9+ and install/activate the official
+   [MCP Adapter](https://wordpress.org/plugins/mcp-adapter/). Ordinary Fields
+   editing does not require the Adapter.
+2. Under **Settings > Fields: AI connection**, enable only the operations needed
+   and download the site-specific AI guide.
+3. Give the guide to your AI and configure the endpoint using a dedicated
+   WordPress account and application password over HTTPS. Keep credentials in
+   secure client settings, never in a prompt. The default Adapter uses HTTP
+   Basic; OAuth-only chat clients need a compatible bridge or integration.
+4. Select an existing draft/post by ID. The AI reads its Fields schema and values,
+   proposes changes, validates them and saves with conflict detection. Loop rows
+   can be added, edited, deleted and reordered, including nested rows.
+
+Existing media/terms can be searched, or small files and terms created for
+configured fields with separate permission. Uploads are limited to 1 MiB and
+standard safe formats; media URLs are normally public even for draft posts.
+Do not upload confidential documents. External metaboxes and unknown third-party
+field types are read-only. There is no unrestricted WordPress or field-definition
+editor. See the [operation guide](docs/MCP-LOOP-WRITES.md) for limits and workflow.
+
 ## Maintenance Release Notes
+
+### 3.1.0
+
+- Added opt-in MCP editing for configured Fields, including nested Loop rows.
+- Added field-scoped media and reference operations, confirmed publication/scheduling, and separately enabled live updates.
+- Added revision checks to protect against conflicting AI and manual edits.
+- Added connection settings, an AI guide, documentation links, and translated notices.
 
 ### 3.0.8
 

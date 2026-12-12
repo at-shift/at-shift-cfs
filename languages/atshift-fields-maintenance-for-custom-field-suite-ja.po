@@ -55,8 +55,7 @@ msgid "Choose the parent Conditional Group value that displays this field."
 msgstr "このフィールドを表示する親の条件分岐の値を選択します。"
 
 #: ../templates/admin_head.php:50
-msgid ""
-"Tabs and conditional groups cannot be placed inside a Conditional Group."
+msgid "Tabs and conditional groups cannot be placed inside a Conditional Group."
 msgstr "条件分岐の中には、タブと条件分岐グループを配置できません。"
 
 #: ../includes/field.php:16 ../includes/fields/text.php:8
@@ -170,14 +169,8 @@ msgid "Row Label"
 msgstr "行ラベル"
 
 #: ../includes/fields/loop.php:54
-msgid ""
-"Leave blank to use the first child field value as the row heading. Enter a "
-"child field name wrapped in braces, such as {field_name}, to use that field "
-"value instead."
-msgstr ""
-"空欄の場合は、最初の内部フィールドの値を行見出しに使用します。別のフィールド"
-"値を使う場合は、{field_name} のように内部フィールド名を波括弧で囲んで入力して"
-"ください。"
+msgid "Leave blank to use the first child field value as the row heading. Enter a child field name wrapped in braces, such as {field_name}, to use that field value instead."
+msgstr "空欄の場合は、最初の内部フィールドの値を行見出しに使用します。別のフィールド値を使う場合は、{field_name} のように内部フィールド名を波括弧で囲んで入力してください。"
 
 #: ../includes/fields/loop.php:59 ../includes/fields/loop.php:113
 #: ../includes/fields/loop.php:194
@@ -202,9 +195,7 @@ msgstr "この下に項目を追加"
 msgid "Limits"
 msgstr "指値"
 
-msgid ""
-"Minimum sets the fewest terms that can be selected. Maximum sets the most "
-"terms that can be selected."
+msgid "Minimum sets the fewest terms that can be selected. Maximum sets the most terms that can be selected."
 msgstr "最小値は選択できるターム数の下限、最大値は上限です。"
 
 #: ../includes/fields/relationship.php:8
@@ -437,11 +428,8 @@ msgid "Name"
 msgstr "名前"
 
 #: ../templates/field_html.php:42
-msgid ""
-"The field name is passed into get() to retrieve values. Use only lowercase "
-"letters, numbers, and underscores."
-msgstr ""
-"get() メソッドでの引数に使用されるので、半角英数字・アンダースコアのみで記述"
+msgid "The field name is passed into get() to retrieve values. Use only lowercase letters, numbers, and underscores."
+msgstr "get() メソッドでの引数に使用されるので、半角英数字・アンダースコアのみで記述"
 
 #: ../templates/field_html.php:49
 msgid "Field Type"
@@ -496,20 +484,12 @@ msgid "Native Editor Display Settings"
 msgstr "標準編集画面の表示設定"
 
 #: ../templates/meta_box_extras.php:298
-msgid ""
-"These settings hide native WordPress editor sections for matching posts, "
-"regardless of where this field group is displayed."
-msgstr ""
-"このフィールドグループの表示位置に関係なく、該当する投稿のWordPress標準編集セ"
-"クションを非表示にします。"
+msgid "These settings hide native WordPress editor sections for matching posts, regardless of where this field group is displayed."
+msgstr "このフィールドグループの表示位置に関係なく、該当する投稿のWordPress標準編集セクションを非表示にします。"
 
 #: ../templates/meta_box_extras.php:64
-msgid ""
-"Hide the content editor (also hides the Gutenberg / block editor for "
-"matching posts)"
-msgstr ""
-"コンテンツエディタを隠す（該当する投稿では Gutenberg / ブロックエディタも隠し"
-"ます）"
+msgid "Hide the content editor (also hides the Gutenberg / block editor for matching posts)"
+msgstr "コンテンツエディタを隠す（該当する投稿では Gutenberg / ブロックエディタも隠します）"
 
 #: ../templates/meta_box_extras.php:78
 msgid "Hide page attributes"
@@ -520,12 +500,8 @@ msgid "Force the post edit screen layout to 1 column"
 msgstr "投稿編集画面のレイアウトを1列に固定"
 
 #: ../templates/meta_box_extras.php:309
-msgid ""
-"Third-party side meta boxes are not hidden; in the 1-column layout, they "
-"appear below the main editor area."
-msgstr ""
-"サードパーティ製のサイドメタボックスは非表示にならず、1列レイアウトではメイン"
-"エディタエリアの下に表示されます。"
+msgid "Third-party side meta boxes are not hidden; in the 1-column layout, they appear below the main editor area."
+msgstr "サードパーティ製のサイドメタボックスは非表示にならず、1列レイアウトではメインエディタエリアの下に表示されます。"
 
 #: ../templates/meta_box_extras.php:93
 msgid "All roles"
@@ -697,12 +673,8 @@ msgid "Export"
 msgstr "エクスポート"
 
 #: ../templates/page_tools.php:96
-msgid ""
-"Select the field groups you want to export, press the button, then save the "
-"displayed code. You can select multiple items."
-msgstr ""
-"書き出したいフィールドグループを選択してボタンを押して表示されるコードを保存"
-"してください。項目は複数選択もできます。"
+msgid "Select the field groups you want to export, press the button, then save the displayed code. You can select multiple items."
+msgstr "書き出したいフィールドグループを選択してボタンを押して表示されるコードを保存してください。項目は複数選択もできます。"
 
 #: ../templates/page_tools.php:112
 msgid "Export Code"
@@ -713,12 +685,8 @@ msgid "Import"
 msgstr "インポート"
 
 #: ../templates/page_tools.php:122
-msgid ""
-"Paste the exported field group code into the input field below, then press "
-"the button."
-msgstr ""
-"書き出していたフィールドグループのコードを以下の入力欄にペーストしてボタンを"
-"押してください。"
+msgid "Paste the exported field group code into the input field below, then press the button."
+msgstr "書き出していたフィールドグループのコードを以下の入力欄にペーストしてボタンを押してください。"
 
 #: ../templates/page_tools.php:125
 msgid "Import Code"
@@ -780,12 +748,8 @@ msgstr "ラジオボタン"
 msgid "Select2"
 msgstr "Select2"
 
-msgid ""
-"Displays the select field with Select2. This makes long choice lists easier "
-"to search and select on edit screens."
-msgstr ""
-"選択フィールドを Select2 で表示します。選択肢が多い場合に、編集画面で検索や選"
-"択がしやすくなります。"
+msgid "Displays the select field with Select2. This makes long choice lists easier to search and select on edit screens."
+msgstr "選択フィールドを Select2 で表示します。選択肢が多い場合に、編集画面で検索や選択がしやすくなります。"
 
 #: ../includes/fields/select.php:142
 msgid "Render this field with Select2"
@@ -808,11 +772,8 @@ msgid "Limit terms to the following taxonomies"
 msgstr "以下のタクソノミーにタームを限定"
 
 #: ../includes/fields/post_publish.php:59
-msgid ""
-"The post was not saved because validation errors were found. Check the error "
-"list at the top of the field group."
-msgstr ""
-"入力エラーがあるため保存できませんでした。ページ上部のエラー一覧を確認してください。"
+msgid "The post was not saved because validation errors were found. Check the error list at the top of the field group."
+msgstr "入力エラーがあるため保存できませんでした。ページ上部のエラー一覧を確認してください。"
 
 #: ../includes/fields/post_publish.php:60
 msgid "Go to error list"
@@ -823,11 +784,8 @@ msgid "Validation errors have been resolved. You can save the post now."
 msgstr "入力エラーが解消されました。保存できます。"
 
 #: ../includes/form.php:247
-msgid ""
-"One (or more) of your fields had validation errors. More information is "
-"available below."
-msgstr ""
-"1つ以上のフィールドで入力エラーが発生しました。詳細は以下を確認してください。"
+msgid "One (or more) of your fields had validation errors. More information is available below."
+msgstr "1つ以上のフィールドで入力エラーが発生しました。詳細は以下を確認してください。"
 
 #: ../includes/form.php:444
 msgid "Toggle row visibility"
@@ -865,12 +823,8 @@ msgstr "数字"
 msgid "Number Settings"
 msgstr "数字設定"
 
-msgid ""
-"Minimum sets the lowest allowed value. Maximum sets the highest allowed "
-"value. Step sets the allowed interval between values, such as 1, 0.1, or 5."
-msgstr ""
-"最小値は入力できる下限、最大値は上限です。間隔は 1、0.1、5 など、入力できる値"
-"の刻み幅を指定します。"
+msgid "Minimum sets the lowest allowed value. Maximum sets the highest allowed value. Step sets the allowed interval between values, such as 1, 0.1, or 5."
+msgstr "最小値は入力できる下限、最大値は上限です。間隔は 1、0.1、5 など、入力できる値の刻み幅を指定します。"
 
 msgid "Minimum"
 msgstr "最小値"
@@ -984,12 +938,8 @@ msgstr "投稿タイトルを変更する権限がありません。"
 msgid "Allowed User Role Groups"
 msgstr "許可するユーザー権限グループ"
 
-msgid ""
-"Select the roles that can change the native title. Leave blank to allow any "
-"user role that can edit the post."
-msgstr ""
-"投稿タイトルを変更できるユーザー権限グループを選択します。空欄の場合は、この"
-"投稿を編集できるすべてのユーザー権限グループに許可します。"
+msgid "Select the roles that can change the native title. Leave blank to allow any user role that can edit the post."
+msgstr "投稿タイトルを変更できるユーザー権限グループを選択します。空欄の場合は、この投稿を編集できるすべてのユーザー権限グループに許可します。"
 
 msgid "Leave blank to allow any role that can edit this post"
 msgstr "この投稿を編集できるすべてのユーザー権限グループに許可する場合は空欄"
@@ -1033,23 +983,11 @@ msgstr "子を選択したとき親カテゴリーも選択する"
 msgid "CFS placement warning:"
 msgstr "CFS配置の警告:"
 
-msgid ""
-"This field group has no placement rules. It will appear on all editable post "
-"screens, so set a Post Type or another placement rule unless that is "
-"intentional."
-msgstr ""
-"このフィールドグループには配置ルールがありません。編集可能なすべての投稿画面"
-"に表示されるため、意図していない場合は投稿タイプなどの配置ルールを設定してく"
-"ださい。"
+msgid "This field group has no placement rules. It will appear on all editable post screens, so set a Post Type or another placement rule unless that is intentional."
+msgstr "このフィールドグループには配置ルールがありません。編集可能なすべての投稿画面に表示されるため、意図していない場合は投稿タイプなどの配置ルールを設定してください。"
 
-msgid ""
-"Saved, but this field group has no placement rules. It will appear on all "
-"editable post screens, so set a Post Type or another placement rule unless "
-"that is intentional."
-msgstr ""
-"保存しましたが、このフィールドグループには配置ルールがありません。編集可能な"
-"すべての投稿画面に表示されるため、意図していない場合は投稿タイプなどの配置"
-"ルールを設定してください。"
+msgid "Saved, but this field group has no placement rules. It will appear on all editable post screens, so set a Post Type or another placement rule unless that is intentional."
+msgstr "保存しましたが、このフィールドグループには配置ルールがありません。編集可能なすべての投稿画面に表示されるため、意図していない場合は投稿タイプなどの配置ルールを設定してください。"
 
 msgid "No placement rules"
 msgstr "配置ルールなし"
@@ -1087,9 +1025,7 @@ msgstr "2つ以上の条件を作成し、各条件にフィールドを追加�
 msgid "Add fields to each empty condition."
 msgstr "空の条件にフィールドを追加してください。"
 
-msgid ""
-"Tabs, loops, and horizontal groups cannot be placed inside a horizontal "
-"group."
+msgid "Tabs, loops, and horizontal groups cannot be placed inside a horizontal group."
 msgstr "タブ、ループ、横並びグループは、横並びグループの中には配置できません。"
 
 msgid "Code View"
@@ -1098,15 +1034,8 @@ msgstr "コード"
 msgid "Shortcode"
 msgstr "ショートコード"
 
-msgid ""
-"A meta box is a settings or input box added to the WordPress post edit "
-"screen by a third-party plugin. This field is only for repositioning and "
-"moving a third-party meta box into an atshift Fields field group."
-msgstr ""
-"メタボックスとは、WordPress の投稿編集画面にサードパーティ製プラグインによっ"
-"て追加表示される設定・入力用のボックスです。このフィールドはサードパーティに"
-"よるメタボックスを atshift Fields のフィールドグループ内へ再配置・移動させる"
-"ためだけのものです。"
+msgid "A meta box is a settings or input box added to the WordPress post edit screen by a third-party plugin. This field is only for repositioning and moving a third-party meta box into an atshift Fields field group."
+msgstr "メタボックスとは、WordPress の投稿編集画面にサードパーティ製プラグインによって追加表示される設定・入力用のボックスです。このフィールドはサードパーティによるメタボックスを atshift Fields のフィールドグループ内へ再配置・移動させるためだけのものです。"
 
 msgid "Classic Meta Box Placement"
 msgstr "メタボックス配置（Classic）"
@@ -1126,21 +1055,11 @@ msgstr "このメタボックスは別のスロットにすでに配置されて
 msgid "Meta Box ID"
 msgstr "メタボックスID"
 
-msgid ""
-"Detect a classic third-party meta box from the post types selected in "
-"Placement Rules, or enter its HTML source id manually. The original plugin "
-"keeps handling saving."
-msgstr ""
-"配置ルールで選択した投稿タイプからクラシック形式のサードパーティ製メタボック"
-"スを検出するか、HTMLソースの id を直接入力します。保存処理は元のプラグイン側"
-"に任せます。"
+msgid "Detect a classic third-party meta box from the post types selected in Placement Rules, or enter its HTML source id manually. The original plugin keeps handling saving."
+msgstr "配置ルールで選択した投稿タイプからクラシック形式のサードパーティ製メタボックスを検出するか、HTMLソースの id を直接入力します。保存処理は元のプラグイン側に任せます。"
 
-msgid ""
-"Classic meta boxes rendered in the edit screen can be moved. Block Editor-"
-"only panels are not supported."
-msgstr ""
-"編集画面に表示されるクラシックメタボックスを移動できます。ブロックエディター"
-"専用パネルは対象外です。"
+msgid "Classic meta boxes rendered in the edit screen can be moved. Block Editor-only panels are not supported."
+msgstr "編集画面に表示されるクラシックメタボックスを移動できます。ブロックエディター専用パネルは対象外です。"
 
 msgid "Display Width"
 msgstr "表示幅"
@@ -1206,12 +1125,8 @@ msgstr "コピーしました"
 msgid "Language"
 msgstr "言語"
 
-msgid ""
-"This plugin is a maintained and extended version of Custom Field Suite that "
-"adds more effective and flexible input fields to WordPress edit screens."
-msgstr ""
-"このプラグインは、より効果的で柔軟な入力フィールドをWordPressの編集画面に追加"
-"できる Custom Field Suite のメンテナンス&拡張版です。"
+msgid "This plugin is a maintained and extended version of Custom Field Suite that adds more effective and flexible input fields to WordPress edit screens."
+msgstr "このプラグインは、より効果的で柔軟な入力フィールドをWordPressの編集画面に追加できる Custom Field Suite のメンテナンス&拡張版です。"
 
 msgid "Accordion Group"
 msgstr "アコーディオン (開閉グループ)"
@@ -1257,12 +1172,8 @@ msgstr "初期状態"
 msgid "Open by default"
 msgstr "デフォルトで開く"
 
-msgid ""
-"Tabs, loops, accordions, conditional groups, and horizontal groups cannot be "
-"placed inside a horizontal group."
-msgstr ""
-"タブ、ループ、アコーディオン、条件分岐、横並びグループは、横並びグループの中"
-"には配置できません。"
+msgid "Tabs, loops, accordions, conditional groups, and horizontal groups cannot be placed inside a horizontal group."
+msgstr "タブ、ループ、アコーディオン、条件分岐、横並びグループは、横並びグループの中には配置できません。"
 
 msgid "Tabs cannot be placed inside an accordion."
 msgstr "タブは、アコーディオンの中には配置できません。"
@@ -1336,11 +1247,8 @@ msgstr "条件分岐"
 msgid "This field name is duplicated. Use a unique field name."
 msgstr "このフィールド名は重複しています。一意のフィールド名にしてください。"
 
-msgid ""
-"Duplicate field names found: %s. Field names must be unique before saving."
-msgstr ""
-"重複しているフィールド名があります: %s。保存前にフィールド名を一意にしてくだ"
-"さい。"
+msgid "Duplicate field names found: %s. Field names must be unique before saving."
+msgstr "重複しているフィールド名があります: %s。保存前にフィールド名を一意にしてください。"
 
 msgid "Enter a tab label."
 msgstr "タブラベルを入力してください。"
@@ -1370,12 +1278,8 @@ msgstr "標準カテゴリー"
 msgid "Category Source"
 msgstr "カテゴリーの参照元"
 
-msgid ""
-"Choose the standard category or a registered Shared Taxonomy to show and "
-"save with this field."
-msgstr ""
-"標準カテゴリーまたは登録済みのグローバルカテゴリー（Shared Taxonomy）を選択"
-"し、このフィールドで表示・保存します。"
+msgid "Choose the standard category or a registered Shared Taxonomy to show and save with this field."
+msgstr "標準カテゴリーまたは登録済みのグローバルカテゴリー（Shared Taxonomy）を選択し、このフィールドで表示・保存します。"
 
 msgid "Photo Gallery"
 msgstr "写真ギャラリー"
@@ -1404,14 +1308,8 @@ msgstr "ギャラリーHTML"
 msgid "Gallery Display"
 msgstr "ギャラリー表示"
 
-msgid ""
-"Used when the return value is Gallery HTML. Columns sets the number of "
-"columns in the generated gallery HTML. Image file links include modal-"
-"friendly data attributes."
-msgstr ""
-"戻り値がギャラリーHTMLの場合に使用します。カラム数は生成されるギャラリーHTML"
-"の列数です。画像ファイルへのリンクにはモーダルで使いやすいデータ属性が含まれ"
-"ます。"
+msgid "Used when the return value is Gallery HTML. Columns sets the number of columns in the generated gallery HTML. Image file links include modal-friendly data attributes."
+msgstr "戻り値がギャラリーHTMLの場合に使用します。カラム数は生成されるギャラリーHTMLの列数です。画像ファイルへのリンクにはモーダルで使いやすいデータ属性が含まれます。"
 
 msgid "CSS class"
 msgstr "CSSクラス"
@@ -1431,13 +1329,8 @@ msgstr "ギャラリー画像を選択"
 msgid "After input"
 msgstr "入力欄の後に表示"
 
-msgid ""
-"Shown after the input on edit screens. Use this for short units or "
-"separators such as kg, %, or ~. This text is not included in saved values or "
-"front-end output."
-msgstr ""
-"編集画面の入力欄の後ろに表示する補助テキストです。kg、%、~ などの単位や区切り"
-"記号に使えます。保存値やフロント出力には含まれません。"
+msgid "Shown after the input on edit screens. Use this for short units or separators such as kg, %, or ~. This text is not included in saved values or front-end output."
+msgstr "編集画面の入力欄の後ろに表示する補助テキストです。kg、%、~ などの単位や区切り記号に使えます。保存値やフロント出力には含まれません。"
 
 #: ../includes/fields/gallery.php:88
 msgid "Image Size"
@@ -1464,27 +1357,19 @@ msgid "Full Size"
 msgstr "フルサイズ"
 
 #: ../includes/fields/gallery.php:142
-msgid ""
-"Minimum sets the fewest images that can be selected. Maximum sets the most "
-"images that can be selected."
+msgid "Minimum sets the fewest images that can be selected. Maximum sets the most images that can be selected."
 msgstr "最小値は選択できる画像数の下限、最大値は上限です。"
 
 #: ../includes/fields/loop.php:93
-msgid ""
-"Minimum sets the fewest rows that can be added. Maximum sets the most rows "
-"that can be added."
+msgid "Minimum sets the fewest rows that can be added. Maximum sets the most rows that can be added."
 msgstr "最小値は追加できる行数の下限、最大値は上限です。"
 
 #: ../includes/fields/relationship.php:125
-msgid ""
-"Minimum sets the fewest related items that can be selected. Maximum sets the "
-"most related items that can be selected."
+msgid "Minimum sets the fewest related items that can be selected. Maximum sets the most related items that can be selected."
 msgstr "最小値は選択できる関連項目数の下限、最大値は上限です。"
 
 #: ../includes/fields/user.php:74
-msgid ""
-"Minimum sets the fewest users that can be selected. Maximum sets the most "
-"users that can be selected."
+msgid "Minimum sets the fewest users that can be selected. Maximum sets the most users that can be selected."
 msgstr "最小値は選択できるユーザー数の下限、最大値は上限です。"
 
 #: ../includes/fields/true_false.php:37
@@ -1588,9 +1473,7 @@ msgid "Save / Publish Settings"
 msgstr "保存・公開設定"
 
 #: includes/fields/post_publish.php
-msgid ""
-"Choose which native WordPress save and publish controls are shown in this "
-"field."
+msgid "Choose which native WordPress save and publish controls are shown in this field."
 msgstr "このフィールドに表示するWordPress標準の保存・公開操作を選択します。"
 
 #: includes/fields/post_publish.php
@@ -1638,12 +1521,8 @@ msgid "Allowed Trash Roles"
 msgstr "ごみ箱に移動できる権限グループ"
 
 #: includes/fields/post_publish.php
-msgid ""
-"Select the roles that can move posts to trash from this field. Leave blank "
-"to allow any user role that can delete the post."
-msgstr ""
-"このフィールドから投稿をごみ箱に移動できるロールを選択します。空欄の場合は、"
-"投稿を削除できるすべてのロールに許可します。"
+msgid "Select the roles that can move posts to trash from this field. Leave blank to allow any user role that can delete the post."
+msgstr "このフィールドから投稿をごみ箱に移動できるロールを選択します。空欄の場合は、投稿を削除できるすべてのロールに許可します。"
 
 #: includes/fields/post_publish.php
 msgid "Leave blank to allow any role that can delete this post"
@@ -1678,12 +1557,8 @@ msgid "Content Editor"
 msgstr "本文エディタ"
 
 #: includes/fields/post_content.php
-msgid ""
-"Choose how editors edit the native WordPress content. This field saves to "
-"post_content and does not use the Gutenberg / block editor."
-msgstr ""
-"WordPress 標準の本文を編集する方法を選択します。このフィールドは "
-"post_content に保存され、Gutenberg / ブロックエディタは使用しません。"
+msgid "Choose how editors edit the native WordPress content. This field saves to post_content and does not use the Gutenberg / block editor."
+msgstr "WordPress 標準の本文を編集する方法を選択します。このフィールドは post_content に保存され、Gutenberg / ブロックエディタは使用しません。"
 
 #: includes/fields/post_content.php
 msgid "Visual editor"
@@ -1746,16 +1621,8 @@ msgid "Change to Publish or Schedule"
 msgstr "公開または予約投稿に変更"
 
 #: templates/admin_head.php
-msgid ""
-"The number of input fields is large, and some field group settings may not "
-"be saved. PHP max_input_vars is commonly 1000 by default. Reduce the number "
-"of fields or increase max_input_vars in php.ini, .user.ini, .htaccess, or "
-"your server settings."
-msgstr ""
-"入力フィールド数が多いため、フィールドグループ設定の一部を保存できない可能性"
-"があります。PHP の max_input_vars は、多くの環境で初期値が 1000 です。フィー"
-"ルド数を減らすか、php.ini / .user.ini / .htaccess / サーバー設定で "
-"max_input_vars を増やしてください。"
+msgid "The number of input fields is large, and some field group settings may not be saved. PHP max_input_vars is commonly 1000 by default. Reduce the number of fields or increase max_input_vars in php.ini, .user.ini, .htaccess, or your server settings."
+msgstr "入力フィールド数が多いため、フィールドグループ設定の一部を保存できない可能性があります。PHP の max_input_vars は、多くの環境で初期値が 1000 です。フィールド数を減らすか、php.ini / .user.ini / .htaccess / サーバー設定で max_input_vars を増やしてください。"
 
 #: templates/admin_head.php
 #, php-format
@@ -1767,19 +1634,8 @@ msgid "Hide revisions"
 msgstr "リビジョンを隠す"
 
 #: includes/init.php
-msgid ""
-"The field group form exceeded the server input limit, so field settings were "
-"not saved to avoid data loss. PHP max_input_vars is commonly 1000 by "
-"default. Placement Rules and Extras were saved only if they reached the "
-"server. Reduce the number of fields or increase max_input_vars in "
-"php.ini, .user.ini, .htaccess, or your server settings."
-msgstr ""
-"フィールドグループのフォームがサーバーの入力数制限を超えたため、データ破損を"
-"避けるためにフィールド設定は保存しませんでした。PHP の max_input_vars は、多"
-"くの環境で初期値が 1000 です。配置ルールとエクストラは、サーバーに届いた場合"
-"のみ保存されています。フィールド数を減らすか、"
-"php.ini / .user.ini / .htaccess / サーバー設定で max_input_vars を増やしてく"
-"ださい。"
+msgid "The field group form exceeded the server input limit, so field settings were not saved to avoid data loss. PHP max_input_vars is commonly 1000 by default. Placement Rules and Extras were saved only if they reached the server. Reduce the number of fields or increase max_input_vars in php.ini, .user.ini, .htaccess, or your server settings."
+msgstr "フィールドグループのフォームがサーバーの入力数制限を超えたため、データ破損を避けるためにフィールド設定は保存しませんでした。PHP の max_input_vars は、多くの環境で初期値が 1000 です。配置ルールとエクストラは、サーバーに届いた場合のみ保存されています。フィールド数を減らすか、php.ini / .user.ini / .htaccess / サーバー設定で max_input_vars を増やしてください。"
 
 #: includes/init.php
 msgid "CFS save warning:"
@@ -1814,8 +1670,7 @@ msgid "Show + Add category"
 msgstr "「+ カテゴリーを追加」を表示"
 
 #: includes/fields/wp_category.php
-msgid ""
-"Users must also have permission to create terms for the selected taxonomy."
+msgid "Users must also have permission to create terms for the selected taxonomy."
 msgstr "ユーザーには、選択した taxonomy のタームを作成する権限も必要です。"
 
 #: includes/fields/wp_category.php
@@ -1823,12 +1678,8 @@ msgid "Allowed Add Roles"
 msgstr "カテゴリー追加を許可する権限グループ"
 
 #: includes/fields/wp_category.php
-msgid ""
-"Select the roles that can add categories from this field. Leave blank to "
-"allow any role that can create terms for this taxonomy."
-msgstr ""
-"このフィールドからカテゴリーを追加できるロールを選択します。空欄の場合は、こ"
-"の taxonomy のタームを作成できるすべてのロールに許可します。"
+msgid "Select the roles that can add categories from this field. Leave blank to allow any role that can create terms for this taxonomy."
+msgstr "このフィールドからカテゴリーを追加できるロールを選択します。空欄の場合は、この taxonomy のタームを作成できるすべてのロールに許可します。"
 
 #: includes/fields/wp_category.php
 msgid "Leave blank to allow any role that can create categories"
@@ -1926,9 +1777,8 @@ msgstr "翻訳"
 msgid "Output Reference"
 msgstr "出力リファレンス"
 
-#~ msgid "Uncategorized"
-#~ msgstr "未分類"
-
+#  msgid "Uncategorized"
+#  msgstr "未分類"
 #: ../includes/fields/loop.php
 msgid "Move row up"
 msgstr "行を上へ移動"
@@ -1936,3 +1786,66 @@ msgstr "行を上へ移動"
 #: ../includes/fields/loop.php
 msgid "Move row down"
 msgstr "行を下へ移動"
+
+msgid "Field structure and revision-checked field operations."
+msgstr "フィールドの構造と、変更競合を確認するフィールド操作。"
+
+msgid "AI connection"
+msgstr "AI 接続"
+
+msgid "You do not have permission to change these settings."
+msgstr "これらの設定を変更する権限がありません。"
+
+msgid "Fields could not be saved. Another edit may have changed them. Keep a copy of your changes and reload before saving."
+msgstr "フィールドを保存できませんでした。別の編集で変更された可能性があります。編集内容の控えを取り、再読み込みしてから保存してください。"
+
+msgid "Fields are being saved in another request. Please retry."
+msgstr "別のリクエストでフィールドを保存しています。もう一度お試しください。"
+
+msgid "Fields changed since they were loaded. Reload before saving."
+msgstr "読み込み後にフィールドが変更されました。再読み込みしてから保存してください。"
+
+msgid "Use WordPress 6.9 or later and activate the official MCP Adapter before connecting your AI. All access is off by default and respects the connected account and applicable Fields groups."
+msgstr "AI に接続する前に、WordPress 6.9 以降を使用し、公式の MCP Adapter を有効化してください。初期状態ではすべてのアクセスが無効です。接続したアカウントの権限と、適用される Fields のフィールドグループに従って操作できます。"
+
+msgid "The Abilities API or MCP Adapter is unavailable. Ordinary Fields editing is unaffected."
+msgstr "Abilities API または MCP Adapter を利用できません。通常の Fields の編集には影響しません。"
+
+msgid "Enable field reading and validation"
+msgstr "フィールドの読み取りと検証を有効化"
+
+msgid "Allow saving draft fields and Loop rows"
+msgstr "下書きのフィールドとループ行の保存を許可"
+
+msgid "Allow file uploads for configured media fields"
+msgstr "設定済みメディアフィールドへのファイル追加を許可"
+
+msgid "Allow term creation for configured taxonomy fields"
+msgstr "設定済みタクソノミーフィールドへのターム作成を許可"
+
+msgid "Allow explicit publication through a configured Save / Publish field"
+msgstr "設定済みの保存・公開フィールドを使った明示的な公開を許可"
+
+msgid "Allow confirmed updates to published, private and scheduled articles"
+msgstr "確認済みの変更を公開済み・非公開・予約済みの記事に反映することを許可"
+
+msgid "Connect your AI"
+msgstr "AI を接続"
+
+msgid "Use HTTPS and a dedicated WordPress account with only the permissions needed. Create an application password in that account profile and enter it only in the AI client connection settings, never in a chat. The default Adapter uses HTTP Basic authentication, not a Bearer key or OAuth."
+msgstr "HTTPS と、必要な権限だけを持つ専用の WordPress アカウントを使用してください。そのアカウントのプロフィールでアプリケーションパスワードを作成し、AI クライアントの接続設定にだけ入力してください。チャットには貼り付けないでください。標準の Adapter は Bearer キーや OAuth ではなく、HTTP Basic 認証を使用します。"
+
+msgid "Profile and application passwords"
+msgstr "プロフィールとアプリケーションパスワード"
+
+msgid "Download AI guide"
+msgstr "AI 用手順書をダウンロード"
+
+msgid "Field group setup guide"
+msgstr "フィールドグループ設定ガイド"
+
+msgid "Field value output reference"
+msgstr "フィールド値の出力リファレンス"
+
+msgid "AI connection and input guide"
+msgstr "AI接続・入力ガイド"

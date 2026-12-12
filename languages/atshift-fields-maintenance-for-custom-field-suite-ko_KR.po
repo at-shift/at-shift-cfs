@@ -54,8 +54,7 @@ msgid "Choose the parent Conditional Group value that displays this field."
 msgstr "이 필드를 표시하는 상위 조건부 그룹 값을 선택합니다."
 
 #: ../templates/admin_head.php:50
-msgid ""
-"Tabs and conditional groups cannot be placed inside a Conditional Group."
+msgid "Tabs and conditional groups cannot be placed inside a Conditional Group."
 msgstr "탭과 조건 그룹은 조건 그룹 내에 배치할 수 없습니다."
 
 #: ../includes/field.php:16 ../includes/fields/text.php:8
@@ -187,12 +186,8 @@ msgstr "행 추가"
 msgid "Limits"
 msgstr "제한"
 
-msgid ""
-"Minimum sets the fewest terms that can be selected. Maximum sets the most "
-"terms that can be selected."
-msgstr ""
-"최소는 선택할 수 있는 최소 항을 설정합니다. 최대는 선택할 수 있는 가장 많은 "
-"용어를 설정합니다."
+msgid "Minimum sets the fewest terms that can be selected. Maximum sets the most terms that can be selected."
+msgstr "최소는 선택할 수 있는 최소 항을 설정합니다. 최대는 선택할 수 있는 가장 많은 용어를 설정합니다."
 
 #: ../includes/fields/relationship.php:8
 msgid "Relationship"
@@ -424,12 +419,8 @@ msgid "Name"
 msgstr "이름"
 
 #: ../templates/field_html.php:42
-msgid ""
-"The field name is passed into get() to retrieve values. Use only lowercase "
-"letters, numbers, and underscores."
-msgstr ""
-"필드 이름은 값을 검색하기 위해 get()에 전달됩니다. 소문자, 숫자, 밑줄만 사용"
-"하세요."
+msgid "The field name is passed into get() to retrieve values. Use only lowercase letters, numbers, and underscores."
+msgstr "필드 이름은 값을 검색하기 위해 get()에 전달됩니다. 소문자, 숫자, 밑줄만 사용하세요."
 
 #: ../templates/field_html.php:49
 msgid "Field Type"
@@ -484,20 +475,12 @@ msgid "Native Editor Display Settings"
 msgstr "네이티브 편집기 표시 설정"
 
 #: ../templates/meta_box_extras.php:298
-msgid ""
-"These settings hide native WordPress editor sections for matching posts, "
-"regardless of where this field group is displayed."
-msgstr ""
-"이러한 설정은 이 필드 그룹이 표시되는 위치에 관계없이 일치하는 게시물에 대한 "
-"기본 __CFS_PH_3__ 편집기 섹션을 숨깁니다."
+msgid "These settings hide native WordPress editor sections for matching posts, regardless of where this field group is displayed."
+msgstr "이러한 설정은 이 필드 그룹이 표시되는 위치에 관계없이 일치하는 게시물에 대한 기본 __CFS_PH_3__ 편집기 섹션을 숨깁니다."
 
 #: ../templates/meta_box_extras.php:64
-msgid ""
-"Hide the content editor (also hides the Gutenberg / block editor for "
-"matching posts)"
-msgstr ""
-"콘텐츠 편집기 숨기기(일치하는 게시물에 대한 __CFS_PH_4__ / 블록 편집기도 숨"
-"김)"
+msgid "Hide the content editor (also hides the Gutenberg / block editor for matching posts)"
+msgstr "콘텐츠 편집기 숨기기(일치하는 게시물에 대한 __CFS_PH_4__ / 블록 편집기도 숨김)"
 
 #: ../templates/meta_box_extras.php:78
 msgid "Hide page attributes"
@@ -508,12 +491,8 @@ msgid "Force the post edit screen layout to 1 column"
 msgstr "게시물 편집 화면 레이아웃을 1열로 강제 적용"
 
 #: ../templates/meta_box_extras.php:309
-msgid ""
-"Third-party side meta boxes are not hidden; in the 1-column layout, they "
-"appear below the main editor area."
-msgstr ""
-"타사 측면 메타 상자는 숨겨지지 않습니다. 1열 레이아웃에서는 기본 편집 영역 아"
-"래에 표시됩니다."
+msgid "Third-party side meta boxes are not hidden; in the 1-column layout, they appear below the main editor area."
+msgstr "타사 측면 메타 상자는 숨겨지지 않습니다. 1열 레이아웃에서는 기본 편집 영역 아래에 표시됩니다."
 
 #: ../templates/meta_box_extras.php:93
 msgid "All roles"
@@ -681,12 +660,8 @@ msgid "Export"
 msgstr "내보내다"
 
 #: ../templates/page_tools.php:96
-msgid ""
-"Select the field groups you want to export, press the button, then save the "
-"displayed code. You can select multiple items."
-msgstr ""
-"내보내려는 필드 그룹을 선택하고 버튼을 누른 다음 표시된 코드를 저장하십시오. "
-"여러 항목을 선택할 수 있습니다."
+msgid "Select the field groups you want to export, press the button, then save the displayed code. You can select multiple items."
+msgstr "내보내려는 필드 그룹을 선택하고 버튼을 누른 다음 표시된 코드를 저장하십시오. 여러 항목을 선택할 수 있습니다."
 
 #: ../templates/page_tools.php:112
 msgid "Export Code"
@@ -697,9 +672,7 @@ msgid "Import"
 msgstr "수입"
 
 #: ../templates/page_tools.php:122
-msgid ""
-"Paste the exported field group code into the input field below, then press "
-"the button."
+msgid "Paste the exported field group code into the input field below, then press the button."
 msgstr "내보낸 필드 그룹 코드를 아래 입력 필드에 붙여넣은 후 버튼을 누르세요."
 
 #: ../templates/page_tools.php:125
@@ -762,12 +735,8 @@ msgstr "라디오 버튼"
 msgid "Select2"
 msgstr "Select2"
 
-msgid ""
-"Displays the select field with Select2. This makes long choice lists easier "
-"to search and select on edit screens."
-msgstr ""
-"__CFS_PH_5__를 사용하여 선택 필드를 표시합니다. 이렇게 하면 긴 선택 목록을 편"
-"집 화면에서 더 쉽게 검색하고 선택할 수 있습니다."
+msgid "Displays the select field with Select2. This makes long choice lists easier to search and select on edit screens."
+msgstr "__CFS_PH_5__를 사용하여 선택 필드를 표시합니다. 이렇게 하면 긴 선택 목록을 편집 화면에서 더 쉽게 검색하고 선택할 수 있습니다."
 
 #: ../includes/fields/select.php:142
 msgid "Render this field with Select2"
@@ -790,12 +759,8 @@ msgid "Limit terms to the following taxonomies"
 msgstr "용어를 다음 분류로 제한합니다."
 
 #: ../includes/form.php:247
-msgid ""
-"One (or more) of your fields had validation errors. More information is "
-"available below."
-msgstr ""
-"하나 이상의 필드에 유효성 검사 오류가 있습니다. 자세한 내용은 아래에서 확인"
-"할 수 있습니다."
+msgid "One (or more) of your fields had validation errors. More information is available below."
+msgstr "하나 이상의 필드에 유효성 검사 오류가 있습니다. 자세한 내용은 아래에서 확인할 수 있습니다."
 
 #: ../includes/form.php:444
 msgid "Toggle row visibility"
@@ -829,12 +794,8 @@ msgstr "숫자"
 msgid "Number Settings"
 msgstr "번호 설정"
 
-msgid ""
-"Minimum sets the lowest allowed value. Maximum sets the highest allowed "
-"value. Step sets the allowed interval between values, such as 1, 0.1, or 5."
-msgstr ""
-"최소값은 허용되는 가장 낮은 값을 설정합니다. 최대값은 허용되는 가장 높은 값"
-"을 설정합니다. 단계는 1, 0.1 또는 5와 같은 값 사이의 허용 간격을 설정합니다."
+msgid "Minimum sets the lowest allowed value. Maximum sets the highest allowed value. Step sets the allowed interval between values, such as 1, 0.1, or 5."
+msgstr "최소값은 허용되는 가장 낮은 값을 설정합니다. 최대값은 허용되는 가장 높은 값을 설정합니다. 단계는 1, 0.1 또는 5와 같은 값 사이의 허용 간격을 설정합니다."
 
 msgid "Minimum"
 msgstr "최저한의"
@@ -940,12 +901,8 @@ msgstr "기본 제목을 변경할 권한이 없습니다."
 msgid "Allowed User Role Groups"
 msgstr "허용된 사용자 역할 그룹"
 
-msgid ""
-"Select the roles that can change the native title. Leave blank to allow any "
-"user role that can edit the post."
-msgstr ""
-"기본 제목을 변경할 수 있는 역할을 선택하세요. 게시물을 편집할 수 있는 모든 사"
-"용자 역할을 허용하려면 비워 두세요."
+msgid "Select the roles that can change the native title. Leave blank to allow any user role that can edit the post."
+msgstr "기본 제목을 변경할 수 있는 역할을 선택하세요. 게시물을 편집할 수 있는 모든 사용자 역할을 허용하려면 비워 두세요."
 
 msgid "Leave blank to allow any role that can edit this post"
 msgstr "이 게시물을 편집할 수 있는 모든 역할을 허용하려면 비워 두세요."
@@ -989,22 +946,11 @@ msgstr "하위 항목을 선택하면 상위 카테고리도 선택됩니다."
 msgid "CFS placement warning:"
 msgstr "CFS 배치 경고:"
 
-msgid ""
-"This field group has no placement rules. It will appear on all editable post "
-"screens, so set a Post Type or another placement rule unless that is "
-"intentional."
-msgstr ""
-"이 필드 그룹에는 배치 규칙이 없습니다. 편집 가능한 모든 게시물 화면에 표시되"
-"므로 의도한 것이 아닌 한 게시물 유형이나 다른 배치 규칙을 설정하세요."
+msgid "This field group has no placement rules. It will appear on all editable post screens, so set a Post Type or another placement rule unless that is intentional."
+msgstr "이 필드 그룹에는 배치 규칙이 없습니다. 편집 가능한 모든 게시물 화면에 표시되므로 의도한 것이 아닌 한 게시물 유형이나 다른 배치 규칙을 설정하세요."
 
-msgid ""
-"Saved, but this field group has no placement rules. It will appear on all "
-"editable post screens, so set a Post Type or another placement rule unless "
-"that is intentional."
-msgstr ""
-"저장되었지만 이 필드 그룹에는 배치 규칙이 없습니다. 편집 가능한 모든 게시물 "
-"화면에 표시되므로 의도한 것이 아닌 한 게시물 유형이나 다른 배치 규칙을 설정하"
-"세요."
+msgid "Saved, but this field group has no placement rules. It will appear on all editable post screens, so set a Post Type or another placement rule unless that is intentional."
+msgstr "저장되었지만 이 필드 그룹에는 배치 규칙이 없습니다. 편집 가능한 모든 게시물 화면에 표시되므로 의도한 것이 아닌 한 게시물 유형이나 다른 배치 규칙을 설정하세요."
 
 msgid "No placement rules"
 msgstr "배치 규칙 없음"
@@ -1042,9 +988,7 @@ msgstr "두 개 이상의 조건을 만든 다음 각 조건에 필드를 추가
 msgid "Add fields to each empty condition."
 msgstr "비어 있는 각 조건에 필드를 추가합니다."
 
-msgid ""
-"Tabs, loops, and horizontal groups cannot be placed inside a horizontal "
-"group."
+msgid "Tabs, loops, and horizontal groups cannot be placed inside a horizontal group."
 msgstr "탭, 루프 및 수평 그룹은 수평 그룹 내에 배치될 수 없습니다."
 
 msgid "Code View"
@@ -1053,14 +997,8 @@ msgstr "코드 보기"
 msgid "Shortcode"
 msgstr "쇼트코드"
 
-msgid ""
-"A meta box is a settings or input box added to the WordPress post edit "
-"screen by a third-party plugin. This field is only for repositioning and "
-"moving a third-party meta box into an atshift Fields field group."
-msgstr ""
-"메타 상자는 타사 플러그인에 의해 __CFS_PH_3__ 게시물 편집 화면에 추가된 설정 "
-"또는 입력 상자입니다. 이 필드는 타사 메타 상자를 __CFS_PH_1__ 필드 그룹으로 "
-"재배치하고 이동하는 데만 사용됩니다."
+msgid "A meta box is a settings or input box added to the WordPress post edit screen by a third-party plugin. This field is only for repositioning and moving a third-party meta box into an atshift Fields field group."
+msgstr "메타 상자는 타사 플러그인에 의해 __CFS_PH_3__ 게시물 편집 화면에 추가된 설정 또는 입력 상자입니다. 이 필드는 타사 메타 상자를 __CFS_PH_1__ 필드 그룹으로 재배치하고 이동하는 데만 사용됩니다."
 
 msgid "Classic Meta Box Placement"
 msgstr "메타 박스 배치 (Classic)"
@@ -1080,20 +1018,11 @@ msgstr "이 메타박스는 이미 다른 슬롯에 배치되어 있습니다."
 msgid "Meta Box ID"
 msgstr "메타 박스 ID"
 
-msgid ""
-"Detect a classic third-party meta box from the post types selected in "
-"Placement Rules, or enter its HTML source id manually. The original plugin "
-"keeps handling saving."
-msgstr ""
-"배치 규칙에서 선택한 게시물 유형에서 기존의 타사 메타 상자를 감지하거나 해당 "
-"HTML 소스 ID를 수동으로 입력하세요. 원래 플러그인은 계속 저장을 처리합니다."
+msgid "Detect a classic third-party meta box from the post types selected in Placement Rules, or enter its HTML source id manually. The original plugin keeps handling saving."
+msgstr "배치 규칙에서 선택한 게시물 유형에서 기존의 타사 메타 상자를 감지하거나 해당 HTML 소스 ID를 수동으로 입력하세요. 원래 플러그인은 계속 저장을 처리합니다."
 
-msgid ""
-"Classic meta boxes rendered in the edit screen can be moved. Block Editor-"
-"only panels are not supported."
-msgstr ""
-"편집 화면에 렌더링된 클래식 메타박스는 이동이 가능합니다. 블록 편집기 전용 패"
-"널은 지원되지 않습니다."
+msgid "Classic meta boxes rendered in the edit screen can be moved. Block Editor-only panels are not supported."
+msgstr "편집 화면에 렌더링된 클래식 메타박스는 이동이 가능합니다. 블록 편집기 전용 패널은 지원되지 않습니다."
 
 msgid "Display Width"
 msgstr "디스플레이 너비"
@@ -1159,12 +1088,8 @@ msgstr "복사됨"
 msgid "Language"
 msgstr ""
 
-msgid ""
-"This plugin is a maintained and extended version of Custom Field Suite that "
-"adds more effective and flexible input fields to WordPress edit screens."
-msgstr ""
-"이 플러그인은 WordPress 편집 화면에 더 효과적이고 유연한 입력 필드를 추가할 "
-"수 있는 Custom Field Suite의 유지 관리 및 확장 버전입니다."
+msgid "This plugin is a maintained and extended version of Custom Field Suite that adds more effective and flexible input fields to WordPress edit screens."
+msgstr "이 플러그인은 WordPress 편집 화면에 더 효과적이고 유연한 입력 필드를 추가할 수 있는 Custom Field Suite의 유지 관리 및 확장 버전입니다."
 
 msgid "Accordion Group"
 msgstr "아코디언 그룹"
@@ -1210,12 +1135,8 @@ msgstr "초기 상태"
 msgid "Open by default"
 msgstr "기본적으로 열기"
 
-msgid ""
-"Tabs, loops, accordions, conditional groups, and horizontal groups cannot be "
-"placed inside a horizontal group."
-msgstr ""
-"탭, 루프, 아코디언, 조건 그룹 및 수평 그룹은 수평 그룹 내에 배치될 수 없습니"
-"다."
+msgid "Tabs, loops, accordions, conditional groups, and horizontal groups cannot be placed inside a horizontal group."
+msgstr "탭, 루프, 아코디언, 조건 그룹 및 수평 그룹은 수평 그룹 내에 배치될 수 없습니다."
 
 msgid "Tabs cannot be placed inside an accordion."
 msgstr "탭은 아코디언 내부에 배치할 수 없습니다."
@@ -1289,10 +1210,8 @@ msgstr "상태"
 msgid "This field name is duplicated. Use a unique field name."
 msgstr "이 필드 이름은 중복됩니다. 고유한 필드 이름을 사용하십시오."
 
-msgid ""
-"Duplicate field names found: %s. Field names must be unique before saving."
-msgstr ""
-"중복된 필드 이름이 있습니다: %s. 저장하기 전에 필드 이름은 고유해야 합니다."
+msgid "Duplicate field names found: %s. Field names must be unique before saving."
+msgstr "중복된 필드 이름이 있습니다: %s. 저장하기 전에 필드 이름은 고유해야 합니다."
 
 msgid "Move here"
 msgstr "여기로 이동"
@@ -1316,12 +1235,8 @@ msgstr "표준 카테고리"
 msgid "Category Source"
 msgstr "카테고리 소스"
 
-msgid ""
-"Choose the standard category or a registered Shared Taxonomy to show and "
-"save with this field."
-msgstr ""
-"이 필드와 함께 표시하고 저장하려면 표준 범주 또는 등록된 공유 분류를 선택하세"
-"요."
+msgid "Choose the standard category or a registered Shared Taxonomy to show and save with this field."
+msgstr "이 필드와 함께 표시하고 저장하려면 표준 범주 또는 등록된 공유 분류를 선택하세요."
 
 msgid "Photo Gallery"
 msgstr "포토갤러리"
@@ -1350,13 +1265,8 @@ msgstr "갤러리 HTML"
 msgid "Gallery Display"
 msgstr "갤러리 디스플레이"
 
-msgid ""
-"Used when the return value is Gallery HTML. Columns sets the number of "
-"columns in the generated gallery HTML. Image file links include modal-"
-"friendly data attributes."
-msgstr ""
-"반환 값이 갤러리 HTML일 때 사용됩니다. 열은 생성된 갤러리 HTML의 열 수를 설정"
-"합니다. 이미지 파일 링크에는 모달 친화적인 데이터 속성이 포함되어 있습니다."
+msgid "Used when the return value is Gallery HTML. Columns sets the number of columns in the generated gallery HTML. Image file links include modal-friendly data attributes."
+msgstr "반환 값이 갤러리 HTML일 때 사용됩니다. 열은 생성된 갤러리 HTML의 열 수를 설정합니다. 이미지 파일 링크에는 모달 친화적인 데이터 속성이 포함되어 있습니다."
 
 msgid "CSS class"
 msgstr "CSS class"
@@ -1376,13 +1286,8 @@ msgstr "갤러리 이미지 선택"
 msgid "After input"
 msgstr "입력 후"
 
-msgid ""
-"Shown after the input on edit screens. Use this for short units or "
-"separators such as kg, %, or ~. This text is not included in saved values or "
-"front-end output."
-msgstr ""
-"편집 화면에서 입력 후 표시됩니다. kg, %, ~와 같은 짧은 단위나 구분 기호에 사"
-"용하세요. 이 텍스트는 저장된 값이나 프런트엔드 출력에 포함되지 않습니다."
+msgid "Shown after the input on edit screens. Use this for short units or separators such as kg, %, or ~. This text is not included in saved values or front-end output."
+msgstr "편집 화면에서 입력 후 표시됩니다. kg, %, ~와 같은 짧은 단위나 구분 기호에 사용하세요. 이 텍스트는 저장된 값이나 프런트엔드 출력에 포함되지 않습니다."
 
 #: ../includes/fields/gallery.php:88
 msgid "Image Size"
@@ -1409,36 +1314,20 @@ msgid "Full Size"
 msgstr "전체 크기"
 
 #: ../includes/fields/gallery.php:142
-msgid ""
-"Minimum sets the fewest images that can be selected. Maximum sets the most "
-"images that can be selected."
-msgstr ""
-"최소는 선택할 수 있는 최소 이미지를 설정합니다. 최대는 선택할 수 있는 최대 이"
-"미지를 설정합니다."
+msgid "Minimum sets the fewest images that can be selected. Maximum sets the most images that can be selected."
+msgstr "최소는 선택할 수 있는 최소 이미지를 설정합니다. 최대는 선택할 수 있는 최대 이미지를 설정합니다."
 
 #: ../includes/fields/loop.php:93
-msgid ""
-"Minimum sets the fewest rows that can be added. Maximum sets the most rows "
-"that can be added."
-msgstr ""
-"최소는 추가할 수 있는 최소 행을 설정합니다. 최대는 추가할 수 있는 최대 행을 "
-"설정합니다."
+msgid "Minimum sets the fewest rows that can be added. Maximum sets the most rows that can be added."
+msgstr "최소는 추가할 수 있는 최소 행을 설정합니다. 최대는 추가할 수 있는 최대 행을 설정합니다."
 
 #: ../includes/fields/relationship.php:125
-msgid ""
-"Minimum sets the fewest related items that can be selected. Maximum sets the "
-"most related items that can be selected."
-msgstr ""
-"최소는 선택할 수 있는 관련 항목의 최소 개수를 설정합니다. 최대는 선택할 수 있"
-"는 가장 관련성이 높은 항목을 설정합니다."
+msgid "Minimum sets the fewest related items that can be selected. Maximum sets the most related items that can be selected."
+msgstr "최소는 선택할 수 있는 관련 항목의 최소 개수를 설정합니다. 최대는 선택할 수 있는 가장 관련성이 높은 항목을 설정합니다."
 
 #: ../includes/fields/user.php:74
-msgid ""
-"Minimum sets the fewest users that can be selected. Maximum sets the most "
-"users that can be selected."
-msgstr ""
-"최소는 선택할 수 있는 최소 사용자를 설정합니다. 최대는 선택할 수 있는 최대 사"
-"용자를 설정합니다."
+msgid "Minimum sets the fewest users that can be selected. Maximum sets the most users that can be selected."
+msgstr "최소는 선택할 수 있는 최소 사용자를 설정합니다. 최대는 선택할 수 있는 최대 사용자를 설정합니다."
 
 #: ../includes/fields/true_false.php:37
 msgid "Checkbox Label"
@@ -1541,11 +1430,8 @@ msgid "Save / Publish Settings"
 msgstr "저장/게시 설정"
 
 #: includes/fields/post_publish.php
-msgid ""
-"Choose which native WordPress save and publish controls are shown in this "
-"field."
-msgstr ""
-"이 필드에 표시되는 기본 __CFS__PH_3__ 저장 및 게시 컨트롤을 선택하세요."
+msgid "Choose which native WordPress save and publish controls are shown in this field."
+msgstr "이 필드에 표시되는 기본 __CFS__PH_3__ 저장 및 게시 컨트롤을 선택하세요."
 
 #: includes/fields/post_publish.php
 msgid "Allow status changes"
@@ -1592,12 +1478,8 @@ msgid "Allowed Trash Roles"
 msgstr "허용된 휴지통 역할"
 
 #: includes/fields/post_publish.php
-msgid ""
-"Select the roles that can move posts to trash from this field. Leave blank "
-"to allow any user role that can delete the post."
-msgstr ""
-"이 필드에서 게시물을 휴지통으로 이동할 수 있는 역할을 선택하세요. 게시물을 삭"
-"제할 수 있는 모든 사용자 역할을 허용하려면 비워 두세요."
+msgid "Select the roles that can move posts to trash from this field. Leave blank to allow any user role that can delete the post."
+msgstr "이 필드에서 게시물을 휴지통으로 이동할 수 있는 역할을 선택하세요. 게시물을 삭제할 수 있는 모든 사용자 역할을 허용하려면 비워 두세요."
 
 #: includes/fields/post_publish.php
 msgid "Leave blank to allow any role that can delete this post"
@@ -1632,12 +1514,8 @@ msgid "Content Editor"
 msgstr "콘텐츠 편집자"
 
 #: includes/fields/post_content.php
-msgid ""
-"Choose how editors edit the native WordPress content. This field saves to "
-"post_content and does not use the Gutenberg / block editor."
-msgstr ""
-"편집자가 기본 __CFS_PH_3__ 콘텐츠를 편집하는 방법을 선택하세요. 이 필드는 "
-"post_content에 저장되며 __CFS_PH_4__ / 블록 편집기를 사용하지 않습니다."
+msgid "Choose how editors edit the native WordPress content. This field saves to post_content and does not use the Gutenberg / block editor."
+msgstr "편집자가 기본 __CFS_PH_3__ 콘텐츠를 편집하는 방법을 선택하세요. 이 필드는 post_content에 저장되며 __CFS_PH_4__ / 블록 편집기를 사용하지 않습니다."
 
 #: includes/fields/post_content.php
 msgid "Visual editor"
@@ -1700,11 +1578,7 @@ msgid "Change to Publish or Schedule"
 msgstr "공개 또는 예약으로 변경"
 
 #: templates/admin_head.php
-msgid ""
-"The number of input fields is large, and some field group settings may not "
-"be saved. PHP max_input_vars is commonly 1000 by default. Reduce the number "
-"of fields or increase max_input_vars in php.ini, .user.ini, .htaccess, or "
-"your server settings."
+msgid "The number of input fields is large, and some field group settings may not be saved. PHP max_input_vars is commonly 1000 by default. Reduce the number of fields or increase max_input_vars in php.ini, .user.ini, .htaccess, or your server settings."
 msgstr ""
 
 #: templates/admin_head.php
@@ -1717,12 +1591,7 @@ msgid "Hide revisions"
 msgstr ""
 
 #: includes/init.php
-msgid ""
-"The field group form exceeded the server input limit, so field settings were "
-"not saved to avoid data loss. PHP max_input_vars is commonly 1000 by "
-"default. Placement Rules and Extras were saved only if they reached the "
-"server. Reduce the number of fields or increase max_input_vars in "
-"php.ini, .user.ini, .htaccess, or your server settings."
+msgid "The field group form exceeded the server input limit, so field settings were not saved to avoid data loss. PHP max_input_vars is commonly 1000 by default. Placement Rules and Extras were saved only if they reached the server. Reduce the number of fields or increase max_input_vars in php.ini, .user.ini, .htaccess, or your server settings."
 msgstr ""
 
 #: includes/init.php
@@ -1761,8 +1630,7 @@ msgid "Show + Add category"
 msgstr "표준 카테고리"
 
 #: includes/fields/wp_category.php
-msgid ""
-"Users must also have permission to create terms for the selected taxonomy."
+msgid "Users must also have permission to create terms for the selected taxonomy."
 msgstr ""
 
 #: includes/fields/wp_category.php
@@ -1772,12 +1640,8 @@ msgstr "허용된 휴지통 역할"
 
 #: includes/fields/wp_category.php
 #, fuzzy
-msgid ""
-"Select the roles that can add categories from this field. Leave blank to "
-"allow any role that can create terms for this taxonomy."
-msgstr ""
-"이 필드에서 게시물을 휴지통으로 이동할 수 있는 역할을 선택하세요. 게시물을 삭"
-"제할 수 있는 모든 사용자 역할을 허용하려면 비워 두세요."
+msgid "Select the roles that can add categories from this field. Leave blank to allow any role that can create terms for this taxonomy."
+msgstr "이 필드에서 게시물을 휴지통으로 이동할 수 있는 역할을 선택하세요. 게시물을 삭제할 수 있는 모든 사용자 역할을 허용하려면 비워 두세요."
 
 #: includes/fields/wp_category.php
 #, fuzzy
@@ -1814,3 +1678,66 @@ msgstr "행을 위로 이동"
 #: ../includes/fields/loop.php
 msgid "Move row down"
 msgstr "행을 아래로 이동"
+
+msgid "Field structure and revision-checked field operations."
+msgstr "필드 구조 및 동시 변경을 확인하는 필드 작업입니다."
+
+msgid "AI connection"
+msgstr "AI 연결"
+
+msgid "You do not have permission to change these settings."
+msgstr "이 설정을 변경할 권한이 없습니다."
+
+msgid "Fields could not be saved. Another edit may have changed them. Keep a copy of your changes and reload before saving."
+msgstr "필드를 저장하지 못했습니다. 다른 편집으로 변경되었을 수 있습니다. 변경 내용을 따로 보관한 뒤 페이지를 새로고침하고 저장하세요."
+
+msgid "Fields are being saved in another request. Please retry."
+msgstr "다른 요청에서 필드를 저장하고 있습니다. 다시 시도하세요."
+
+msgid "Fields changed since they were loaded. Reload before saving."
+msgstr "불러온 후 필드가 변경되었습니다. 페이지를 새로고침한 뒤 저장하세요."
+
+msgid "Use WordPress 6.9 or later and activate the official MCP Adapter before connecting your AI. All access is off by default and respects the connected account and applicable Fields groups."
+msgstr "AI를 연결하기 전에 WordPress 6.9 이상을 사용하고 공식 MCP Adapter를 활성화하세요. 모든 접근은 기본적으로 비활성화되며, 연결된 계정의 권한과 적용되는 Fields 필드 그룹을 따릅니다."
+
+msgid "The Abilities API or MCP Adapter is unavailable. Ordinary Fields editing is unaffected."
+msgstr "Abilities API 또는 MCP Adapter를 사용할 수 없습니다. 일반적인 Fields 편집에는 영향이 없습니다."
+
+msgid "Enable field reading and validation"
+msgstr "필드 읽기 및 검증 활성화"
+
+msgid "Allow saving draft fields and Loop rows"
+msgstr "임시글 필드와 반복 행 저장 허용"
+
+msgid "Allow file uploads for configured media fields"
+msgstr "설정된 미디어 필드의 파일 업로드 허용"
+
+msgid "Allow term creation for configured taxonomy fields"
+msgstr "설정된 분류 체계 필드의 용어 생성 허용"
+
+msgid "Allow explicit publication through a configured Save / Publish field"
+msgstr "설정된 저장 / 발행 필드를 통한 명시적인 발행 허용"
+
+msgid "Allow confirmed updates to published, private and scheduled articles"
+msgstr "발행됨, 비공개 및 예약 글에 확인된 변경 사항 적용 허용"
+
+msgid "Connect your AI"
+msgstr "AI 연결하기"
+
+msgid "Use HTTPS and a dedicated WordPress account with only the permissions needed. Create an application password in that account profile and enter it only in the AI client connection settings, never in a chat. The default Adapter uses HTTP Basic authentication, not a Bearer key or OAuth."
+msgstr "HTTPS와 필요한 권한만 가진 전용 WordPress 계정을 사용하세요. 해당 계정의 프로필에서 애플리케이션 비밀번호를 만들고 AI 클라이언트의 연결 설정에만 입력하세요. 채팅에 입력하지 마세요. 기본 Adapter는 Bearer 키나 OAuth가 아닌 HTTP Basic 인증을 사용합니다."
+
+msgid "Profile and application passwords"
+msgstr "프로필 및 애플리케이션 비밀번호"
+
+msgid "Download AI guide"
+msgstr "AI 안내서 다운로드"
+
+msgid "Field group setup guide"
+msgstr "필드 그룹 설정 가이드"
+
+msgid "Field value output reference"
+msgstr "필드 값 출력 참조"
+
+msgid "AI connection and input guide"
+msgstr "AI 연결 및 입력 가이드"

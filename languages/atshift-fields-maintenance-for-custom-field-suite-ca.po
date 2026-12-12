@@ -56,11 +56,8 @@ msgstr ""
 
 #: ../templates/admin_head.php:50
 #, fuzzy
-msgid ""
-"Tabs and conditional groups cannot be placed inside a Conditional Group."
-msgstr ""
-"Les pestanyes, els bucles i els grups horitzontals no es poden col locar "
-"dins d un grup horitzontal."
+msgid "Tabs and conditional groups cannot be placed inside a Conditional Group."
+msgstr "Les pestanyes, els bucles i els grups horitzontals no es poden col locar dins d un grup horitzontal."
 
 #: ../includes/field.php:16 ../includes/fields/text.php:8
 msgid "Text"
@@ -191,12 +188,8 @@ msgstr "AfegirFila"
 msgid "Limits"
 msgstr "Límits"
 
-msgid ""
-"Minimum sets the fewest terms that can be selected. Maximum sets the most "
-"terms that can be selected."
-msgstr ""
-"Mínim defineix el menor nombre de termes que es poden seleccionar. Màxim "
-"defineix el major nombre de termes que es poden seleccionar."
+msgid "Minimum sets the fewest terms that can be selected. Maximum sets the most terms that can be selected."
+msgstr "Mínim defineix el menor nombre de termes que es poden seleccionar. Màxim defineix el major nombre de termes que es poden seleccionar."
 
 #: ../includes/fields/relationship.php:8
 msgid "Relationship"
@@ -429,12 +422,8 @@ msgid "Name"
 msgstr "Nom"
 
 #: ../templates/field_html.php:42
-msgid ""
-"The field name is passed into get() to retrieve values. Use only lowercase "
-"letters, numbers, and underscores."
-msgstr ""
-"El nom del camp es passa a get() per recuperar els valors. Utilitzeu només "
-"lletres minúscules, nombres i guions baixos."
+msgid "The field name is passed into get() to retrieve values. Use only lowercase letters, numbers, and underscores."
+msgstr "El nom del camp es passa a get() per recuperar els valors. Utilitzeu només lletres minúscules, nombres i guions baixos."
 
 #: ../templates/field_html.php:49
 msgid "Field Type"
@@ -484,9 +473,7 @@ msgstr "Costat"
 #: ../templates/meta_box_extras.php:287
 #, fuzzy
 msgid "Controls where this field group appears on the edit screen."
-msgstr ""
-"Aquest grup de camps pot coincidir amb qualsevol pantalla d edicio d "
-"entrades."
+msgstr "Aquest grup de camps pot coincidir amb qualsevol pantalla d edicio d entrades."
 
 #: ../templates/meta_box_extras.php:293
 #, fuzzy
@@ -494,9 +481,7 @@ msgid "Native Editor Display Settings"
 msgstr "Configuració de Visualització"
 
 #: ../templates/meta_box_extras.php:298
-msgid ""
-"These settings hide native WordPress editor sections for matching posts, "
-"regardless of where this field group is displayed."
+msgid "These settings hide native WordPress editor sections for matching posts, regardless of where this field group is displayed."
 msgstr ""
 
 #  msgid "Use This File"
@@ -515,12 +500,8 @@ msgstr ""
 #  msgid "Learn more"
 #  msgstr "Saber més"
 #: ../templates/meta_box_extras.php:64
-msgid ""
-"Hide the content editor (also hides the Gutenberg / block editor for "
-"matching posts)"
-msgstr ""
-"Amaga l'editor de contingut (també amaga Gutenberg / l'editor de blocs per a "
-"les entrades coincidents)"
+msgid "Hide the content editor (also hides the Gutenberg / block editor for matching posts)"
+msgstr "Amaga l'editor de contingut (també amaga Gutenberg / l'editor de blocs per a les entrades coincidents)"
 
 #: ../templates/meta_box_extras.php:78
 msgid "Hide page attributes"
@@ -531,9 +512,7 @@ msgid "Force the post edit screen layout to 1 column"
 msgstr ""
 
 #: ../templates/meta_box_extras.php:309
-msgid ""
-"Third-party side meta boxes are not hidden; in the 1-column layout, they "
-"appear below the main editor area."
+msgid "Third-party side meta boxes are not hidden; in the 1-column layout, they appear below the main editor area."
 msgstr ""
 
 #: ../templates/meta_box_extras.php:93
@@ -709,12 +688,8 @@ msgid "Export"
 msgstr "Exportar"
 
 #: ../templates/page_tools.php:96
-msgid ""
-"Select the field groups you want to export, press the button, then save the "
-"displayed code. You can select multiple items."
-msgstr ""
-"Seleccioneu els grups de camps que voleu exportar, premeu el botó i deseu el "
-"codi que es mostri. Podeu seleccionar diversos elements."
+msgid "Select the field groups you want to export, press the button, then save the displayed code. You can select multiple items."
+msgstr "Seleccioneu els grups de camps que voleu exportar, premeu el botó i deseu el codi que es mostri. Podeu seleccionar diversos elements."
 
 #: ../templates/page_tools.php:112
 msgid "Export Code"
@@ -725,12 +700,8 @@ msgid "Import"
 msgstr "Importar"
 
 #: ../templates/page_tools.php:122
-msgid ""
-"Paste the exported field group code into the input field below, then press "
-"the button."
-msgstr ""
-"Enganxeu el codi del grup de camps exportat al camp d’entrada de sota i "
-"premeu el botó."
+msgid "Paste the exported field group code into the input field below, then press the button."
+msgstr "Enganxeu el codi del grup de camps exportat al camp d’entrada de sota i premeu el botó."
 
 #: ../templates/page_tools.php:125
 msgid "Import Code"
@@ -750,14 +721,11 @@ msgstr "Restablir y desactivar."
 
 #: ../templates/page_tools.php:123
 msgid "This will delete all at-shift CFS data and deactivate the plugin."
-msgstr ""
-"Això suprimirà completament totes les dades d’at-shift CFS i desactivarà i "
-"reinicialitzarà el connector."
+msgstr "Això suprimirà completament totes les dades d’at-shift CFS i desactivarà i reinicialitzarà el connector."
 
 #: ../templates/page_tools.php:24
 msgid "This will delete all at-shift CFS data. Are you sure?"
-msgstr ""
-"Això suprimirà completament totes les dades d’at-shift CFS. N’esteu segur?"
+msgstr "Això suprimirà completament totes les dades d’at-shift CFS. N’esteu segur?"
 
 #: ../templates/page_tools.php:124
 msgid "Delete everything"
@@ -795,12 +763,8 @@ msgstr "Botó d'opció"
 msgid "Select2"
 msgstr "Select2"
 
-msgid ""
-"Displays the select field with Select2. This makes long choice lists easier "
-"to search and select on edit screens."
-msgstr ""
-"Mostra el camp de selecció amb Select2. Això facilita cercar i seleccionar "
-"en llistes d’opcions llargues a les pantalles d’edició."
+msgid "Displays the select field with Select2. This makes long choice lists easier to search and select on edit screens."
+msgstr "Mostra el camp de selecció amb Select2. Això facilita cercar i seleccionar en llistes d’opcions llargues a les pantalles d’edició."
 
 #: ../includes/fields/select.php:142
 msgid "Render this field with Select2"
@@ -823,11 +787,8 @@ msgid "Limit terms to the following taxonomies"
 msgstr "Limita els termes a les taxonomies següents"
 
 #: ../includes/form.php:247
-msgid ""
-"One (or more) of your fields had validation errors. More information is "
-"available below."
-msgstr ""
-"Un o més camps tenen errors de validació. Hi ha més informació a continuació."
+msgid "One (or more) of your fields had validation errors. More information is available below."
+msgstr "Un o més camps tenen errors de validació. Hi ha més informació a continuació."
 
 #: ../includes/form.php:444
 msgid "Toggle row visibility"
@@ -861,13 +822,8 @@ msgstr "Number"
 msgid "Number Settings"
 msgstr "Number Settings"
 
-msgid ""
-"Minimum sets the lowest allowed value. Maximum sets the highest allowed "
-"value. Step sets the allowed interval between values, such as 1, 0.1, or 5."
-msgstr ""
-"El valor mínim defineix el valor permès més baix. El valor màxim defineix el "
-"valor permès més alt. L’interval defineix l’espai permès entre valors, com "
-"ara 1, 0.1, o 5."
+msgid "Minimum sets the lowest allowed value. Maximum sets the highest allowed value. Step sets the allowed interval between values, such as 1, 0.1, or 5."
+msgstr "El valor mínim defineix el valor permès més baix. El valor màxim defineix el valor permès més alt. L’interval defineix l’espai permès entre valors, com ara 1, 0.1, o 5."
 
 msgid "Minimum"
 msgstr "Mínim"
@@ -973,16 +929,11 @@ msgstr "No tens permís per canviar el títol natiu."
 msgid "Allowed User Role Groups"
 msgstr "Grups de rols d'usuari permesos"
 
-msgid ""
-"Select the roles that can change the native title. Leave blank to allow any "
-"user role that can edit the post."
-msgstr ""
-"Selecciona els rols que poden canviar el títol natiu. Deixa-ho en blanc per "
-"permetre qualsevol rol d'usuari que pugui editar l'entrada."
+msgid "Select the roles that can change the native title. Leave blank to allow any user role that can edit the post."
+msgstr "Selecciona els rols que poden canviar el títol natiu. Deixa-ho en blanc per permetre qualsevol rol d'usuari que pugui editar l'entrada."
 
 msgid "Leave blank to allow any role that can edit this post"
-msgstr ""
-"Deixa-ho en blanc per permetre qualsevol rol que pugui editar aquesta entrada"
+msgstr "Deixa-ho en blanc per permetre qualsevol rol que pugui editar aquesta entrada"
 
 msgid "Post Categories"
 msgstr "Categories de l entrada"
@@ -1015,42 +966,25 @@ msgid "Category Selection"
 msgstr "Seleccio de categories"
 
 msgid "Selecting a parent also selects all child categories"
-msgstr ""
-"En seleccionar una categoria pare tambe se seleccionen totes les categories "
-"filles"
+msgstr "En seleccionar una categoria pare tambe se seleccionen totes les categories filles"
 
 msgid "Selecting a child also selects its parent categories"
-msgstr ""
-"En seleccionar una categoria filla tambe se seleccionen les categories pare"
+msgstr "En seleccionar una categoria filla tambe se seleccionen les categories pare"
 
 msgid "CFS placement warning:"
 msgstr "Avis d ubicacio de CFS:"
 
-msgid ""
-"This field group has no placement rules. It will appear on all editable post "
-"screens, so set a Post Type or another placement rule unless that is "
-"intentional."
-msgstr ""
-"Aquest grup de camps no te regles d ubicacio. Pot coincidir amb qualsevol "
-"pantalla d edicio d entrades, aixi que definiu un tipus d entrada o una "
-"altra regla d ubicacio tret que sigui intencionat."
+msgid "This field group has no placement rules. It will appear on all editable post screens, so set a Post Type or another placement rule unless that is intentional."
+msgstr "Aquest grup de camps no te regles d ubicacio. Pot coincidir amb qualsevol pantalla d edicio d entrades, aixi que definiu un tipus d entrada o una altra regla d ubicacio tret que sigui intencionat."
 
-msgid ""
-"Saved, but this field group has no placement rules. It will appear on all "
-"editable post screens, so set a Post Type or another placement rule unless "
-"that is intentional."
-msgstr ""
-"S ha desat, pero aquest grup de camps no te regles d ubicacio. Pot coincidir "
-"amb qualsevol pantalla d edicio d entrades, aixi que definiu un tipus d "
-"entrada o una altra regla d ubicacio tret que sigui intencionat."
+msgid "Saved, but this field group has no placement rules. It will appear on all editable post screens, so set a Post Type or another placement rule unless that is intentional."
+msgstr "S ha desat, pero aquest grup de camps no te regles d ubicacio. Pot coincidir amb qualsevol pantalla d edicio d entrades, aixi que definiu un tipus d entrada o una altra regla d ubicacio tret que sigui intencionat."
 
 msgid "No placement rules"
 msgstr "Sense regles d ubicacio"
 
 msgid "This field group will appear on all editable post screens."
-msgstr ""
-"Aquest grup de camps pot coincidir amb qualsevol pantalla d edicio d "
-"entrades."
+msgstr "Aquest grup de camps pot coincidir amb qualsevol pantalla d edicio d entrades."
 
 msgid "A newer version %s is available on GitHub."
 msgstr "Hi ha una versió més recent %s disponible a GitHub."
@@ -1084,12 +1018,8 @@ msgstr ""
 msgid "Add fields to each empty condition."
 msgstr ""
 
-msgid ""
-"Tabs, loops, and horizontal groups cannot be placed inside a horizontal "
-"group."
-msgstr ""
-"Les pestanyes, els bucles i els grups horitzontals no es poden col locar "
-"dins d un grup horitzontal."
+msgid "Tabs, loops, and horizontal groups cannot be placed inside a horizontal group."
+msgstr "Les pestanyes, els bucles i els grups horitzontals no es poden col locar dins d un grup horitzontal."
 
 msgid "Code View"
 msgstr "Vista de codi"
@@ -1097,15 +1027,8 @@ msgstr "Vista de codi"
 msgid "Shortcode"
 msgstr "Codi curt"
 
-msgid ""
-"A meta box is a settings or input box added to the WordPress post edit "
-"screen by a third-party plugin. This field is only for repositioning and "
-"moving a third-party meta box into an atshift Fields field group."
-msgstr ""
-"Una caixa meta es un quadre de configuracio o entrada afegit a la pantalla "
-"d'edicio d'entrades de WordPress per un plugin de tercers. Aquest camp es "
-"nomes per recol.locar i moure una caixa meta de tercers dins d'un grup de "
-"camps atshift Fields."
+msgid "A meta box is a settings or input box added to the WordPress post edit screen by a third-party plugin. This field is only for repositioning and moving a third-party meta box into an atshift Fields field group."
+msgstr "Una caixa meta es un quadre de configuracio o entrada afegit a la pantalla d'edicio d'entrades de WordPress per un plugin de tercers. Aquest camp es nomes per recol.locar i moure una caixa meta de tercers dins d'un grup de camps atshift Fields."
 
 msgid "Classic Meta Box Placement"
 msgstr "Col.locacio de caixa meta classica"
@@ -1114,8 +1037,7 @@ msgid "Meta box ID is not set."
 msgstr "No s'ha definit l'ID de la caixa meta."
 
 msgid "The selected meta box was not found on this edit screen."
-msgstr ""
-"La caixa meta seleccionada no s'ha trobat en aquesta pantalla d'edicio."
+msgstr "La caixa meta seleccionada no s'ha trobat en aquesta pantalla d'edicio."
 
 msgid "This meta box is not recommended to move."
 msgstr "No es recomana moure aquesta caixa meta."
@@ -1126,21 +1048,11 @@ msgstr "Aquesta caixa meta ja esta col.locada en un altre espai."
 msgid "Meta Box ID"
 msgstr "ID de caixa meta"
 
-msgid ""
-"Detect a classic third-party meta box from the post types selected in "
-"Placement Rules, or enter its HTML source id manually. The original plugin "
-"keeps handling saving."
-msgstr ""
-"Detecta una caixa meta classica de tercers dels tipus d'entrada seleccionats "
-"a les regles de col.locacio, o introdueix-ne l'id del codi font HTML "
-"manualment. El plugin original continua gestionant el desament."
+msgid "Detect a classic third-party meta box from the post types selected in Placement Rules, or enter its HTML source id manually. The original plugin keeps handling saving."
+msgstr "Detecta una caixa meta classica de tercers dels tipus d'entrada seleccionats a les regles de col.locacio, o introdueix-ne l'id del codi font HTML manualment. El plugin original continua gestionant el desament."
 
-msgid ""
-"Classic meta boxes rendered in the edit screen can be moved. Block Editor-"
-"only panels are not supported."
-msgstr ""
-"Es poden moure les caixes meta classiques renderitzades a la pantalla "
-"d'edicio. Els panells nomes del Block Editor no son compatibles."
+msgid "Classic meta boxes rendered in the edit screen can be moved. Block Editor-only panels are not supported."
+msgstr "Es poden moure les caixes meta classiques renderitzades a la pantalla d'edicio. Els panells nomes del Block Editor no son compatibles."
 
 msgid "Display Width"
 msgstr "Amplada de visualitzacio"
@@ -1158,9 +1070,7 @@ msgid "100%"
 msgstr "100%"
 
 msgid "On narrow screens, the meta box is always displayed at 100% width."
-msgstr ""
-"En pantalles estretes, la caixa meta sempre es mostra amb una amplada del "
-"100%."
+msgstr "En pantalles estretes, la caixa meta sempre es mostra amb una amplada del 100%."
 
 msgid "Detect Meta Boxes"
 msgstr "Detecta caixes meta"
@@ -1169,8 +1079,7 @@ msgid "Detected Meta Boxes"
 msgstr "Caixes meta detectades"
 
 msgid "Select at least one post type in Placement Rules first."
-msgstr ""
-"Selecciona primer almenys un tipus d'entrada a les regles de col.locacio."
+msgstr "Selecciona primer almenys un tipus d'entrada a les regles de col.locacio."
 
 msgid "Detecting meta boxes..."
 msgstr "S'estan detectant caixes meta..."
@@ -1189,8 +1098,7 @@ msgid "Available on: %s"
 msgstr "Disponible a: %s"
 
 msgid "Already selected in another Classic Meta Box Placement field."
-msgstr ""
-"Ja esta seleccionada en un altre camp de col.locacio de caixa meta classica."
+msgstr "Ja esta seleccionada en un altre camp de col.locacio de caixa meta classica."
 
 msgid "Plain text"
 msgstr "Text pla"
@@ -1210,13 +1118,8 @@ msgstr "Copiat"
 msgid "Language"
 msgstr "Idioma"
 
-msgid ""
-"This plugin is a maintained and extended version of Custom Field Suite that "
-"adds more effective and flexible input fields to WordPress edit screens."
-msgstr ""
-"Aquest connector és una versió de manteniment i ampliada de Custom Field "
-"Suite que afegeix camps d'entrada més efectius i flexibles a les pantalles "
-"d'edició de WordPress."
+msgid "This plugin is a maintained and extended version of Custom Field Suite that adds more effective and flexible input fields to WordPress edit screens."
+msgstr "Aquest connector és una versió de manteniment i ampliada de Custom Field Suite que afegeix camps d'entrada més efectius i flexibles a les pantalles d'edició de WordPress."
 
 msgid "Accordion Group"
 msgstr "Grup d'acordió"
@@ -1263,18 +1166,12 @@ msgid "Open by default"
 msgstr ""
 
 #, fuzzy
-msgid ""
-"Tabs, loops, accordions, conditional groups, and horizontal groups cannot be "
-"placed inside a horizontal group."
-msgstr ""
-"Les pestanyes, els bucles i els grups horitzontals no es poden col locar "
-"dins d un grup horitzontal."
+msgid "Tabs, loops, accordions, conditional groups, and horizontal groups cannot be placed inside a horizontal group."
+msgstr "Les pestanyes, els bucles i els grups horitzontals no es poden col locar dins d un grup horitzontal."
 
 #, fuzzy
 msgid "Tabs cannot be placed inside an accordion."
-msgstr ""
-"Les pestanyes, els bucles i els grups horitzontals no es poden col locar "
-"dins d un grup horitzontal."
+msgstr "Les pestanyes, els bucles i els grups horitzontals no es poden col locar dins d un grup horitzontal."
 
 #, fuzzy
 msgid "Please enter a value"
@@ -1356,8 +1253,7 @@ msgstr "Condició"
 msgid "This field name is duplicated. Use a unique field name."
 msgstr ""
 
-msgid ""
-"Duplicate field names found: %s. Field names must be unique before saving."
+msgid "Duplicate field names found: %s. Field names must be unique before saving."
 msgstr ""
 
 msgid "Move here"
@@ -1382,12 +1278,8 @@ msgstr "Categoria estandard"
 msgid "Category Source"
 msgstr "Origen de categoria"
 
-msgid ""
-"Choose the standard category or a registered Shared Taxonomy to show and "
-"save with this field."
-msgstr ""
-"Tria la categoria estandard o una Shared Taxonomy registrada per mostrar i "
-"desar amb aquest camp."
+msgid "Choose the standard category or a registered Shared Taxonomy to show and save with this field."
+msgstr "Tria la categoria estandard o una Shared Taxonomy registrada per mostrar i desar amb aquest camp."
 
 msgid "Photo Gallery"
 msgstr "Galeria de fotos"
@@ -1416,14 +1308,8 @@ msgstr "HTML de la galeria"
 msgid "Gallery Display"
 msgstr "Visualitzacio de la galeria"
 
-msgid ""
-"Used when the return value is Gallery HTML. Columns sets the number of "
-"columns in the generated gallery HTML. Image file links include modal-"
-"friendly data attributes."
-msgstr ""
-"S’utilitza quan el valor de retorn és Gallery HTML. Columnes defineix el "
-"nombre de columnes a l’HTML de galeria generat. Els enllaços als fitxers "
-"d’imatge inclouen atributs de dades útils per a modals."
+msgid "Used when the return value is Gallery HTML. Columns sets the number of columns in the generated gallery HTML. Image file links include modal-friendly data attributes."
+msgstr "S’utilitza quan el valor de retorn és Gallery HTML. Columnes defineix el nombre de columnes a l’HTML de galeria generat. Els enllaços als fitxers d’imatge inclouen atributs de dades útils per a modals."
 
 msgid "CSS class"
 msgstr "Classe CSS"
@@ -1443,14 +1329,8 @@ msgstr "Selecciona imatges de la galeria"
 msgid "After input"
 msgstr "Després del camp"
 
-msgid ""
-"Shown after the input on edit screens. Use this for short units or "
-"separators such as kg, %, or ~. This text is not included in saved values or "
-"front-end output."
-msgstr ""
-"Es mostra després del camp a les pantalles d’edició. Feu-ho servir per a "
-"unitats o separadors breus, com ara kg, %, o ~. Aquest text no s’inclou en "
-"els valors desats ni en la sortida del front-end."
+msgid "Shown after the input on edit screens. Use this for short units or separators such as kg, %, or ~. This text is not included in saved values or front-end output."
+msgstr "Es mostra després del camp a les pantalles d’edició. Feu-ho servir per a unitats o separadors breus, com ara kg, %, o ~. Aquest text no s’inclou en els valors desats ni en la sortida del front-end."
 
 #: ../includes/fields/gallery.php:88
 msgid "Image Size"
@@ -1477,37 +1357,20 @@ msgid "Full Size"
 msgstr "Mida completa"
 
 #: ../includes/fields/gallery.php:142
-msgid ""
-"Minimum sets the fewest images that can be selected. Maximum sets the most "
-"images that can be selected."
-msgstr ""
-"Mínim defineix el menor nombre d’imatges que es poden seleccionar. Màxim "
-"defineix el major nombre d’imatges que es poden seleccionar."
+msgid "Minimum sets the fewest images that can be selected. Maximum sets the most images that can be selected."
+msgstr "Mínim defineix el menor nombre d’imatges que es poden seleccionar. Màxim defineix el major nombre d’imatges que es poden seleccionar."
 
 #: ../includes/fields/loop.php:93
-msgid ""
-"Minimum sets the fewest rows that can be added. Maximum sets the most rows "
-"that can be added."
-msgstr ""
-"Mínim defineix el menor nombre de files que es poden afegir. Màxim defineix "
-"el major nombre de files que es poden afegir."
+msgid "Minimum sets the fewest rows that can be added. Maximum sets the most rows that can be added."
+msgstr "Mínim defineix el menor nombre de files que es poden afegir. Màxim defineix el major nombre de files que es poden afegir."
 
 #: ../includes/fields/relationship.php:125
-msgid ""
-"Minimum sets the fewest related items that can be selected. Maximum sets the "
-"most related items that can be selected."
-msgstr ""
-"Mínim defineix el menor nombre d’elements relacionats que es poden "
-"seleccionar. Màxim defineix el major nombre d’elements relacionats que es "
-"poden seleccionar."
+msgid "Minimum sets the fewest related items that can be selected. Maximum sets the most related items that can be selected."
+msgstr "Mínim defineix el menor nombre d’elements relacionats que es poden seleccionar. Màxim defineix el major nombre d’elements relacionats que es poden seleccionar."
 
 #: ../includes/fields/user.php:74
-msgid ""
-"Minimum sets the fewest users that can be selected. Maximum sets the most "
-"users that can be selected."
-msgstr ""
-"Mínim defineix el menor nombre d’usuaris que es poden seleccionar. Màxim "
-"defineix el major nombre d’usuaris que es poden seleccionar."
+msgid "Minimum sets the fewest users that can be selected. Maximum sets the most users that can be selected."
+msgstr "Mínim defineix el menor nombre d’usuaris que es poden seleccionar. Màxim defineix el major nombre d’usuaris que es poden seleccionar."
 
 #: ../includes/fields/true_false.php:37
 msgid "Checkbox Label"
@@ -1618,12 +1481,8 @@ msgid "Save / Publish Settings"
 msgstr "Configuració de desar / publicar"
 
 #: includes/fields/post_publish.php
-msgid ""
-"Choose which native WordPress save and publish controls are shown in this "
-"field."
-msgstr ""
-"Trieu quins controls natius de WordPress per desar i publicar es mostren en "
-"aquest camp."
+msgid "Choose which native WordPress save and publish controls are shown in this field."
+msgstr "Trieu quins controls natius de WordPress per desar i publicar es mostren en aquest camp."
 
 #: includes/fields/post_publish.php
 msgid "Allow status changes"
@@ -1670,19 +1529,12 @@ msgid "Allowed Trash Roles"
 msgstr "Rols autoritzats per a la paperera"
 
 #: includes/fields/post_publish.php
-msgid ""
-"Select the roles that can move posts to trash from this field. Leave blank "
-"to allow any user role that can delete the post."
-msgstr ""
-"Seleccioneu els rols que poden moure publicacions a la paperera des d'aquest "
-"camp. Deixeu-ho en blanc per permetre qualsevol rol d'usuari que pugui "
-"suprimir la publicacio."
+msgid "Select the roles that can move posts to trash from this field. Leave blank to allow any user role that can delete the post."
+msgstr "Seleccioneu els rols que poden moure publicacions a la paperera des d'aquest camp. Deixeu-ho en blanc per permetre qualsevol rol d'usuari que pugui suprimir la publicacio."
 
 #: includes/fields/post_publish.php
 msgid "Leave blank to allow any role that can delete this post"
-msgstr ""
-"Deixeu-ho en blanc per permetre qualsevol rol que pugui suprimir aquesta "
-"publicacio"
+msgstr "Deixeu-ho en blanc per permetre qualsevol rol que pugui suprimir aquesta publicacio"
 
 #: includes/fields/post_publish.php
 msgid "Move to Trash"
@@ -1713,12 +1565,8 @@ msgid "Content Editor"
 msgstr "Editor de contingut"
 
 #: includes/fields/post_content.php
-msgid ""
-"Choose how editors edit the native WordPress content. This field saves to "
-"post_content and does not use the Gutenberg / block editor."
-msgstr ""
-"Trieu com els editors editen el contingut natiu de WordPress. Aquest camp "
-"desa a post_content i no utilitza Gutenberg / l’editor de blocs."
+msgid "Choose how editors edit the native WordPress content. This field saves to post_content and does not use the Gutenberg / block editor."
+msgstr "Trieu com els editors editen el contingut natiu de WordPress. Aquest camp desa a post_content i no utilitza Gutenberg / l’editor de blocs."
 
 #: includes/fields/post_content.php
 msgid "Visual editor"
@@ -1742,9 +1590,7 @@ msgstr "Organitza les categories filles i netes horitzontalment"
 
 #: includes/fields/wp_category.php
 msgid "Leave both unchecked to use the traditional category tree."
-msgstr ""
-"Deixa les dues opcions sense marcar per utilitzar l’arbre de categories "
-"tradicional."
+msgstr "Deixa les dues opcions sense marcar per utilitzar l’arbre de categories tradicional."
 
 #: includes/fields/wp_category.php
 msgid "Hide the category search box"
@@ -1783,11 +1629,7 @@ msgid "Change to Publish or Schedule"
 msgstr "Canvia a publicar o programar"
 
 #: templates/admin_head.php
-msgid ""
-"The number of input fields is large, and some field group settings may not "
-"be saved. PHP max_input_vars is commonly 1000 by default. Reduce the number "
-"of fields or increase max_input_vars in php.ini, .user.ini, .htaccess, or "
-"your server settings."
+msgid "The number of input fields is large, and some field group settings may not be saved. PHP max_input_vars is commonly 1000 by default. Reduce the number of fields or increase max_input_vars in php.ini, .user.ini, .htaccess, or your server settings."
 msgstr ""
 
 #: templates/admin_head.php
@@ -1800,12 +1642,7 @@ msgid "Hide revisions"
 msgstr ""
 
 #: includes/init.php
-msgid ""
-"The field group form exceeded the server input limit, so field settings were "
-"not saved to avoid data loss. PHP max_input_vars is commonly 1000 by "
-"default. Placement Rules and Extras were saved only if they reached the "
-"server. Reduce the number of fields or increase max_input_vars in "
-"php.ini, .user.ini, .htaccess, or your server settings."
+msgid "The field group form exceeded the server input limit, so field settings were not saved to avoid data loss. PHP max_input_vars is commonly 1000 by default. Placement Rules and Extras were saved only if they reached the server. Reduce the number of fields or increase max_input_vars in php.ini, .user.ini, .htaccess, or your server settings."
 msgstr ""
 
 #: includes/init.php
@@ -1844,8 +1681,7 @@ msgid "Show + Add category"
 msgstr "Categoria estandard"
 
 #: includes/fields/wp_category.php
-msgid ""
-"Users must also have permission to create terms for the selected taxonomy."
+msgid "Users must also have permission to create terms for the selected taxonomy."
 msgstr ""
 
 #: includes/fields/wp_category.php
@@ -1855,20 +1691,13 @@ msgstr "Rols autoritzats per a la paperera"
 
 #: includes/fields/wp_category.php
 #, fuzzy
-msgid ""
-"Select the roles that can add categories from this field. Leave blank to "
-"allow any role that can create terms for this taxonomy."
-msgstr ""
-"Seleccioneu els rols que poden moure publicacions a la paperera des d'aquest "
-"camp. Deixeu-ho en blanc per permetre qualsevol rol d'usuari que pugui "
-"suprimir la publicacio."
+msgid "Select the roles that can add categories from this field. Leave blank to allow any role that can create terms for this taxonomy."
+msgstr "Seleccioneu els rols que poden moure publicacions a la paperera des d'aquest camp. Deixeu-ho en blanc per permetre qualsevol rol d'usuari que pugui suprimir la publicacio."
 
 #: includes/fields/wp_category.php
 #, fuzzy
 msgid "Leave blank to allow any role that can create categories"
-msgstr ""
-"Deixeu-ho en blanc per permetre qualsevol rol que pugui suprimir aquesta "
-"publicacio"
+msgstr "Deixeu-ho en blanc per permetre qualsevol rol que pugui suprimir aquesta publicacio"
 
 #: includes/fields/wp_category.php
 msgid "Adding category..."
@@ -1893,12 +1722,10 @@ msgstr "Categoria estandard"
 msgid "You do not have permission to add categories."
 msgstr "No tens permís per canviar el títol natiu."
 
-#~ msgid "Position"
-#~ msgstr "Posició"
-
-#~ msgid "Hide the content editor"
-#~ msgstr "Amagar l'editor de continguts"
-
+#  msgid "Position"
+#  msgstr "Posició"
+#  msgid "Hide the content editor"
+#  msgstr "Amagar l'editor de continguts"
 #: ../includes/fields/loop.php
 msgid "Move row up"
 msgstr "Mou la fila cap amunt"
@@ -1906,3 +1733,66 @@ msgstr "Mou la fila cap amunt"
 #: ../includes/fields/loop.php
 msgid "Move row down"
 msgstr "Mou la fila cap avall"
+
+msgid "Field structure and revision-checked field operations."
+msgstr "Estructura dels camps i operacions amb comprovació de canvis simultanis."
+
+msgid "AI connection"
+msgstr "Connexió amb IA"
+
+msgid "You do not have permission to change these settings."
+msgstr "No teniu permís per canviar aquests paràmetres."
+
+msgid "Fields could not be saved. Another edit may have changed them. Keep a copy of your changes and reload before saving."
+msgstr "No s’han pogut desar els camps. Una altra edició pot haver-los canviat. Conserveu una còpia dels vostres canvis i torneu a carregar la pàgina abans de desar."
+
+msgid "Fields are being saved in another request. Please retry."
+msgstr "Una altra petició està desant els camps. Torneu-ho a provar."
+
+msgid "Fields changed since they were loaded. Reload before saving."
+msgstr "Els camps han canviat des que s’han carregat. Torneu a carregar la pàgina abans de desar."
+
+msgid "Use WordPress 6.9 or later and activate the official MCP Adapter before connecting your AI. All access is off by default and respects the connected account and applicable Fields groups."
+msgstr "Feu servir el WordPress 6.9 o posterior i activeu el MCP Adapter oficial abans de connectar la IA. Tot l’accés està desactivat per defecte i respecta els permisos del compte connectat i els grups Fields aplicables."
+
+msgid "The Abilities API or MCP Adapter is unavailable. Ordinary Fields editing is unaffected."
+msgstr "L’Abilities API o el MCP Adapter no està disponible. L’edició habitual amb Fields no es veu afectada."
+
+msgid "Enable field reading and validation"
+msgstr "Activa la lectura i la validació dels camps"
+
+msgid "Allow saving draft fields and Loop rows"
+msgstr "Permet desar camps i files de bucle als esborranys"
+
+msgid "Allow file uploads for configured media fields"
+msgstr "Permet penjar fitxers per als camps multimèdia configurats"
+
+msgid "Allow term creation for configured taxonomy fields"
+msgstr "Permet crear termes per als camps de taxonomia configurats"
+
+msgid "Allow explicit publication through a configured Save / Publish field"
+msgstr "Permet la publicació explícita mitjançant un camp Desa / Publica configurat"
+
+msgid "Allow confirmed updates to published, private and scheduled articles"
+msgstr "Permet canvis confirmats en articles publicats, privats i programats"
+
+msgid "Connect your AI"
+msgstr "Connecteu la vostra IA"
+
+msgid "Use HTTPS and a dedicated WordPress account with only the permissions needed. Create an application password in that account profile and enter it only in the AI client connection settings, never in a chat. The default Adapter uses HTTP Basic authentication, not a Bearer key or OAuth."
+msgstr "Feu servir HTTPS i un compte del WordPress dedicat amb només els permisos necessaris. Creeu una contrasenya d’aplicació al perfil d’aquest compte i introduïu-la només als paràmetres de connexió del client d’IA, mai en un xat. L’Adapter per defecte utilitza autenticació HTTP Basic, no una clau Bearer ni OAuth."
+
+msgid "Profile and application passwords"
+msgstr "Perfil i contrasenyes d’aplicació"
+
+msgid "Download AI guide"
+msgstr "Baixa la guia per a IA"
+
+msgid "Field group setup guide"
+msgstr "Guia de configuració de grups de camps"
+
+msgid "Field value output reference"
+msgstr "Referència de sortida dels valors dels camps"
+
+msgid "AI connection and input guide"
+msgstr "Guia de connexió i introducció de dades amb IA"

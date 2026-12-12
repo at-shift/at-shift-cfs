@@ -13,6 +13,8 @@ class Atshift_CFS_form
     public $submission_errors;
     private $submitted_values;
     private $submitted_post_data;
+    private $write_revisions = [];
+    private $native_revisions = [];
 
 
     public function __construct() {
@@ -106,6 +108,16 @@ class Atshift_CFS_form
                     return;
                 }
 
+                $write_revision = $session['write_revision'] ?? '';
+                $native_revision = $cfs_post['native_revision'] ?? ( $session['native_revision'] ?? '' );
+                if ( isset( $cfs_post['write_revision'] ) && is_string( $cfs_post['write_revision'] ) && preg_match( '/^[a-f0-9]{64}$/D', $cfs_post['write_revision'] ) ) {
+                    $write_revision = $cfs_post['write_revision'];
+                }
+                if ( $post_id > 0 && ( ! is_string( $write_revision ) || ! preg_match( '/^[a-f0-9]{64}$/D', $write_revision )
+                    || ! is_string( $native_revision ) || ! preg_match( '/^[a-f0-9]{64}$/D', $native_revision ) ) ) {
+                    wp_die( esc_html( Atshift_CFS_Write_Guard::conflict()->get_error_message() ), '', [ 'response' => 409, 'back_link' => true ] );
+                }
+
                 if ( ! $this->is_admin_draft_save( $is_front_end ) ) {
                     $validation_errors = $this->validate_submission( $field_data, $field_groups, $is_front_end );
 
@@ -114,6 +126,12 @@ class Atshift_CFS_form
                             $this->submission_errors = array_values( array_unique( $validation_errors ) );
                             $this->submitted_values = $this->normalize_submitted_values( $field_data, $field_groups );
                             $this->submitted_post_data = $post_data;
+                            if ( $post_id > 0 ) {
+                                // Redisplaying invalid input must not authorize an overwrite
+                                // of edits made after this form was originally loaded.
+                                $this->write_revisions[ $post_id ] = $write_revision;
+                                $this->native_revisions[ $post_id ] = $native_revision;
+                            }
 
                             add_filter( 'atshift_cfs_get_input_fields', [ $this, 'restore_submitted_values' ], 20, 2 );
                             return;
@@ -131,7 +149,13 @@ class Atshift_CFS_form
                     'format'        => 'input',
                     'field_groups'  => $field_groups,
                     'preserve_field_types' => $is_front_end ? [ 'user' ] : [],
+                    'revision_response' => ! $is_front_end && isset( $cfs_post['revision_response'] ) && '1' === $cfs_post['revision_response'],
+                    'hold_editor_lock' => ! $is_front_end,
                 ];
+                if ( $post_id > 0 ) {
+                    $options['expected_field_revision'] = $write_revision;
+                    $options['expected_native_revision'] = $native_revision;
+                }
 
                 // Hook parameters
                 $hook_params = [
@@ -144,11 +168,14 @@ class Atshift_CFS_form
                 atshift_cfs_do_action_compat( 'cfs_pre_save_input', 'atshift_cfs_pre_save_input', $hook_params );
 
                 // Save the input values
-                $hook_params['post_data']['ID'] = atshift_fields_maintenance_for_custom_field_suite()->save(
+                $hook_params['post_data']['ID'] = $this->save_with_revision(
                     $field_data,
                     $post_data,
                     $options
                 );
+                if ( is_wp_error( $hook_params['post_data']['ID'] ) ) {
+                    wp_die( esc_html( $hook_params['post_data']['ID']->get_error_message() ), '', [ 'response' => 409, 'back_link' => true ] );
+                }
 
                 // After-save hook
                 atshift_cfs_do_action_compat( 'cfs_after_save_input', 'atshift_cfs_after_save_input', $hook_params );
@@ -166,6 +193,49 @@ class Atshift_CFS_form
                     wp_safe_redirect( $redirect_url );
                     exit;
                 }
+            }
+        }
+    }
+
+
+    private function save_with_revision( $field_data, $post_data, $options ) {
+        $post_id = isset( $post_data['ID'] ) ? (int) $post_data['ID'] : 0;
+        $lock = $post_id > 0 ? Atshift_CFS_Write_Guard::acquire( $post_id ) : null;
+        if ( is_wp_error( $lock ) ) {
+            return $lock;
+        }
+        $held_until_shutdown = false;
+        try {
+            $result = atshift_fields_maintenance_for_custom_field_suite()->save( $field_data, $post_data, $options );
+            if ( ! is_wp_error( $result ) && $lock && ! empty( $options['hold_editor_lock'] ) ) {
+                // Core saves native post properties after this init handler returns.
+                $held_until_shutdown = true;
+                register_shutdown_function( static function() use ( $lock ) { Atshift_CFS_Write_Guard::release( $lock ); } );
+            }
+            if ( ! is_wp_error( $result ) && $post_id > 0 && ! headers_sent() ) {
+                // Keep this revision inside the write lock, before another writer can save.
+                $snapshot = Atshift_CFS_Write_Guard::snapshot( $post_id );
+                header( 'X-Atshift-CFS-Revision: ' . $snapshot['field_revision'] );
+                header( 'X-Atshift-CFS-Native-Revision: ' . $snapshot['native_revision'] );
+                if ( ! empty( $options['revision_response'] ) ) {
+                    // Let core and other metaboxes finish saving, then avoid a redirect
+                    // that would discard this response's revision header in fetch().
+                    add_filter( 'redirect_post_location', static function( $location, $saved_post_id ) use ( $post_id ) {
+                        if ( (int) $saved_post_id === $post_id ) {
+                            $final = Atshift_CFS_Write_Guard::snapshot( $post_id );
+                            header( 'X-Atshift-CFS-Revision: ' . $final['field_revision'] );
+                            header( 'X-Atshift-CFS-Native-Revision: ' . $final['native_revision'] );
+                            wp_send_json_success();
+                        }
+                        return $location;
+                    }, PHP_INT_MAX, 2 );
+                }
+            }
+            return $result;
+        }
+        finally {
+            if ( null !== $lock && ! $held_until_shutdown ) {
+                Atshift_CFS_Write_Guard::release( $lock );
             }
         }
     }
@@ -242,6 +312,24 @@ class Atshift_CFS_form
         $this->validate_field_container( (array) $field_data, 0, $fields_by_parent, $errors, null, $is_front_end );
 
         return $errors;
+    }
+
+
+    public function validate_ai_fields( $field_data, $fields ) {
+        $by_parent = [];
+        foreach ( $fields as $field ) {
+            $by_parent[ (int) $field->parent_id ][] = $field;
+        }
+        $errors = [];
+        $this->validate_field_container( $field_data, 0, $by_parent, $errors );
+        return $errors;
+    }
+
+
+    public function validate_scalar_field_value( $field, $value, $check_required = true ) {
+        $empty = $this->is_empty_submission_value( $value, $field->type );
+        return ( ! $check_required || empty( $field->options['required'] ) || ! $empty )
+            && ( $empty || $this->is_valid_submission_format( $value, $field->type ) );
     }
 
 
@@ -654,6 +742,9 @@ class Atshift_CFS_form
         $validation_js_version = file_exists( ATSHIFT_CFS_DIR . '/assets/js/validation.js' ) ? ATSHIFT_CFS_VERSION . '.' . filemtime( ATSHIFT_CFS_DIR . '/assets/js/validation.js' ) : ATSHIFT_CFS_VERSION;
         $input_css_version = file_exists( ATSHIFT_CFS_DIR . '/assets/css/input.css' ) ? ATSHIFT_CFS_VERSION . '.' . filemtime( ATSHIFT_CFS_DIR . '/assets/css/input.css' ) : ATSHIFT_CFS_VERSION;
         wp_enqueue_script( 'atshift-cfs-validation', ATSHIFT_CFS_URL . '/assets/js/validation.js', [ 'jquery', 'jquery-ui-sortable' ], $validation_js_version );
+        if ( is_admin() ) {
+            wp_enqueue_script( 'atshift-cfs-editor-write-guard', ATSHIFT_CFS_URL . '/assets/js/editor-write-guard.js', [ 'jquery', 'heartbeat' ], ATSHIFT_CFS_VERSION, true );
+        }
         $this->head_scripts();
         wp_enqueue_script( 'jquery-powertip', ATSHIFT_CFS_URL . '/assets/js/jquery-powertip/jquery.powertip.min.js', [ 'jquery' ], ATSHIFT_CFS_VERSION );
         wp_enqueue_style( 'jquery-powertip', ATSHIFT_CFS_URL . '/assets/js/jquery-powertip/jquery.powertip.css', [], ATSHIFT_CFS_VERSION );
@@ -777,6 +868,13 @@ CFS["validation_messages"] = ' . wp_json_encode( [
 			}
         }
 
+        if ( $post_id > 0 && ! isset( $this->write_revisions[ $post_id ] ) ) {
+            Atshift_CFS_Write_Guard::clear_cache( $post_id );
+            $snapshot = Atshift_CFS_Write_Guard::snapshot( $post_id );
+            $this->write_revisions[ $post_id ] = $snapshot['field_revision'];
+            $this->native_revisions[ $post_id ] = $snapshot['native_revision'];
+        }
+
         if ( empty( $params['field_groups'] ) ) {
             $field_groups = atshift_fields_maintenance_for_custom_field_suite()->api->get_matching_groups( $post_id, true );
             $field_groups = array_keys( $field_groups );
@@ -823,6 +921,10 @@ CFS["validation_messages"] = ' . wp_json_encode( [
             'confirmation_url'      => $params['confirmation_url'],
             'front_end'             => $params['front_end'],
         ];
+        if ( $post_id > 0 ) {
+            $session_data['write_revision'] = $this->write_revisions[ $post_id ];
+            $session_data['native_revision'] = $this->native_revisions[ $post_id ];
+        }
 
         // Set the SESSION
         $this->session->set( $session_data );
@@ -1088,6 +1190,10 @@ CFS["validation_messages"] = ' . wp_json_encode( [
         ?>
         <input type="hidden" name="cfs[save]" value="<?php echo esc_attr( wp_create_nonce( 'atshift_cfs_save_input' ) ); ?>" />
         <input type="hidden" name="cfs[session_id]" value="<?php echo esc_attr( $this->session->session_id ); ?>" />
+        <?php if ( $post_id > 0 ) : ?>
+        <input type="hidden" name="cfs[write_revision]" value="<?php echo esc_attr( $this->write_revisions[ $post_id ] ); ?>" />
+        <input type="hidden" name="cfs[native_revision]" value="<?php echo esc_attr( $this->native_revisions[ $post_id ] ); ?>" />
+        <?php endif; ?>
 
         <?php if ( false !== $params['front_end'] ) : ?>
 

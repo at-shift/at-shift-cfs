@@ -303,26 +303,24 @@ class Atshift_CFS_wp_category extends Atshift_CFS_field
         $taxonomy = get_taxonomy( $taxonomy_name );
 
         if ( 0 < $post_id && $taxonomy && current_user_can( 'edit_post', $post_id ) && current_user_can( $taxonomy->cap->assign_terms ) ) {
-            $term_ids = array_values( array_filter( array_map( 'absint', (array) $value ) ) );
-            $default_term_id = $this->get_default_term_id( $taxonomy_name );
-            $auto_select_parents = 0 < (int) $this->get_option( $field, 'auto_select_parents', 1 );
-
-            if ( empty( $term_ids ) && 0 < $default_term_id ) {
-                $term_ids = [ $default_term_id ];
-            }
-
-            if ( $auto_select_parents ) {
-                $term_ids = $this->include_parent_terms( $term_ids, $taxonomy_name );
-            }
-
-            if ( $this->should_remove_default_term( $default_term_id, $term_ids, $taxonomy_name, $field ) ) {
-                $term_ids = array_values( array_diff( $term_ids, [ $default_term_id ] ) );
-            }
-
-            wp_set_post_terms( $post_id, $term_ids, $taxonomy_name, false );
+            wp_set_post_terms( $post_id, $this->normalize_selection( $value, $field ), $taxonomy_name, false );
         }
 
         return [];
+    }
+
+    public function normalize_selection( $value, $field = null ) {
+        $taxonomy_name = $this->get_taxonomy_name( $field );
+        $term_ids = array_values( array_filter( array_map( 'absint', (array) $value ) ) );
+        $default_term_id = $this->get_default_term_id( $taxonomy_name );
+        if ( empty( $term_ids ) && 0 < $default_term_id ) { $term_ids = [ $default_term_id ]; }
+        if ( 0 < (int) $this->get_option( $field, 'auto_select_parents', 1 ) ) {
+            $term_ids = $this->include_parent_terms( $term_ids, $taxonomy_name );
+        }
+        if ( $this->should_remove_default_term( $default_term_id, $term_ids, $taxonomy_name, $field ) ) {
+            $term_ids = array_values( array_diff( $term_ids, [ $default_term_id ] ) );
+        }
+        return $term_ids;
     }
 
 

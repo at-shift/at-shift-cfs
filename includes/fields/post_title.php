@@ -112,7 +112,7 @@ class Atshift_CFS_post_title extends Atshift_CFS_field
                         }
                     }
 
-                    if (editor && 'function' === typeof editor.editPost && currentTitle !== title) {
+                    if (editor && 'function' === typeof editor.editPost && selector && 'function' === typeof selector.getCurrentPostType && selector.getCurrentPostType() && currentTitle !== title) {
                         editor.editPost({ title: title });
                     }
                 }
@@ -162,7 +162,7 @@ class Atshift_CFS_post_title extends Atshift_CFS_field
     }
 
 
-    protected function current_user_can_edit_title( $post_id, $field = null ) {
+    public function current_user_can_edit_title( $post_id, $field = null ) {
         $post_id = absint( $post_id );
 
         if ( 1 > $post_id || ! current_user_can( 'edit_post', $post_id ) ) {

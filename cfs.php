@@ -6,7 +6,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 /*
 Plugin Name: atshift Fields (Maintenance for Custom Field Suite)
 Description: This plugin is a maintained and extended version of Custom Field Suite that adds more effective and flexible input fields to WordPress edit screens.
-Version: 3.0.8
+Version: 3.1.0
 Author: @shift
 Author URI: https://cfs.at-shift.net/
 Text Domain: atshift-fields-maintenance-for-custom-field-suite
@@ -125,7 +125,7 @@ class Atshift_Fields_Maintenance_For_Custom_Field_Suite
         self::$instance = $this;
 
         // setup variables
-        define( 'ATSHIFT_CFS_VERSION', '3.0.8' );
+        define( 'ATSHIFT_CFS_VERSION', '3.1.0' );
         define( 'ATSHIFT_CFS_DIR', dirname( __FILE__ ) );
         define( 'ATSHIFT_CFS_URL', plugins_url( '', __FILE__ ) );
         define( 'ATSHIFT_CFS_FIELD_GROUP_POST_TYPE', 'atshift_cfs' );
@@ -153,6 +153,15 @@ class Atshift_Fields_Maintenance_For_Custom_Field_Suite
 
         // get the gears turning
         include( ATSHIFT_CFS_DIR . '/includes/init.php' );
+        include( ATSHIFT_CFS_DIR . '/includes/ai-store.php' );
+        include( ATSHIFT_CFS_DIR . '/includes/ai-values.php' );
+        include( ATSHIFT_CFS_DIR . '/includes/ai-native.php' );
+        include( ATSHIFT_CFS_DIR . '/includes/editor-write-guard.php' );
+        include( ATSHIFT_CFS_DIR . '/includes/ai-service.php' );
+        include( ATSHIFT_CFS_DIR . '/includes/ai-settings.php' );
+        include( ATSHIFT_CFS_DIR . '/includes/ai-inputs.php' );
+        include( ATSHIFT_CFS_DIR . '/includes/ai-publication.php' );
+        include( ATSHIFT_CFS_DIR . '/includes/abilities.php' );
     }
 
 

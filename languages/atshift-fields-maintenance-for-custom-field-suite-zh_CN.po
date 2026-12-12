@@ -55,8 +55,7 @@ msgstr ""
 
 #: ../templates/admin_head.php:50
 #, fuzzy
-msgid ""
-"Tabs and conditional groups cannot be placed inside a Conditional Group."
+msgid "Tabs and conditional groups cannot be placed inside a Conditional Group."
 msgstr "选项卡、循环和横向分组不能放在横向分组内。"
 
 #: ../includes/field.php:16 ../includes/fields/text.php:8
@@ -188,9 +187,7 @@ msgstr "Add Row"
 msgid "Limits"
 msgstr "限制"
 
-msgid ""
-"Minimum sets the fewest terms that can be selected. Maximum sets the most "
-"terms that can be selected."
+msgid "Minimum sets the fewest terms that can be selected. Maximum sets the most terms that can be selected."
 msgstr "最小值设置可选择的最少术语数。最大值设置可选择的最多术语数。"
 
 #: ../includes/fields/relationship.php:8
@@ -424,9 +421,7 @@ msgid "Name"
 msgstr "名称"
 
 #: ../templates/field_html.php:42
-msgid ""
-"The field name is passed into get() to retrieve values. Use only lowercase "
-"letters, numbers, and underscores."
+msgid "The field name is passed into get() to retrieve values. Use only lowercase letters, numbers, and underscores."
 msgstr "使用 get() 获取字段值.字段名称只能使用小写字母,数字和下划线."
 
 #: ../templates/field_html.php:49
@@ -485,9 +480,7 @@ msgid "Native Editor Display Settings"
 msgstr "显示设置"
 
 #: ../templates/meta_box_extras.php:298
-msgid ""
-"These settings hide native WordPress editor sections for matching posts, "
-"regardless of where this field group is displayed."
+msgid "These settings hide native WordPress editor sections for matching posts, regardless of where this field group is displayed."
 msgstr ""
 
 #  msgid "Use This File"
@@ -505,9 +498,7 @@ msgstr ""
 #  msgid "Learn more"
 #  msgstr "了解更多"
 #: ../templates/meta_box_extras.php:64
-msgid ""
-"Hide the content editor (also hides the Gutenberg / block editor for "
-"matching posts)"
+msgid "Hide the content editor (also hides the Gutenberg / block editor for matching posts)"
 msgstr "隐藏内容编辑器（也会在匹配的文章中隐藏 Gutenberg / 区块编辑器）"
 
 #: ../templates/meta_box_extras.php:78
@@ -519,9 +510,7 @@ msgid "Force the post edit screen layout to 1 column"
 msgstr ""
 
 #: ../templates/meta_box_extras.php:309
-msgid ""
-"Third-party side meta boxes are not hidden; in the 1-column layout, they "
-"appear below the main editor area."
+msgid "Third-party side meta boxes are not hidden; in the 1-column layout, they appear below the main editor area."
 msgstr ""
 
 #: ../templates/meta_box_extras.php:93
@@ -697,9 +686,7 @@ msgid "Export"
 msgstr "导出"
 
 #: ../templates/page_tools.php:96
-msgid ""
-"Select the field groups you want to export, press the button, then save the "
-"displayed code. You can select multiple items."
+msgid "Select the field groups you want to export, press the button, then save the displayed code. You can select multiple items."
 msgstr "选择要导出的字段组，点击按钮，然后保存显示的代码。可以选择多个项目。"
 
 #: ../templates/page_tools.php:112
@@ -711,9 +698,7 @@ msgid "Import"
 msgstr "导入"
 
 #: ../templates/page_tools.php:122
-msgid ""
-"Paste the exported field group code into the input field below, then press "
-"the button."
+msgid "Paste the exported field group code into the input field below, then press the button."
 msgstr "将已导出的字段组代码粘贴到下面的输入框中，然后点击按钮。"
 
 #: ../templates/page_tools.php:125
@@ -776,11 +761,8 @@ msgstr "单选按钮"
 msgid "Select2"
 msgstr "Select2"
 
-msgid ""
-"Displays the select field with Select2. This makes long choice lists easier "
-"to search and select on edit screens."
-msgstr ""
-"使用 Select2 显示选择字段。在编辑页面中，长选项列表会更容易搜索和选择。"
+msgid "Displays the select field with Select2. This makes long choice lists easier to search and select on edit screens."
+msgstr "使用 Select2 显示选择字段。在编辑页面中，长选项列表会更容易搜索和选择。"
 
 #: ../includes/fields/select.php:142
 msgid "Render this field with Select2"
@@ -803,9 +785,7 @@ msgid "Limit terms to the following taxonomies"
 msgstr "将项目限制为以下分类法"
 
 #: ../includes/form.php:247
-msgid ""
-"One (or more) of your fields had validation errors. More information is "
-"available below."
+msgid "One (or more) of your fields had validation errors. More information is available below."
 msgstr "一个或多个字段存在验证错误。更多信息如下。"
 
 #: ../includes/form.php:444
@@ -840,12 +820,8 @@ msgstr "Number"
 msgid "Number Settings"
 msgstr "Number Settings"
 
-msgid ""
-"Minimum sets the lowest allowed value. Maximum sets the highest allowed "
-"value. Step sets the allowed interval between values, such as 1, 0.1, or 5."
-msgstr ""
-"最小值设置允许输入的最低值。最大值设置允许输入的最高值。间隔设置数值之间允许"
-"的步进，例如 1、0.1 或 5。"
+msgid "Minimum sets the lowest allowed value. Maximum sets the highest allowed value. Step sets the allowed interval between values, such as 1, 0.1, or 5."
+msgstr "最小值设置允许输入的最低值。最大值设置允许输入的最高值。间隔设置数值之间允许的步进，例如 1、0.1 或 5。"
 
 msgid "Minimum"
 msgstr "最小值"
@@ -951,9 +927,7 @@ msgstr "您没有权限更改原生标题。"
 msgid "Allowed User Role Groups"
 msgstr "允许的用户角色组"
 
-msgid ""
-"Select the roles that can change the native title. Leave blank to allow any "
-"user role that can edit the post."
+msgid "Select the roles that can change the native title. Leave blank to allow any user role that can edit the post."
 msgstr "选择可以更改原生标题的角色。留空则允许任何可以编辑该文章的用户角色。"
 
 msgid "Leave blank to allow any role that can edit this post"
@@ -998,21 +972,11 @@ msgstr "选择子分类时也会选择其父分类"
 msgid "CFS placement warning:"
 msgstr "CFS 位置规则警告："
 
-msgid ""
-"This field group has no placement rules. It will appear on all editable post "
-"screens, so set a Post Type or another placement rule unless that is "
-"intentional."
-msgstr ""
-"此字段组没有位置规则。它可能匹配所有可编辑的文章页面，因此除非这是有意设置，"
-"请指定文章类型或其他位置规则。"
+msgid "This field group has no placement rules. It will appear on all editable post screens, so set a Post Type or another placement rule unless that is intentional."
+msgstr "此字段组没有位置规则。它可能匹配所有可编辑的文章页面，因此除非这是有意设置，请指定文章类型或其他位置规则。"
 
-msgid ""
-"Saved, but this field group has no placement rules. It will appear on all "
-"editable post screens, so set a Post Type or another placement rule unless "
-"that is intentional."
-msgstr ""
-"已保存，但此字段组没有位置规则。它可能匹配所有可编辑的文章页面，因此除非这是"
-"有意设置，请指定文章类型或其他位置规则。"
+msgid "Saved, but this field group has no placement rules. It will appear on all editable post screens, so set a Post Type or another placement rule unless that is intentional."
+msgstr "已保存，但此字段组没有位置规则。它可能匹配所有可编辑的文章页面，因此除非这是有意设置，请指定文章类型或其他位置规则。"
 
 msgid "No placement rules"
 msgstr "没有位置规则"
@@ -1052,9 +1016,7 @@ msgstr ""
 msgid "Add fields to each empty condition."
 msgstr ""
 
-msgid ""
-"Tabs, loops, and horizontal groups cannot be placed inside a horizontal "
-"group."
+msgid "Tabs, loops, and horizontal groups cannot be placed inside a horizontal group."
 msgstr "选项卡、循环和横向分组不能放在横向分组内。"
 
 msgid "Code View"
@@ -1063,13 +1025,8 @@ msgstr "代码视图"
 msgid "Shortcode"
 msgstr "短代码"
 
-msgid ""
-"A meta box is a settings or input box added to the WordPress post edit "
-"screen by a third-party plugin. This field is only for repositioning and "
-"moving a third-party meta box into an atshift Fields field group."
-msgstr ""
-"Meta Box 是由第三方插件添加到 WordPress 文章编辑界面的设置或输入框。此字段仅"
-"用于将第三方 Meta Box 重新放置或移动到 atshift Fields 字段组中。"
+msgid "A meta box is a settings or input box added to the WordPress post edit screen by a third-party plugin. This field is only for repositioning and moving a third-party meta box into an atshift Fields field group."
+msgstr "Meta Box 是由第三方插件添加到 WordPress 文章编辑界面的设置或输入框。此字段仅用于将第三方 Meta Box 重新放置或移动到 atshift Fields 字段组中。"
 
 msgid "Classic Meta Box Placement"
 msgstr "经典 Meta Box 放置"
@@ -1089,17 +1046,10 @@ msgstr "此 Meta Box 已放置在另一个位置。"
 msgid "Meta Box ID"
 msgstr "Meta Box ID"
 
-msgid ""
-"Detect a classic third-party meta box from the post types selected in "
-"Placement Rules, or enter its HTML source id manually. The original plugin "
-"keeps handling saving."
-msgstr ""
-"从放置规则中选择的文章类型检测经典第三方 Meta Box，或手动输入 HTML 源码中的 "
-"id。保存处理仍由原插件负责。"
+msgid "Detect a classic third-party meta box from the post types selected in Placement Rules, or enter its HTML source id manually. The original plugin keeps handling saving."
+msgstr "从放置规则中选择的文章类型检测经典第三方 Meta Box，或手动输入 HTML 源码中的 id。保存处理仍由原插件负责。"
 
-msgid ""
-"Classic meta boxes rendered in the edit screen can be moved. Block Editor-"
-"only panels are not supported."
+msgid "Classic meta boxes rendered in the edit screen can be moved. Block Editor-only panels are not supported."
 msgstr "可以移动在编辑界面中渲染的经典 Meta Box。不支持仅限区块编辑器的面板。"
 
 msgid "Display Width"
@@ -1166,12 +1116,8 @@ msgstr "已复制"
 msgid "Language"
 msgstr "语言"
 
-msgid ""
-"This plugin is a maintained and extended version of Custom Field Suite that "
-"adds more effective and flexible input fields to WordPress edit screens."
-msgstr ""
-"此插件是 Custom Field Suite 的维护与扩展版本，可在 WordPress 编辑界面中添加更"
-"高效、更灵活的输入字段。"
+msgid "This plugin is a maintained and extended version of Custom Field Suite that adds more effective and flexible input fields to WordPress edit screens."
+msgstr "此插件是 Custom Field Suite 的维护与扩展版本，可在 WordPress 编辑界面中添加更高效、更灵活的输入字段。"
 
 msgid "Accordion Group"
 msgstr "折叠分组"
@@ -1218,9 +1164,7 @@ msgid "Open by default"
 msgstr ""
 
 #, fuzzy
-msgid ""
-"Tabs, loops, accordions, conditional groups, and horizontal groups cannot be "
-"placed inside a horizontal group."
+msgid "Tabs, loops, accordions, conditional groups, and horizontal groups cannot be placed inside a horizontal group."
 msgstr "选项卡、循环和横向分组不能放在横向分组内。"
 
 #, fuzzy
@@ -1307,8 +1251,7 @@ msgstr "条件"
 msgid "This field name is duplicated. Use a unique field name."
 msgstr ""
 
-msgid ""
-"Duplicate field names found: %s. Field names must be unique before saving."
+msgid "Duplicate field names found: %s. Field names must be unique before saving."
 msgstr ""
 
 msgid "Move here"
@@ -1333,9 +1276,7 @@ msgstr "标准分类"
 msgid "Category Source"
 msgstr "分类来源"
 
-msgid ""
-"Choose the standard category or a registered Shared Taxonomy to show and "
-"save with this field."
+msgid "Choose the standard category or a registered Shared Taxonomy to show and save with this field."
 msgstr "选择标准分类或已注册的 Shared Taxonomy，用于通过此字段显示和保存。"
 
 msgid "Photo Gallery"
@@ -1365,13 +1306,8 @@ msgstr "图库 HTML"
 msgid "Gallery Display"
 msgstr "图库显示"
 
-msgid ""
-"Used when the return value is Gallery HTML. Columns sets the number of "
-"columns in the generated gallery HTML. Image file links include modal-"
-"friendly data attributes."
-msgstr ""
-"当返回值为 Gallery HTML 时使用。列数设置生成的画廊 HTML 中的列数。图片文件链"
-"接包含便于模态窗口使用的数据属性。"
+msgid "Used when the return value is Gallery HTML. Columns sets the number of columns in the generated gallery HTML. Image file links include modal-friendly data attributes."
+msgstr "当返回值为 Gallery HTML 时使用。列数设置生成的画廊 HTML 中的列数。图片文件链接包含便于模态窗口使用的数据属性。"
 
 msgid "CSS class"
 msgstr "CSS 类"
@@ -1391,13 +1327,8 @@ msgstr "选择图库图片"
 msgid "After input"
 msgstr "显示在输入框后"
 
-msgid ""
-"Shown after the input on edit screens. Use this for short units or "
-"separators such as kg, %, or ~. This text is not included in saved values or "
-"front-end output."
-msgstr ""
-"在编辑页面的输入框后显示。可用于 kg、%、~ 等简短单位或分隔符。此文本不会包含"
-"在保存值或前端输出中。"
+msgid "Shown after the input on edit screens. Use this for short units or separators such as kg, %, or ~. This text is not included in saved values or front-end output."
+msgstr "在编辑页面的输入框后显示。可用于 kg、%、~ 等简短单位或分隔符。此文本不会包含在保存值或前端输出中。"
 
 #: ../includes/fields/gallery.php:88
 msgid "Image Size"
@@ -1424,27 +1355,19 @@ msgid "Full Size"
 msgstr "完整尺寸"
 
 #: ../includes/fields/gallery.php:142
-msgid ""
-"Minimum sets the fewest images that can be selected. Maximum sets the most "
-"images that can be selected."
+msgid "Minimum sets the fewest images that can be selected. Maximum sets the most images that can be selected."
 msgstr "最小值设置可选择的最少图片数。最大值设置可选择的最多图片数。"
 
 #: ../includes/fields/loop.php:93
-msgid ""
-"Minimum sets the fewest rows that can be added. Maximum sets the most rows "
-"that can be added."
+msgid "Minimum sets the fewest rows that can be added. Maximum sets the most rows that can be added."
 msgstr "最小值设置可添加的最少行数。最大值设置可添加的最多行数。"
 
 #: ../includes/fields/relationship.php:125
-msgid ""
-"Minimum sets the fewest related items that can be selected. Maximum sets the "
-"most related items that can be selected."
+msgid "Minimum sets the fewest related items that can be selected. Maximum sets the most related items that can be selected."
 msgstr "最小值设置可选择的最少关联项目数。最大值设置可选择的最多关联项目数。"
 
 #: ../includes/fields/user.php:74
-msgid ""
-"Minimum sets the fewest users that can be selected. Maximum sets the most "
-"users that can be selected."
+msgid "Minimum sets the fewest users that can be selected. Maximum sets the most users that can be selected."
 msgstr "最小值设置可选择的最少用户数。最大值设置可选择的最多用户数。"
 
 #: ../includes/fields/true_false.php:37
@@ -1556,9 +1479,7 @@ msgid "Save / Publish Settings"
 msgstr "保存 / 发布设置"
 
 #: includes/fields/post_publish.php
-msgid ""
-"Choose which native WordPress save and publish controls are shown in this "
-"field."
+msgid "Choose which native WordPress save and publish controls are shown in this field."
 msgstr "选择在此字段中显示哪些 WordPress 原生保存和发布控件。"
 
 #: includes/fields/post_publish.php
@@ -1606,12 +1527,8 @@ msgid "Allowed Trash Roles"
 msgstr "允许移至回收站的角色"
 
 #: includes/fields/post_publish.php
-msgid ""
-"Select the roles that can move posts to trash from this field. Leave blank "
-"to allow any user role that can delete the post."
-msgstr ""
-"选择可通过此字段将文章移至回收站的角色。留空则允许任何可删除该文章的用户角"
-"色。"
+msgid "Select the roles that can move posts to trash from this field. Leave blank to allow any user role that can delete the post."
+msgstr "选择可通过此字段将文章移至回收站的角色。留空则允许任何可删除该文章的用户角色。"
 
 #: includes/fields/post_publish.php
 msgid "Leave blank to allow any role that can delete this post"
@@ -1646,12 +1563,8 @@ msgid "Content Editor"
 msgstr "内容编辑器"
 
 #: includes/fields/post_content.php
-msgid ""
-"Choose how editors edit the native WordPress content. This field saves to "
-"post_content and does not use the Gutenberg / block editor."
-msgstr ""
-"选择编辑者如何编辑 WordPress 原生正文。此字段保存到 post_content，不使用 "
-"Gutenberg / 区块编辑器。"
+msgid "Choose how editors edit the native WordPress content. This field saves to post_content and does not use the Gutenberg / block editor."
+msgstr "选择编辑者如何编辑 WordPress 原生正文。此字段保存到 post_content，不使用 Gutenberg / 区块编辑器。"
 
 #: includes/fields/post_content.php
 msgid "Visual editor"
@@ -1714,11 +1627,7 @@ msgid "Change to Publish or Schedule"
 msgstr "改为发布或预约发布"
 
 #: templates/admin_head.php
-msgid ""
-"The number of input fields is large, and some field group settings may not "
-"be saved. PHP max_input_vars is commonly 1000 by default. Reduce the number "
-"of fields or increase max_input_vars in php.ini, .user.ini, .htaccess, or "
-"your server settings."
+msgid "The number of input fields is large, and some field group settings may not be saved. PHP max_input_vars is commonly 1000 by default. Reduce the number of fields or increase max_input_vars in php.ini, .user.ini, .htaccess, or your server settings."
 msgstr ""
 
 #: templates/admin_head.php
@@ -1731,12 +1640,7 @@ msgid "Hide revisions"
 msgstr ""
 
 #: includes/init.php
-msgid ""
-"The field group form exceeded the server input limit, so field settings were "
-"not saved to avoid data loss. PHP max_input_vars is commonly 1000 by "
-"default. Placement Rules and Extras were saved only if they reached the "
-"server. Reduce the number of fields or increase max_input_vars in "
-"php.ini, .user.ini, .htaccess, or your server settings."
+msgid "The field group form exceeded the server input limit, so field settings were not saved to avoid data loss. PHP max_input_vars is commonly 1000 by default. Placement Rules and Extras were saved only if they reached the server. Reduce the number of fields or increase max_input_vars in php.ini, .user.ini, .htaccess, or your server settings."
 msgstr ""
 
 #: includes/init.php
@@ -1775,8 +1679,7 @@ msgid "Show + Add category"
 msgstr "标准分类"
 
 #: includes/fields/wp_category.php
-msgid ""
-"Users must also have permission to create terms for the selected taxonomy."
+msgid "Users must also have permission to create terms for the selected taxonomy."
 msgstr ""
 
 #: includes/fields/wp_category.php
@@ -1786,12 +1689,8 @@ msgstr "允许移至回收站的角色"
 
 #: includes/fields/wp_category.php
 #, fuzzy
-msgid ""
-"Select the roles that can add categories from this field. Leave blank to "
-"allow any role that can create terms for this taxonomy."
-msgstr ""
-"选择可通过此字段将文章移至回收站的角色。留空则允许任何可删除该文章的用户角"
-"色。"
+msgid "Select the roles that can add categories from this field. Leave blank to allow any role that can create terms for this taxonomy."
+msgstr "选择可通过此字段将文章移至回收站的角色。留空则允许任何可删除该文章的用户角色。"
 
 #: includes/fields/wp_category.php
 #, fuzzy
@@ -1821,12 +1720,10 @@ msgstr "标准分类"
 msgid "You do not have permission to add categories."
 msgstr "您没有权限更改原生标题。"
 
-#~ msgid "Position"
-#~ msgstr "位置"
-
-#~ msgid "Hide the content editor"
-#~ msgstr "隐藏内容编辑器"
-
+#  msgid "Position"
+#  msgstr "位置"
+#  msgid "Hide the content editor"
+#  msgstr "隐藏内容编辑器"
 #: ../includes/fields/loop.php
 msgid "Move row up"
 msgstr "上移行"
@@ -1834,3 +1731,66 @@ msgstr "上移行"
 #: ../includes/fields/loop.php
 msgid "Move row down"
 msgstr "下移行"
+
+msgid "Field structure and revision-checked field operations."
+msgstr "字段结构及带有并发修改检查的字段操作。"
+
+msgid "AI connection"
+msgstr "AI 连接"
+
+msgid "You do not have permission to change these settings."
+msgstr "您没有权限更改这些设置。"
+
+msgid "Fields could not be saved. Another edit may have changed them. Keep a copy of your changes and reload before saving."
+msgstr "无法保存字段。字段可能已被其他编辑操作修改。请保留您的修改副本，重新加载页面后再保存。"
+
+msgid "Fields are being saved in another request. Please retry."
+msgstr "另一个请求正在保存字段。请重试。"
+
+msgid "Fields changed since they were loaded. Reload before saving."
+msgstr "字段在加载后已发生变化。请重新加载页面后再保存。"
+
+msgid "Use WordPress 6.9 or later and activate the official MCP Adapter before connecting your AI. All access is off by default and respects the connected account and applicable Fields groups."
+msgstr "连接 AI 前，请使用 WordPress 6.9 或更高版本，并启用官方 MCP Adapter。所有访问默认关闭，操作遵循所连接账户的权限和适用的 Fields 字段组。"
+
+msgid "The Abilities API or MCP Adapter is unavailable. Ordinary Fields editing is unaffected."
+msgstr "Abilities API 或 MCP Adapter 不可用。不影响 Fields 的常规编辑功能。"
+
+msgid "Enable field reading and validation"
+msgstr "启用字段读取和验证"
+
+msgid "Allow saving draft fields and Loop rows"
+msgstr "允许保存草稿字段和循环行"
+
+msgid "Allow file uploads for configured media fields"
+msgstr "允许为已配置的媒体字段上传文件"
+
+msgid "Allow term creation for configured taxonomy fields"
+msgstr "允许为已配置的分类法字段创建项目"
+
+msgid "Allow explicit publication through a configured Save / Publish field"
+msgstr "允许通过已配置的保存 / 发布字段执行明确的发布操作"
+
+msgid "Allow confirmed updates to published, private and scheduled articles"
+msgstr "允许将已确认的更改应用于已发布、私密和定时文章"
+
+msgid "Connect your AI"
+msgstr "连接您的 AI"
+
+msgid "Use HTTPS and a dedicated WordPress account with only the permissions needed. Create an application password in that account profile and enter it only in the AI client connection settings, never in a chat. The default Adapter uses HTTP Basic authentication, not a Bearer key or OAuth."
+msgstr "请使用 HTTPS 和仅具有必要权限的专用 WordPress 账户。在该账户的个人资料中创建应用程序密码，仅在 AI 客户端的连接设置中输入，切勿粘贴到聊天中。默认 Adapter 使用 HTTP Basic 身份验证，而非 Bearer 密钥或 OAuth。"
+
+msgid "Profile and application passwords"
+msgstr "个人资料和应用程序密码"
+
+msgid "Download AI guide"
+msgstr "下载 AI 操作指南"
+
+msgid "Field group setup guide"
+msgstr "字段组设置指南"
+
+msgid "Field value output reference"
+msgstr "字段值输出参考"
+
+msgid "AI connection and input guide"
+msgstr "AI 连接与输入指南"

@@ -37,6 +37,7 @@ class Atshift_CFS_init
             add_filter( 'block_categories',             [ $this, 'block_categories' ], 10, 2 );
         }
 
+        include( ATSHIFT_CFS_DIR . '/includes/write-guard.php' );
         include( ATSHIFT_CFS_DIR . '/includes/api.php' );
         include( ATSHIFT_CFS_DIR . '/includes/upgrade.php' );
         include( ATSHIFT_CFS_DIR . '/includes/field.php' );
@@ -525,7 +526,7 @@ class Atshift_CFS_init
         wp_enqueue_script(
             'atshift-cfs-block-editor',
             ATSHIFT_CFS_URL . '/assets/js/block-editor.js',
-            [ 'wp-blocks', 'wp-data', 'wp-dom-ready', 'wp-element', 'wp-i18n' ],
+            [ 'wp-blocks', 'wp-data', 'wp-dom-ready', 'wp-element', 'wp-i18n', 'wp-api-fetch', 'wp-notices' ],
             ATSHIFT_CFS_VERSION,
             true
         );
@@ -535,10 +536,12 @@ class Atshift_CFS_init
             'atshift-cfs-block-editor',
             'window.CFSBlockEditor = ' . wp_json_encode( [
                 'groups'       => $groups,
+                'postRestPath' => $post instanceof WP_Post && function_exists( 'rest_get_route_for_post' ) ? rest_get_route_for_post( $post ) : '',
                 'description'  => __( 'Displays a CFS field group.', 'atshift-fields-maintenance-for-custom-field-suite' ),
                 'fieldGroup'   => __( 'Field Group', 'atshift-fields-maintenance-for-custom-field-suite' ),
                 'fieldCount'   => __( 'Fields', 'atshift-fields-maintenance-for-custom-field-suite' ),
                 'noFields'     => __( 'No fields in this group.', 'atshift-fields-maintenance-for-custom-field-suite' ),
+                'saveConflict' => __( 'Fields could not be saved. Another edit may have changed them. Keep a copy of your changes and reload before saving.', 'atshift-fields-maintenance-for-custom-field-suite' ),
                 'category'     => ATSHIFT_CFS_BLOCK_CATEGORY,
                 'hidePanels'   => array_values( array_unique( $hide_panels ) ),
             ] ) . ';',

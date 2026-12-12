@@ -55,10 +55,8 @@ msgstr ""
 
 #: ../templates/admin_head.php:50
 #, fuzzy
-msgid ""
-"Tabs and conditional groups cannot be placed inside a Conditional Group."
-msgstr ""
-"Sekmeler, donguler ve yatay gruplar bir yatay grubun icine yerlestirilemez."
+msgid "Tabs and conditional groups cannot be placed inside a Conditional Group."
+msgstr "Sekmeler, donguler ve yatay gruplar bir yatay grubun icine yerlestirilemez."
 
 #: ../includes/field.php:16 ../includes/fields/text.php:8
 msgid "Text"
@@ -189,12 +187,8 @@ msgstr "Yeni Ekle"
 msgid "Limits"
 msgstr "Limitler"
 
-msgid ""
-"Minimum sets the fewest terms that can be selected. Maximum sets the most "
-"terms that can be selected."
-msgstr ""
-"Minimum, seçilebilecek en az terim sayısını belirler. Maksimum, "
-"seçilebilecek en fazla terim sayısını belirler."
+msgid "Minimum sets the fewest terms that can be selected. Maximum sets the most terms that can be selected."
+msgstr "Minimum, seçilebilecek en az terim sayısını belirler. Maksimum, seçilebilecek en fazla terim sayısını belirler."
 
 #: ../includes/fields/relationship.php:8
 msgid "Relationship"
@@ -427,9 +421,7 @@ msgid "Name"
 msgstr "İsim (kodu)"
 
 #: ../templates/field_html.php:42
-msgid ""
-"The field name is passed into get() to retrieve values. Use only lowercase "
-"letters, numbers, and underscores."
+msgid "The field name is passed into get() to retrieve values. Use only lowercase letters, numbers, and underscores."
 msgstr "Kod kısmında kullanılacak"
 
 #: ../templates/field_html.php:49
@@ -488,9 +480,7 @@ msgid "Native Editor Display Settings"
 msgstr "Ekran Ayarları"
 
 #: ../templates/meta_box_extras.php:298
-msgid ""
-"These settings hide native WordPress editor sections for matching posts, "
-"regardless of where this field group is displayed."
+msgid "These settings hide native WordPress editor sections for matching posts, regardless of where this field group is displayed."
 msgstr ""
 
 #  msgid "Use This File"
@@ -525,12 +515,8 @@ msgstr ""
 #  msgid "Post Title"
 #  msgstr "Yazı Başlığı"
 #: ../templates/meta_box_extras.php:64
-msgid ""
-"Hide the content editor (also hides the Gutenberg / block editor for "
-"matching posts)"
-msgstr ""
-"İçerik düzenleyiciyi gizle (eşleşen yazılarda Gutenberg / blok düzenleyiciyi "
-"de gizler)"
+msgid "Hide the content editor (also hides the Gutenberg / block editor for matching posts)"
+msgstr "İçerik düzenleyiciyi gizle (eşleşen yazılarda Gutenberg / blok düzenleyiciyi de gizler)"
 
 #: ../templates/meta_box_extras.php:78
 msgid "Hide page attributes"
@@ -541,9 +527,7 @@ msgid "Force the post edit screen layout to 1 column"
 msgstr ""
 
 #: ../templates/meta_box_extras.php:309
-msgid ""
-"Third-party side meta boxes are not hidden; in the 1-column layout, they "
-"appear below the main editor area."
+msgid "Third-party side meta boxes are not hidden; in the 1-column layout, they appear below the main editor area."
 msgstr ""
 
 #: ../templates/meta_box_extras.php:93
@@ -719,12 +703,8 @@ msgid "Export"
 msgstr "Dışa Aktar"
 
 #: ../templates/page_tools.php:96
-msgid ""
-"Select the field groups you want to export, press the button, then save the "
-"displayed code. You can select multiple items."
-msgstr ""
-"Dışa aktarmak istediğiniz alan gruplarını seçin, düğmeye basın ve "
-"görüntülenen kodu kaydedin. Birden fazla öğe seçebilirsiniz."
+msgid "Select the field groups you want to export, press the button, then save the displayed code. You can select multiple items."
+msgstr "Dışa aktarmak istediğiniz alan gruplarını seçin, düğmeye basın ve görüntülenen kodu kaydedin. Birden fazla öğe seçebilirsiniz."
 
 #: ../templates/page_tools.php:112
 msgid "Export Code"
@@ -735,12 +715,8 @@ msgid "Import"
 msgstr "İçe Aktar"
 
 #: ../templates/page_tools.php:122
-msgid ""
-"Paste the exported field group code into the input field below, then press "
-"the button."
-msgstr ""
-"Dışa aktardığınız alan grubu kodunu aşağıdaki giriş alanına yapıştırın ve "
-"düğmeye basın."
+msgid "Paste the exported field group code into the input field below, then press the button."
+msgstr "Dışa aktardığınız alan grubu kodunu aşağıdaki giriş alanına yapıştırın ve düğmeye basın."
 
 #: ../templates/page_tools.php:125
 msgid "Import Code"
@@ -760,9 +736,7 @@ msgstr "Sıfırla ve devre dışı bırak."
 
 #: ../templates/page_tools.php:123
 msgid "This will delete all at-shift CFS data and deactivate the plugin."
-msgstr ""
-"Bu işlem tüm at-shift CFS verilerini tamamen siler, eklentiyi devre dışı "
-"bırakır ve sıfırlar."
+msgstr "Bu işlem tüm at-shift CFS verilerini tamamen siler, eklentiyi devre dışı bırakır ve sıfırlar."
 
 #: ../templates/page_tools.php:24
 msgid "This will delete all at-shift CFS data. Are you sure?"
@@ -804,12 +778,8 @@ msgstr "Radyo düğmesi"
 msgid "Select2"
 msgstr "Select2"
 
-msgid ""
-"Displays the select field with Select2. This makes long choice lists easier "
-"to search and select on edit screens."
-msgstr ""
-"Seçim alanını Select2 ile gösterir. Bu, düzenleme ekranlarında uzun seçenek "
-"listelerinde arama ve seçim yapmayı kolaylaştırır."
+msgid "Displays the select field with Select2. This makes long choice lists easier to search and select on edit screens."
+msgstr "Seçim alanını Select2 ile gösterir. Bu, düzenleme ekranlarında uzun seçenek listelerinde arama ve seçim yapmayı kolaylaştırır."
 
 #: ../includes/fields/select.php:142
 msgid "Render this field with Select2"
@@ -832,12 +802,8 @@ msgid "Limit terms to the following taxonomies"
 msgstr "Terimleri aşağıdaki taksonomilerle sınırla"
 
 #: ../includes/form.php:247
-msgid ""
-"One (or more) of your fields had validation errors. More information is "
-"available below."
-msgstr ""
-"Alanlarınızdan birinde veya daha fazlasında doğrulama hataları var. Daha "
-"fazla bilgi aşağıda yer almaktadır."
+msgid "One (or more) of your fields had validation errors. More information is available below."
+msgstr "Alanlarınızdan birinde veya daha fazlasında doğrulama hataları var. Daha fazla bilgi aşağıda yer almaktadır."
 
 #: ../includes/form.php:444
 msgid "Toggle row visibility"
@@ -871,13 +837,8 @@ msgstr "Number"
 msgid "Number Settings"
 msgstr "Number Settings"
 
-msgid ""
-"Minimum sets the lowest allowed value. Maximum sets the highest allowed "
-"value. Step sets the allowed interval between values, such as 1, 0.1, or 5."
-msgstr ""
-"Minimum, izin verilen en düşük değeri belirler. Maksimum, izin verilen en "
-"yüksek değeri belirler. Adım, değerler arasındaki izin verilen aralığı "
-"belirler; örneğin 1, 0.1 veya 5."
+msgid "Minimum sets the lowest allowed value. Maximum sets the highest allowed value. Step sets the allowed interval between values, such as 1, 0.1, or 5."
+msgstr "Minimum, izin verilen en düşük değeri belirler. Maksimum, izin verilen en yüksek değeri belirler. Adım, değerler arasındaki izin verilen aralığı belirler; örneğin 1, 0.1 veya 5."
 
 msgid "Minimum"
 msgstr "Minimum"
@@ -983,16 +944,11 @@ msgstr "Yerel başlığı değiştirme izniniz yok."
 msgid "Allowed User Role Groups"
 msgstr "İzin verilen kullanıcı rol grupları"
 
-msgid ""
-"Select the roles that can change the native title. Leave blank to allow any "
-"user role that can edit the post."
-msgstr ""
-"Yerel başlığı değiştirebilecek rolleri seçin. Yazıyı düzenleyebilen herhangi "
-"bir kullanıcı rolüne izin vermek için boş bırakın."
+msgid "Select the roles that can change the native title. Leave blank to allow any user role that can edit the post."
+msgstr "Yerel başlığı değiştirebilecek rolleri seçin. Yazıyı düzenleyebilen herhangi bir kullanıcı rolüne izin vermek için boş bırakın."
 
 msgid "Leave blank to allow any role that can edit this post"
-msgstr ""
-"Bu yazıyı düzenleyebilen herhangi bir role izin vermek için boş bırakın"
+msgstr "Bu yazıyı düzenleyebilen herhangi bir role izin vermek için boş bırakın"
 
 msgid "Post Categories"
 msgstr "Yazi kategorileri"
@@ -1033,23 +989,11 @@ msgstr "Bir alt kategori secildiginde ust kategorileri de secilir"
 msgid "CFS placement warning:"
 msgstr "CFS yerlesim uyarisi:"
 
-msgid ""
-"This field group has no placement rules. It will appear on all editable post "
-"screens, so set a Post Type or another placement rule unless that is "
-"intentional."
-msgstr ""
-"Bu alan grubunun yerlesim kurali yok. Duzenlenebilir tum yazi ekranlariyla "
-"eslesebilir; bu kasitli degilse bir yazi turu veya baska bir yerlesim kurali "
-"belirleyin."
+msgid "This field group has no placement rules. It will appear on all editable post screens, so set a Post Type or another placement rule unless that is intentional."
+msgstr "Bu alan grubunun yerlesim kurali yok. Duzenlenebilir tum yazi ekranlariyla eslesebilir; bu kasitli degilse bir yazi turu veya baska bir yerlesim kurali belirleyin."
 
-msgid ""
-"Saved, but this field group has no placement rules. It will appear on all "
-"editable post screens, so set a Post Type or another placement rule unless "
-"that is intentional."
-msgstr ""
-"Kaydedildi, ancak bu alan grubunun yerlesim kurali yok. Duzenlenebilir tum "
-"yazi ekranlariyla eslesebilir; bu kasitli degilse bir yazi turu veya baska "
-"bir yerlesim kurali belirleyin."
+msgid "Saved, but this field group has no placement rules. It will appear on all editable post screens, so set a Post Type or another placement rule unless that is intentional."
+msgstr "Kaydedildi, ancak bu alan grubunun yerlesim kurali yok. Duzenlenebilir tum yazi ekranlariyla eslesebilir; bu kasitli degilse bir yazi turu veya baska bir yerlesim kurali belirleyin."
 
 msgid "No placement rules"
 msgstr "Yerlesim kurali yok"
@@ -1089,11 +1033,8 @@ msgstr ""
 msgid "Add fields to each empty condition."
 msgstr ""
 
-msgid ""
-"Tabs, loops, and horizontal groups cannot be placed inside a horizontal "
-"group."
-msgstr ""
-"Sekmeler, donguler ve yatay gruplar bir yatay grubun icine yerlestirilemez."
+msgid "Tabs, loops, and horizontal groups cannot be placed inside a horizontal group."
+msgstr "Sekmeler, donguler ve yatay gruplar bir yatay grubun icine yerlestirilemez."
 
 msgid "Code View"
 msgstr "Kod gorunumu"
@@ -1101,15 +1042,8 @@ msgstr "Kod gorunumu"
 msgid "Shortcode"
 msgstr "Kısa kod"
 
-msgid ""
-"A meta box is a settings or input box added to the WordPress post edit "
-"screen by a third-party plugin. This field is only for repositioning and "
-"moving a third-party meta box into an atshift Fields field group."
-msgstr ""
-"Meta kutusu, ucuncu taraf bir eklenti tarafindan WordPress yazi duzenleme "
-"ekranina eklenen bir ayar veya giris kutusudur. Bu alan yalnizca ucuncu "
-"taraf bir meta kutusunu atshift Fields alan grubunun icine yeniden "
-"konumlandirmak ve tasimak icindir."
+msgid "A meta box is a settings or input box added to the WordPress post edit screen by a third-party plugin. This field is only for repositioning and moving a third-party meta box into an atshift Fields field group."
+msgstr "Meta kutusu, ucuncu taraf bir eklenti tarafindan WordPress yazi duzenleme ekranina eklenen bir ayar veya giris kutusudur. Bu alan yalnizca ucuncu taraf bir meta kutusunu atshift Fields alan grubunun icine yeniden konumlandirmak ve tasimak icindir."
 
 msgid "Classic Meta Box Placement"
 msgstr "Klasik meta kutusu yerlestirme"
@@ -1129,21 +1063,11 @@ msgstr "Bu meta kutusu zaten baska bir yuvaya yerlestirilmis."
 msgid "Meta Box ID"
 msgstr "Meta kutusu ID'si"
 
-msgid ""
-"Detect a classic third-party meta box from the post types selected in "
-"Placement Rules, or enter its HTML source id manually. The original plugin "
-"keeps handling saving."
-msgstr ""
-"Yerlestirme Kurallarinda secilen yazi turlerinden klasik bir ucuncu taraf "
-"meta kutusu algilayin veya HTML kaynak kodundaki id'sini elle girin. "
-"Kaydetme islemini ozgun eklenti yurutmeye devam eder."
+msgid "Detect a classic third-party meta box from the post types selected in Placement Rules, or enter its HTML source id manually. The original plugin keeps handling saving."
+msgstr "Yerlestirme Kurallarinda secilen yazi turlerinden klasik bir ucuncu taraf meta kutusu algilayin veya HTML kaynak kodundaki id'sini elle girin. Kaydetme islemini ozgun eklenti yurutmeye devam eder."
 
-msgid ""
-"Classic meta boxes rendered in the edit screen can be moved. Block Editor-"
-"only panels are not supported."
-msgstr ""
-"Duzenleme ekraninda olusturulan klasik meta kutulari tasinabilir. Yalnizca "
-"Blok Duzenleyici panelleri desteklenmez."
+msgid "Classic meta boxes rendered in the edit screen can be moved. Block Editor-only panels are not supported."
+msgstr "Duzenleme ekraninda olusturulan klasik meta kutulari tasinabilir. Yalnizca Blok Duzenleyici panelleri desteklenmez."
 
 msgid "Display Width"
 msgstr "Goruntuleme genisligi"
@@ -1209,12 +1133,8 @@ msgstr "Kopyalandi"
 msgid "Language"
 msgstr "Dil"
 
-msgid ""
-"This plugin is a maintained and extended version of Custom Field Suite that "
-"adds more effective and flexible input fields to WordPress edit screens."
-msgstr ""
-"Bu eklenti, WordPress düzenleme ekranlarına daha etkili ve esnek giriş "
-"alanları ekleyen Custom Field Suite'in bakım ve genişletilmiş sürümüdür."
+msgid "This plugin is a maintained and extended version of Custom Field Suite that adds more effective and flexible input fields to WordPress edit screens."
+msgstr "Bu eklenti, WordPress düzenleme ekranlarına daha etkili ve esnek giriş alanları ekleyen Custom Field Suite'in bakım ve genişletilmiş sürümüdür."
 
 msgid "Accordion Group"
 msgstr "Akordeon grubu"
@@ -1261,16 +1181,12 @@ msgid "Open by default"
 msgstr ""
 
 #, fuzzy
-msgid ""
-"Tabs, loops, accordions, conditional groups, and horizontal groups cannot be "
-"placed inside a horizontal group."
-msgstr ""
-"Sekmeler, donguler ve yatay gruplar bir yatay grubun icine yerlestirilemez."
+msgid "Tabs, loops, accordions, conditional groups, and horizontal groups cannot be placed inside a horizontal group."
+msgstr "Sekmeler, donguler ve yatay gruplar bir yatay grubun icine yerlestirilemez."
 
 #, fuzzy
 msgid "Tabs cannot be placed inside an accordion."
-msgstr ""
-"Sekmeler, donguler ve yatay gruplar bir yatay grubun icine yerlestirilemez."
+msgstr "Sekmeler, donguler ve yatay gruplar bir yatay grubun icine yerlestirilemez."
 
 #, fuzzy
 msgid "Please enter a value"
@@ -1352,8 +1268,7 @@ msgstr "Koşul"
 msgid "This field name is duplicated. Use a unique field name."
 msgstr ""
 
-msgid ""
-"Duplicate field names found: %s. Field names must be unique before saving."
+msgid "Duplicate field names found: %s. Field names must be unique before saving."
 msgstr ""
 
 msgid "Move here"
@@ -1378,12 +1293,8 @@ msgstr "Standart Kategori"
 msgid "Category Source"
 msgstr "Kategori kaynagi"
 
-msgid ""
-"Choose the standard category or a registered Shared Taxonomy to show and "
-"save with this field."
-msgstr ""
-"Bu alanla gosterilip kaydedilecek standart kategoriyi veya kayitli bir "
-"Shared Taxonomy secin."
+msgid "Choose the standard category or a registered Shared Taxonomy to show and save with this field."
+msgstr "Bu alanla gosterilip kaydedilecek standart kategoriyi veya kayitli bir Shared Taxonomy secin."
 
 msgid "Photo Gallery"
 msgstr "Fotograf Galerisi"
@@ -1412,14 +1323,8 @@ msgstr "Galeri HTML'i"
 msgid "Gallery Display"
 msgstr "Galeri Gorunumu"
 
-msgid ""
-"Used when the return value is Gallery HTML. Columns sets the number of "
-"columns in the generated gallery HTML. Image file links include modal-"
-"friendly data attributes."
-msgstr ""
-"Dönüş değeri Gallery HTML olduğunda kullanılır. Sütunlar, oluşturulan galeri "
-"HTML’indeki sütun sayısını belirler. Görsel dosyası bağlantıları, modal "
-"kullanımı için uygun veri öznitelikleri içerir."
+msgid "Used when the return value is Gallery HTML. Columns sets the number of columns in the generated gallery HTML. Image file links include modal-friendly data attributes."
+msgstr "Dönüş değeri Gallery HTML olduğunda kullanılır. Sütunlar, oluşturulan galeri HTML’indeki sütun sayısını belirler. Görsel dosyası bağlantıları, modal kullanımı için uygun veri öznitelikleri içerir."
 
 msgid "CSS class"
 msgstr "CSS sinifi"
@@ -1439,14 +1344,8 @@ msgstr "Galeri gorsellerini sec"
 msgid "After input"
 msgstr "Giriş alanından sonra"
 
-msgid ""
-"Shown after the input on edit screens. Use this for short units or "
-"separators such as kg, %, or ~. This text is not included in saved values or "
-"front-end output."
-msgstr ""
-"Düzenleme ekranlarında giriş alanından sonra gösterilir. kg, %, veya ~ gibi "
-"kısa birimler ya da ayırıcılar için kullanın. Bu metin kaydedilen değerlere "
-"veya ön uç çıktısına dahil edilmez."
+msgid "Shown after the input on edit screens. Use this for short units or separators such as kg, %, or ~. This text is not included in saved values or front-end output."
+msgstr "Düzenleme ekranlarında giriş alanından sonra gösterilir. kg, %, veya ~ gibi kısa birimler ya da ayırıcılar için kullanın. Bu metin kaydedilen değerlere veya ön uç çıktısına dahil edilmez."
 
 #: ../includes/fields/gallery.php:88
 msgid "Image Size"
@@ -1473,36 +1372,20 @@ msgid "Full Size"
 msgstr "Tam boyut"
 
 #: ../includes/fields/gallery.php:142
-msgid ""
-"Minimum sets the fewest images that can be selected. Maximum sets the most "
-"images that can be selected."
-msgstr ""
-"Minimum, seçilebilecek en az görsel sayısını belirler. Maksimum, "
-"seçilebilecek en fazla görsel sayısını belirler."
+msgid "Minimum sets the fewest images that can be selected. Maximum sets the most images that can be selected."
+msgstr "Minimum, seçilebilecek en az görsel sayısını belirler. Maksimum, seçilebilecek en fazla görsel sayısını belirler."
 
 #: ../includes/fields/loop.php:93
-msgid ""
-"Minimum sets the fewest rows that can be added. Maximum sets the most rows "
-"that can be added."
-msgstr ""
-"Minimum, eklenebilecek en az satır sayısını belirler. Maksimum, "
-"eklenebilecek en fazla satır sayısını belirler."
+msgid "Minimum sets the fewest rows that can be added. Maximum sets the most rows that can be added."
+msgstr "Minimum, eklenebilecek en az satır sayısını belirler. Maksimum, eklenebilecek en fazla satır sayısını belirler."
 
 #: ../includes/fields/relationship.php:125
-msgid ""
-"Minimum sets the fewest related items that can be selected. Maximum sets the "
-"most related items that can be selected."
-msgstr ""
-"Minimum, seçilebilecek en az ilişkili öğe sayısını belirler. Maksimum, "
-"seçilebilecek en fazla ilişkili öğe sayısını belirler."
+msgid "Minimum sets the fewest related items that can be selected. Maximum sets the most related items that can be selected."
+msgstr "Minimum, seçilebilecek en az ilişkili öğe sayısını belirler. Maksimum, seçilebilecek en fazla ilişkili öğe sayısını belirler."
 
 #: ../includes/fields/user.php:74
-msgid ""
-"Minimum sets the fewest users that can be selected. Maximum sets the most "
-"users that can be selected."
-msgstr ""
-"Minimum, seçilebilecek en az kullanıcı sayısını belirler. Maksimum, "
-"seçilebilecek en fazla kullanıcı sayısını belirler."
+msgid "Minimum sets the fewest users that can be selected. Maximum sets the most users that can be selected."
+msgstr "Minimum, seçilebilecek en az kullanıcı sayısını belirler. Maksimum, seçilebilecek en fazla kullanıcı sayısını belirler."
 
 #: ../includes/fields/true_false.php:37
 msgid "Checkbox Label"
@@ -1613,12 +1496,8 @@ msgid "Save / Publish Settings"
 msgstr "Kaydetme / yayımlama ayarları"
 
 #: includes/fields/post_publish.php
-msgid ""
-"Choose which native WordPress save and publish controls are shown in this "
-"field."
-msgstr ""
-"Bu alanda hangi yerel WordPress kaydetme ve yayımlama kontrollerinin "
-"gösterileceğini seçin."
+msgid "Choose which native WordPress save and publish controls are shown in this field."
+msgstr "Bu alanda hangi yerel WordPress kaydetme ve yayımlama kontrollerinin gösterileceğini seçin."
 
 #: includes/fields/post_publish.php
 msgid "Allow status changes"
@@ -1665,12 +1544,8 @@ msgid "Allowed Trash Roles"
 msgstr "Çöp için izin verilen roller"
 
 #: includes/fields/post_publish.php
-msgid ""
-"Select the roles that can move posts to trash from this field. Leave blank "
-"to allow any user role that can delete the post."
-msgstr ""
-"Bu alandan yazilari çöpe tasiyabilecek rolleri seçin. Yaziyi silebilen "
-"herhangi bir kullanici rolüne izin vermek için bos birakin."
+msgid "Select the roles that can move posts to trash from this field. Leave blank to allow any user role that can delete the post."
+msgstr "Bu alandan yazilari çöpe tasiyabilecek rolleri seçin. Yaziyi silebilen herhangi bir kullanici rolüne izin vermek için bos birakin."
 
 #: includes/fields/post_publish.php
 msgid "Leave blank to allow any role that can delete this post"
@@ -1705,12 +1580,8 @@ msgid "Content Editor"
 msgstr "İçerik düzenleyici"
 
 #: includes/fields/post_content.php
-msgid ""
-"Choose how editors edit the native WordPress content. This field saves to "
-"post_content and does not use the Gutenberg / block editor."
-msgstr ""
-"Editörlerin yerel WordPress içeriğini nasıl düzenleyeceğini seçin. Bu alan "
-"post_content içine kaydedilir ve Gutenberg / blok düzenleyiciyi kullanmaz."
+msgid "Choose how editors edit the native WordPress content. This field saves to post_content and does not use the Gutenberg / block editor."
+msgstr "Editörlerin yerel WordPress içeriğini nasıl düzenleyeceğini seçin. Bu alan post_content içine kaydedilir ve Gutenberg / blok düzenleyiciyi kullanmaz."
 
 #: includes/fields/post_content.php
 msgid "Visual editor"
@@ -1773,11 +1644,7 @@ msgid "Change to Publish or Schedule"
 msgstr "Yayınla veya zamanla olarak değiştir"
 
 #: templates/admin_head.php
-msgid ""
-"The number of input fields is large, and some field group settings may not "
-"be saved. PHP max_input_vars is commonly 1000 by default. Reduce the number "
-"of fields or increase max_input_vars in php.ini, .user.ini, .htaccess, or "
-"your server settings."
+msgid "The number of input fields is large, and some field group settings may not be saved. PHP max_input_vars is commonly 1000 by default. Reduce the number of fields or increase max_input_vars in php.ini, .user.ini, .htaccess, or your server settings."
 msgstr ""
 
 #: templates/admin_head.php
@@ -1790,12 +1657,7 @@ msgid "Hide revisions"
 msgstr ""
 
 #: includes/init.php
-msgid ""
-"The field group form exceeded the server input limit, so field settings were "
-"not saved to avoid data loss. PHP max_input_vars is commonly 1000 by "
-"default. Placement Rules and Extras were saved only if they reached the "
-"server. Reduce the number of fields or increase max_input_vars in "
-"php.ini, .user.ini, .htaccess, or your server settings."
+msgid "The field group form exceeded the server input limit, so field settings were not saved to avoid data loss. PHP max_input_vars is commonly 1000 by default. Placement Rules and Extras were saved only if they reached the server. Reduce the number of fields or increase max_input_vars in php.ini, .user.ini, .htaccess, or your server settings."
 msgstr ""
 
 #: includes/init.php
@@ -1834,8 +1696,7 @@ msgid "Show + Add category"
 msgstr "Standart Kategori"
 
 #: includes/fields/wp_category.php
-msgid ""
-"Users must also have permission to create terms for the selected taxonomy."
+msgid "Users must also have permission to create terms for the selected taxonomy."
 msgstr ""
 
 #: includes/fields/wp_category.php
@@ -1845,12 +1706,8 @@ msgstr "Çöp için izin verilen roller"
 
 #: includes/fields/wp_category.php
 #, fuzzy
-msgid ""
-"Select the roles that can add categories from this field. Leave blank to "
-"allow any role that can create terms for this taxonomy."
-msgstr ""
-"Bu alandan yazilari çöpe tasiyabilecek rolleri seçin. Yaziyi silebilen "
-"herhangi bir kullanici rolüne izin vermek için bos birakin."
+msgid "Select the roles that can add categories from this field. Leave blank to allow any role that can create terms for this taxonomy."
+msgstr "Bu alandan yazilari çöpe tasiyabilecek rolleri seçin. Yaziyi silebilen herhangi bir kullanici rolüne izin vermek için bos birakin."
 
 #: includes/fields/wp_category.php
 #, fuzzy
@@ -1880,12 +1737,10 @@ msgstr "Standart Kategori"
 msgid "You do not have permission to add categories."
 msgstr "Yerel başlığı değiştirme izniniz yok."
 
-#~ msgid "Position"
-#~ msgstr "Pozisyonu"
-
-#~ msgid "Hide the content editor"
-#~ msgstr "İçerik editörünü gizle"
-
+#  msgid "Position"
+#  msgstr "Pozisyonu"
+#  msgid "Hide the content editor"
+#  msgstr "İçerik editörünü gizle"
 #: ../includes/fields/loop.php
 msgid "Move row up"
 msgstr "Satırı yukarı taşı"
@@ -1893,3 +1748,66 @@ msgstr "Satırı yukarı taşı"
 #: ../includes/fields/loop.php
 msgid "Move row down"
 msgstr "Satırı aşağı taşı"
+
+msgid "Field structure and revision-checked field operations."
+msgstr "Alan yapısı ve eşzamanlı değişiklikleri denetleyen alan işlemleri."
+
+msgid "AI connection"
+msgstr "Yapay zekâ bağlantısı"
+
+msgid "You do not have permission to change these settings."
+msgstr "Bu ayarları değiştirme izniniz yok."
+
+msgid "Fields could not be saved. Another edit may have changed them. Keep a copy of your changes and reload before saving."
+msgstr "Alanlar kaydedilemedi. Başka bir düzenleme sırasında değiştirilmiş olabilirler. Değişikliklerinizin bir kopyasını alın ve kaydetmeden önce sayfayı yeniden yükleyin."
+
+msgid "Fields are being saved in another request. Please retry."
+msgstr "Alanlar başka bir istek tarafından kaydediliyor. Lütfen yeniden deneyin."
+
+msgid "Fields changed since they were loaded. Reload before saving."
+msgstr "Alanlar yüklendikten sonra değiştirildi. Kaydetmeden önce sayfayı yeniden yükleyin."
+
+msgid "Use WordPress 6.9 or later and activate the official MCP Adapter before connecting your AI. All access is off by default and respects the connected account and applicable Fields groups."
+msgstr "Yapay zekânızı bağlamadan önce WordPress 6.9 veya üzerini kullanın ve resmi MCP Adapter eklentisini etkinleştirin. Tüm erişim varsayılan olarak kapalıdır; bağlı hesabın izinlerine ve geçerli Fields gruplarına uyar."
+
+msgid "The Abilities API or MCP Adapter is unavailable. Ordinary Fields editing is unaffected."
+msgstr "Abilities API veya MCP Adapter kullanılamıyor. Fields ile normal düzenleme etkilenmez."
+
+msgid "Enable field reading and validation"
+msgstr "Alan okuma ve doğrulamayı etkinleştir"
+
+msgid "Allow saving draft fields and Loop rows"
+msgstr "Taslak alanlarının ve döngü satırlarının kaydedilmesine izin ver"
+
+msgid "Allow file uploads for configured media fields"
+msgstr "Yapılandırılmış ortam alanları için dosya yüklemeye izin ver"
+
+msgid "Allow term creation for configured taxonomy fields"
+msgstr "Yapılandırılmış sınıflandırma alanları için terim oluşturmaya izin ver"
+
+msgid "Allow explicit publication through a configured Save / Publish field"
+msgstr "Yapılandırılmış Kaydet / Yayımla alanı üzerinden açıkça yayınlamaya izin ver"
+
+msgid "Allow confirmed updates to published, private and scheduled articles"
+msgstr "Yayımlanmış, özel ve zamanlanmış yazılarda onaylanan güncellemelere izin ver"
+
+msgid "Connect your AI"
+msgstr "Yapay zekânızı bağlayın"
+
+msgid "Use HTTPS and a dedicated WordPress account with only the permissions needed. Create an application password in that account profile and enter it only in the AI client connection settings, never in a chat. The default Adapter uses HTTP Basic authentication, not a Bearer key or OAuth."
+msgstr "HTTPS ve yalnızca gerekli izinlere sahip özel bir WordPress hesabı kullanın. Bu hesabın profilinde bir uygulama parolası oluşturun ve bunu yalnızca yapay zekâ istemcisinin bağlantı ayarlarına girin, asla sohbete yazmayın. Varsayılan Adapter, Bearer anahtarı veya OAuth yerine HTTP Basic kimlik doğrulaması kullanır."
+
+msgid "Profile and application passwords"
+msgstr "Profil ve uygulama parolaları"
+
+msgid "Download AI guide"
+msgstr "Yapay zekâ kılavuzunu indir"
+
+msgid "Field group setup guide"
+msgstr "Alan grubu kurulum kılavuzu"
+
+msgid "Field value output reference"
+msgstr "Alan değerlerini görüntüleme başvuru kaynağı"
+
+msgid "AI connection and input guide"
+msgstr "Yapay zekâ bağlantısı ve veri girişi kılavuzu"
