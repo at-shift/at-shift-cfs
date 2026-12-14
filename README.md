@@ -1,7 +1,7 @@
 <div align="center">
   <img src="assets/plugin-icons/atshift-fields-icon-256.png" width="128" height="128" alt="atshift Fields">
   <h1>atshift Fields</h1>
-  <p><strong>Turn WordPress custom fields into clear, practical editing screens.</strong></p>
+  <p><strong>Structure WordPress content with custom fields, create flexible editing screens, and enable AI-assisted editing through MCP.</strong></p>
   <p>
     <a href="https://plugins.at-shift.net/en/fields/">Official Website</a> ·
     <a href="https://plugins.at-shift.net/en/fields/guide/">Setup Guide</a> ·
@@ -15,7 +15,9 @@
 
 ## Overview
 
-atshift Fields is a maintained and extended Custom Field Suite-compatible plugin for WordPress sites that need structured content editing without losing existing CFS data or template compatibility.
+Organize post content into custom fields and use tabs, accordions, and conditional logic to show editors the fields they need. With optional MCP integration, AI assistants can read the field structure and view or edit values within the permissions you grant.
+
+atshift Fields preserves existing Custom Field Suite data and template compatibility.
 
 It preserves the familiar CFS API, including `CFS()->get()`, while adding security hardening, current WordPress and PHP compatibility fixes, native WordPress fields, layout groups, multilingual admin labels, and a clearer Field Group editor.
 

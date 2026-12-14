@@ -7,11 +7,13 @@ Stable tag: 3.1.0
 License: GPLv2
 License URI: https://www.gnu.org/licenses/old-licenses/gpl-2.0.html
 
-Maintained and extended CFS-compatible fields with safer edit screens, tab/accordion/conditional groups, native fields, and meta box placement.
+Structure WordPress content with custom fields, create flexible editing screens, and enable AI-assisted editing through MCP.
 
 == Description ==
 
-atshift Fields is a maintained and extended Custom Field Suite-compatible plugin for WordPress sites that need structured content editing without losing existing CFS data or template compatibility. It preserves the familiar CFS API, including `CFS()->get()`, while adding security hardening, WordPress/PHP compatibility fixes, and practical tools for clearer admin workflows.
+Organize post content into custom fields and use tabs, accordions, and conditional logic to show editors the fields they need. With optional MCP integration, AI assistants can read the field structure and view or edit values within the permissions you grant.
+
+atshift Fields preserves existing Custom Field Suite data and template compatibility. It supports the familiar CFS API, including `CFS()->get()`.
 
 Version 3 makes field management much more flexible for content-heavy sites. The redesigned Field Group editor supports nested groups, drag-and-drop editing, responsive layouts, and multilingual admin labels, so large editing screens can be organized in a way that is easier to build, review, and maintain.
 
