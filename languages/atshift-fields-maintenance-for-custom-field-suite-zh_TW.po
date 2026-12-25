@@ -1099,20 +1099,44 @@ msgid "Related atshift plugins"
 msgstr "相關 atshift 外掛"
 
 #: ../templates/credits.php
-msgid "Add and organize user profile fields in an attractive layout."
-msgstr "新增並整理使用者個人資料欄位，以美觀的版面呈現。"
-
-#: ../templates/credits.php
-msgid "Customize your WordPress login screen with a stylish design."
-msgstr "以精美的設計自訂 WordPress 登入頁面。"
-
-#: ../templates/credits.php
 msgid "Create feeds for your site content. Include values from atshift Fields."
 msgstr "為網站內容建立資訊提供。可包含 atshift Fields 的值。"
 
 #: ../templates/credits.php
-msgid "Build organization and membership sites. Manage site members and access to content."
-msgstr "建立組織或會員網站。管理網站會員及內容存取權限。"
+msgid "With Feed Builder 1.1.0 or later, use MCP to configure and preview feeds and save new drafts. Publish them in WordPress."
+msgstr "從 Feed Builder 1.1.0 起，可透過 MCP 設定及預覽資訊提供，並儲存為新草稿。請在 WordPress 後台發佈。"
+
+#: ../templates/credits.php
+msgid "Add and organize user profile fields in an attractive layout."
+msgstr "新增並整理使用者個人資料欄位，以美觀的版面呈現。"
+
+#: ../templates/credits.php
+msgid "Add user classifications, profile directories, and CSV tools."
+msgstr "新增使用者分類、個人資料目錄及 CSV 工具。"
+
+#: ../templates/credits.php
+msgid "With Pro 1.4.0 or later, use MCP to search and count users by selected fields created in the free version and propose profile changes for administrator approval."
+msgstr "Pro 1.4.0 或更新版本可透過 MCP，依免費版建立並選取的欄位搜尋及統計使用者，也可提出個人資料變更建議，交由管理員核准。"
+
+#: ../templates/credits.php
+msgid "Customize the WordPress login screen and enable passkey sign-in."
+msgstr "自訂 WordPress 登入畫面，並啟用通行密鑰登入。"
+
+#: ../templates/credits.php
+msgid "Add video backgrounds, custom logos, and more layout controls."
+msgstr "加入影片背景、自訂標誌及更多版面配置選項。"
+
+#: ../templates/credits.php
+msgid "Build a membership site with registration, member accounts, and protected content."
+msgstr "建立支援會員註冊、帳號管理及受保護內容的會員網站。"
+
+#: ../templates/credits.php
+msgid "Add approval workflows and scheduled announcements."
+msgstr "新增審核流程與排程公告。"
+
+#: ../templates/credits.php
+msgid "Use MCP to check membership status and request changes for human approval."
+msgstr "透過 MCP 查看會員狀態，並提出須經人員核准的變更申請。"
 
 msgid "Box Group"
 msgstr "方框群組"

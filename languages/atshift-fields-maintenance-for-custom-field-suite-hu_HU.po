@@ -1113,20 +1113,44 @@ msgid "Related atshift plugins"
 msgstr "Kapcsolódó atshift bővítmények"
 
 #: ../templates/credits.php
-msgid "Add and organize user profile fields in an attractive layout."
-msgstr "Adjon hozzá felhasználói profilmezőket, és rendezze őket tetszetős elrendezésbe."
-
-#: ../templates/credits.php
-msgid "Customize your WordPress login screen with a stylish design."
-msgstr "Szabja testre a WordPress bejelentkezési képernyőjét stílusos megjelenéssel."
-
-#: ../templates/credits.php
 msgid "Create feeds for your site content. Include values from atshift Fields."
 msgstr "Hozzon létre hírcsatornákat a webhely tartalmából. Foglaljon bele értékeket az atshift Fields mezőiből."
 
 #: ../templates/credits.php
-msgid "Build organization and membership sites. Manage site members and access to content."
-msgstr "Készítsen webhelyeket szervezetek és tagsági közösségek számára. Kezelje a webhely tagjait és a tartalomhoz való hozzáférést."
+msgid "With Feed Builder 1.1.0 or later, use MCP to configure and preview feeds and save new drafts. Publish them in WordPress."
+msgstr "A Feed Builder 1.1.0-s vagy újabb verziójában az MCP segítségével beállíthatja a hírcsatornákat, megtekintheti az előnézetüket, és új vázlatként mentheti őket. A közzététel a WordPressben történik."
+
+#: ../templates/credits.php
+msgid "Add and organize user profile fields in an attractive layout."
+msgstr "Adjon hozzá felhasználói profilmezőket, és rendezze őket tetszetős elrendezésbe."
+
+#: ../templates/credits.php
+msgid "Add user classifications, profile directories, and CSV tools."
+msgstr "Csoportosítsa a felhasználókat, készítsen profiljegyzékeket, és importáljon vagy exportáljon CSV-fájlokat."
+
+#: ../templates/credits.php
+msgid "With Pro 1.4.0 or later, use MCP to search and count users by selected fields created in the free version and propose profile changes for administrator approval."
+msgstr "A Pro 1.4.0-s vagy újabb verziójában az MCP segítségével az ingyenes verzióban létrehozott, engedélyezett mezők alapján kereshet felhasználókat, és lekérdezheti a számukat. A javasolt profilmódosításokhoz rendszergazdai jóváhagyás szükséges."
+
+#: ../templates/credits.php
+msgid "Customize the WordPress login screen and enable passkey sign-in."
+msgstr "Szabja testre a WordPress bejelentkezési képernyőjét, és engedélyezze a hozzáférési kulcsos bejelentkezést."
+
+#: ../templates/credits.php
+msgid "Add video backgrounds, custom logos, and more layout controls."
+msgstr "Használjon videóhátteret és egyéni logót, és finomítsa az elrendezést."
+
+#: ../templates/credits.php
+msgid "Build a membership site with registration, member accounts, and protected content."
+msgstr "Hozzon létre tagsági webhelyet regisztrációval, tagi fiókokkal és védett tartalommal."
+
+#: ../templates/credits.php
+msgid "Add approval workflows and scheduled announcements."
+msgstr "Állítson be jóváhagyási folyamatokat, és időzítse a közleményeket."
+
+#: ../templates/credits.php
+msgid "Use MCP to check membership status and request changes for human approval."
+msgstr "Az MCP segítségével ellenőrizheti a tagság állapotát, és módosítási kérelmeket küldhet a felelős munkatársnak jóváhagyásra."
 
 msgid "Box Group"
 msgstr "Keretes csoport"

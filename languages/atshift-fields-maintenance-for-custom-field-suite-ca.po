@@ -1129,20 +1129,44 @@ msgid "Related atshift plugins"
 msgstr "Connectors relacionats d'atshift"
 
 #: ../templates/credits.php
-msgid "Add and organize user profile fields in an attractive layout."
-msgstr "Afegiu i organitzeu camps del perfil d'usuari amb una disposició atractiva."
-
-#: ../templates/credits.php
-msgid "Customize your WordPress login screen with a stylish design."
-msgstr "Personalitzeu la pantalla d'inici de sessió del WordPress amb un disseny elegant."
-
-#: ../templates/credits.php
 msgid "Create feeds for your site content. Include values from atshift Fields."
 msgstr "Creeu canals per al contingut del vostre lloc web. Incloeu-hi valors d'atshift Fields."
 
 #: ../templates/credits.php
-msgid "Build organization and membership sites. Manage site members and access to content."
-msgstr "Creeu llocs web per a organitzacions i comunitats de membres. Gestioneu els membres del lloc web i l'accés al contingut."
+msgid "With Feed Builder 1.1.0 or later, use MCP to configure and preview feeds and save new drafts. Publish them in WordPress."
+msgstr "Amb Feed Builder 1.1.0 o posterior, podeu configurar els canals amb MCP, previsualitzar-los i desar-los com a esborranys nous. Publiqueu-los des del WordPress."
+
+#: ../templates/credits.php
+msgid "Add and organize user profile fields in an attractive layout."
+msgstr "Afegiu i organitzeu camps del perfil d'usuari amb una disposició atractiva."
+
+#: ../templates/credits.php
+msgid "Add user classifications, profile directories, and CSV tools."
+msgstr "Afegiu classificacions d’usuaris, directoris de perfils i eines per importar i exportar fitxers CSV."
+
+#: ../templates/credits.php
+msgid "With Pro 1.4.0 or later, use MCP to search and count users by selected fields created in the free version and propose profile changes for administrator approval."
+msgstr "Amb Pro 1.4.0 o posterior, podeu utilitzar MCP per cercar i comptar usuaris segons els camps autoritzats que hàgiu creat amb la versió gratuïta. També podeu proposar canvis als perfils perquè els aprovi un administrador."
+
+#: ../templates/credits.php
+msgid "Customize the WordPress login screen and enable passkey sign-in."
+msgstr "Personalitzeu la pantalla d’inici de sessió del WordPress i activeu l’accés amb claus de pas."
+
+#: ../templates/credits.php
+msgid "Add video backgrounds, custom logos, and more layout controls."
+msgstr "Afegiu fons de vídeo, logotips personalitzats i més opcions de disseny."
+
+#: ../templates/credits.php
+msgid "Build a membership site with registration, member accounts, and protected content."
+msgstr "Creeu un lloc web per a membres amb registre, comptes d’usuari i contingut restringit."
+
+#: ../templates/credits.php
+msgid "Add approval workflows and scheduled announcements."
+msgstr "Afegiu fluxos d’aprovació i programeu avisos."
+
+#: ../templates/credits.php
+msgid "Use MCP to check membership status and request changes for human approval."
+msgstr "Utilitzeu MCP per consultar l’estat dels membres i sol·licitar canvis que requereixen l’aprovació d’una persona responsable."
 
 msgid "Box Group"
 msgstr "Grup emmarcat"

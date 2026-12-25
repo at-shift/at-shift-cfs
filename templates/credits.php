@@ -14,10 +14,40 @@ $atshift_cfs_guides = [
     [ 'ai', __( 'AI connection and input guide', 'atshift-fields-maintenance-for-custom-field-suite' ) ],
 ];
 $atshift_cfs_related_plugins = [
-    [ 'user-profile-fields', 'User Profile Fields', __( 'Add and organize user profile fields in an attractive layout.', 'atshift-fields-maintenance-for-custom-field-suite' ) ],
-    [ 'freeform-login', 'Freeform Login', __( 'Customize your WordPress login screen with a stylish design.', 'atshift-fields-maintenance-for-custom-field-suite' ) ],
-    [ 'feed-builder', 'Feed Builder', __( 'Create feeds for your site content. Include values from atshift Fields.', 'atshift-fields-maintenance-for-custom-field-suite' ) ],
-    [ 'members', 'Members', __( 'Build organization and membership sites. Manage site members and access to content.', 'atshift-fields-maintenance-for-custom-field-suite' ) ],
+    'feed-builder' => [
+        'name' => 'atshift Feed Builder',
+        'description' => __( 'Create feeds for your site content. Include values from atshift Fields.', 'atshift-fields-maintenance-for-custom-field-suite' ),
+        'mcp' => __( 'With Feed Builder 1.1.0 or later, use MCP to configure and preview feeds and save new drafts. Publish them in WordPress.', 'atshift-fields-maintenance-for-custom-field-suite' ),
+    ],
+    'user-profile-fields' => [
+        'name' => 'atshift User Profile Fields',
+        'description' => __( 'Add and organize user profile fields in an attractive layout.', 'atshift-fields-maintenance-for-custom-field-suite' ),
+        'pro' => [
+            'name' => 'User Profile Fields Pro',
+            'path' => 'user-profile-fields/pro/',
+            'description' => __( 'Add user classifications, profile directories, and CSV tools.', 'atshift-fields-maintenance-for-custom-field-suite' ),
+            'mcp' => __( 'With Pro 1.4.0 or later, use MCP to search and count users by selected fields created in the free version and propose profile changes for administrator approval.', 'atshift-fields-maintenance-for-custom-field-suite' ),
+        ],
+    ],
+    'freeform-login' => [
+        'name' => 'atshift Freeform Login',
+        'description' => __( 'Customize the WordPress login screen and enable passkey sign-in.', 'atshift-fields-maintenance-for-custom-field-suite' ),
+        'pro' => [
+            'name' => 'Freeform Login Pro',
+            'path' => 'freeform-login/#pricing',
+            'description' => __( 'Add video backgrounds, custom logos, and more layout controls.', 'atshift-fields-maintenance-for-custom-field-suite' ),
+        ],
+    ],
+    'members' => [
+        'name' => 'atshift Members',
+        'description' => __( 'Build a membership site with registration, member accounts, and protected content.', 'atshift-fields-maintenance-for-custom-field-suite' ),
+        'pro' => [
+            'name' => 'Members Pro',
+            'path' => 'members/pro/',
+            'description' => __( 'Add approval workflows and scheduled announcements.', 'atshift-fields-maintenance-for-custom-field-suite' ),
+            'mcp' => __( 'Use MCP to check membership status and request changes for human approval.', 'atshift-fields-maintenance-for-custom-field-suite' ),
+        ],
+    ],
 ];
 ?>
 <div id="atshift-cfs-related" class="atshift-cfs-related" hidden>
@@ -31,10 +61,25 @@ $atshift_cfs_related_plugins = [
     <section aria-labelledby="atshift-cfs-related-heading">
         <h2 id="atshift-cfs-related-heading"><?php esc_html_e( 'Related atshift plugins', 'atshift-fields-maintenance-for-custom-field-suite' ); ?></h2>
         <dl>
-            <?php foreach ( $atshift_cfs_related_plugins as $atshift_cfs_related_plugin ) : ?>
+            <?php foreach ( $atshift_cfs_related_plugins as $atshift_cfs_slug => $atshift_cfs_related_plugin ) : ?>
             <div>
-                <dt><a href="<?php echo esc_url( $atshift_cfs_related_base_url . $atshift_cfs_related_plugin[0] . '/' ); ?>"><?php echo esc_html( $atshift_cfs_related_plugin[1] ); ?></a></dt>
-                <dd><?php echo esc_html( $atshift_cfs_related_plugin[2] ); ?></dd>
+                <dt><a href="<?php echo esc_url( $atshift_cfs_related_base_url . $atshift_cfs_slug . '/' ); ?>"><?php echo esc_html( $atshift_cfs_related_plugin['name'] ); ?></a></dt>
+                <dd>
+                    <?php echo esc_html( $atshift_cfs_related_plugin['description'] ); ?>
+                    <?php if ( isset( $atshift_cfs_related_plugin['mcp'] ) ) : ?>
+                        <br><?php echo esc_html( $atshift_cfs_related_plugin['mcp'] ); ?>
+                    <?php endif; ?>
+                    <?php if ( isset( $atshift_cfs_related_plugin['pro'] ) ) : ?>
+                        <?php $atshift_cfs_pro = $atshift_cfs_related_plugin['pro']; ?>
+                        <span class="atshift-cfs-related-pro">
+                            <a href="<?php echo esc_url( $atshift_cfs_related_base_url . $atshift_cfs_pro['path'] ); ?>"><?php echo esc_html( $atshift_cfs_pro['name'] ); ?></a>
+                            <?php echo esc_html( $atshift_cfs_pro['description'] ); ?>
+                            <?php if ( isset( $atshift_cfs_pro['mcp'] ) ) : ?>
+                                <?php echo esc_html( $atshift_cfs_pro['mcp'] ); ?>
+                            <?php endif; ?>
+                        </span>
+                    <?php endif; ?>
+                </dd>
             </div>
             <?php endforeach; ?>
         </dl>

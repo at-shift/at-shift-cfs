@@ -98,8 +98,8 @@ no database, credentials or HTTP server are used.
 WP_PATH=/path/to/wordpress php tests/verify-box-i18n.php
 ```
 
-The check covers all 18 bundled locales, the five new Box messages, the five
-related-plugin messages, three documentation-link labels, shared editor labels, distinct group names and exact
+The check covers all 18 bundled locales, the five new Box messages, the related
+plugin and Pro descriptions, MCP version numbers, three documentation-link labels, shared editor labels, distinct group names and exact
 PO/MO agreement. Japanese uses the
 same Box Group name as User Profile Fields. This is scoped to Box and its related
 editor controls, not a certification of every historical translation.

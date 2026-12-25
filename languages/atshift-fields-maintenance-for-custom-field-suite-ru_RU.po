@@ -1151,20 +1151,44 @@ msgid "Related atshift plugins"
 msgstr "Другие плагины atshift"
 
 #: ../templates/credits.php
-msgid "Add and organize user profile fields in an attractive layout."
-msgstr "Добавляйте поля профиля пользователя и красиво располагайте их."
-
-#: ../templates/credits.php
-msgid "Customize your WordPress login screen with a stylish design."
-msgstr "Придайте экрану входа в WordPress стильный вид."
-
-#: ../templates/credits.php
 msgid "Create feeds for your site content. Include values from atshift Fields."
 msgstr "Создавайте ленты для содержимого сайта. Включайте в них значения из atshift Fields."
 
 #: ../templates/credits.php
-msgid "Build organization and membership sites. Manage site members and access to content."
-msgstr "Создавайте сайты организаций и сообществ с членством. Управляйте участниками сайта и доступом к содержимому."
+msgid "With Feed Builder 1.1.0 or later, use MCP to configure and preview feeds and save new drafts. Publish them in WordPress."
+msgstr "Начиная с версии 1.1.0 Feed Builder, с помощью MCP можно настраивать ленты, просматривать их перед публикацией и сохранять как новые черновики. Публикуйте их в WordPress."
+
+#: ../templates/credits.php
+msgid "Add and organize user profile fields in an attractive layout."
+msgstr "Добавляйте поля профиля пользователя и красиво располагайте их."
+
+#: ../templates/credits.php
+msgid "Add user classifications, profile directories, and CSV tools."
+msgstr "Добавляйте классификацию пользователей, каталоги профилей и инструменты CSV."
+
+#: ../templates/credits.php
+msgid "With Pro 1.4.0 or later, use MCP to search and count users by selected fields created in the free version and propose profile changes for administrator approval."
+msgstr "В Pro 1.4.0 и новее MCP позволяет искать и подсчитывать пользователей по выбранным полям из бесплатной версии, а также предлагать изменения профилей на утверждение администратору."
+
+#: ../templates/credits.php
+msgid "Customize the WordPress login screen and enable passkey sign-in."
+msgstr "Настраивайте экран входа WordPress и включайте вход с помощью ключей доступа."
+
+#: ../templates/credits.php
+msgid "Add video backgrounds, custom logos, and more layout controls."
+msgstr "Добавляйте видеофоны, собственные логотипы и дополнительные настройки макета."
+
+#: ../templates/credits.php
+msgid "Build a membership site with registration, member accounts, and protected content."
+msgstr "Создайте сайт для участников с регистрацией, личными аккаунтами и защищённым контентом."
+
+#: ../templates/credits.php
+msgid "Add approval workflows and scheduled announcements."
+msgstr "Добавьте согласование изменений и публикацию объявлений по расписанию."
+
+#: ../templates/credits.php
+msgid "Use MCP to check membership status and request changes for human approval."
+msgstr "Используйте MCP, чтобы проверять статус участников и отправлять запросы на изменения на ручное согласование."
 
 msgid "Box Group"
 msgstr "Группа в блоке"

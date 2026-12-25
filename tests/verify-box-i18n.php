@@ -33,10 +33,16 @@ $messages = [
     'Field group setup guide',
     'Field value output reference',
     'AI connection and input guide',
-    'Add and organize user profile fields in an attractive layout.',
-    'Customize your WordPress login screen with a stylish design.',
     'Create feeds for your site content. Include values from atshift Fields.',
-    'Build organization and membership sites. Manage site members and access to content.',
+    'With Feed Builder 1.1.0 or later, use MCP to configure and preview feeds and save new drafts. Publish them in WordPress.',
+    'Add and organize user profile fields in an attractive layout.',
+    'Add user classifications, profile directories, and CSV tools.',
+    'With Pro 1.4.0 or later, use MCP to search and count users by selected fields created in the free version and propose profile changes for administrator approval.',
+    'Customize the WordPress login screen and enable passkey sign-in.',
+    'Add video backgrounds, custom logos, and more layout controls.',
+    'Build a membership site with registration, member accounts, and protected content.',
+    'Add approval workflows and scheduled announcements.',
+    'Use MCP to check membership status and request changes for human approval.',
 ];
 $pot = new PO();
 $check( $pot->import_from_file( $prefix . '.pot' ), 'POT imports' );
@@ -63,6 +69,11 @@ foreach ( $locales as $locale ) {
         $check( ! in_array( 'fuzzy', $entry->flags, true ), $locale . ': fuzzy ' . $id );
         $check( isset( $mo->entries[ $id ] ), $locale . ': MO missing ' . $id );
         $check( $translation === $mo->translate( $id ), $locale . ': stale MO for ' . $id );
+        foreach ( [ 'MCP', '1.1.0', '1.4.0', 'CSV' ] as $term ) {
+            if ( false !== strpos( $id, $term ) ) {
+                $check( false !== strpos( $translation, $term ), $locale . ': missing ' . $term . ' in ' . $id );
+            }
+        }
     }
     $labels = [];
     foreach ( [ 'Box Group', 'Conditional Group', 'Accordion Group', 'Horizontal Group' ] as $id ) {

@@ -2663,12 +2663,22 @@ span.checkbox.active {
 
 .atshift-cfs-related dt {
     font-weight: 600;
+    overflow-wrap: break-word;
 }
 
 .atshift-cfs-related dd {
     margin: 4px 0 0;
     color: #50575e;
     overflow-wrap: break-word;
+}
+
+.atshift-cfs-related-pro,
+.atshift-cfs-related-pro a {
+    display: block;
+}
+
+.atshift-cfs-related-pro {
+    margin-top: 6px;
 }
 
 @media screen and (max-width: 782px) {

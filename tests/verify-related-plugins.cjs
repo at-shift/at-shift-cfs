@@ -12,16 +12,16 @@ const guideLabels = {
 };
 const descriptions = {
     en_US: [
-        "Add and organize user profile fields in an attractive layout.",
-        "Customize your WordPress login screen with a stylish design.",
-        "Create feeds for your site content. Include values from atshift Fields.",
-        "Build organization and membership sites. Manage site members and access to content."
+        "Create feeds for your site content. Include values from atshift Fields. With Feed Builder 1.1.0 or later, use MCP to configure and preview feeds and save new drafts. Publish them in WordPress.",
+        "Add and organize user profile fields in an attractive layout. User Profile Fields Pro Add user classifications, profile directories, and CSV tools. With Pro 1.4.0 or later, use MCP to search and count users by selected fields created in the free version and propose profile changes for administrator approval.",
+        "Customize the WordPress login screen and enable passkey sign-in. Freeform Login Pro Add video backgrounds, custom logos, and more layout controls.",
+        "Build a membership site with registration, member accounts, and protected content. Members Pro Add approval workflows and scheduled announcements. Use MCP to check membership status and request changes for human approval.",
     ],
     ja: [
-        "\u30e6\u30fc\u30b6\u30fc\u30d7\u30ed\u30d5\u30a3\u30fc\u30eb\u306e\u9805\u76ee\u3092\u8ffd\u52a0\u30fb\u6574\u7406\u3057\u7f8e\u3057\u304f\u6574\u3048\u307e\u3059\u3002",
-        "WordPress \u306e\u30ed\u30b0\u30a4\u30f3\u753b\u9762\u3092\u30b9\u30c6\u30ad\u306a\u753b\u9762\u306b\u30ab\u30b9\u30bf\u30de\u30a4\u30ba\u3057\u307e\u3059\u3002",
-        "\u30b5\u30a4\u30c8\u306e\u30b3\u30f3\u30c6\u30f3\u30c4\u3092\u914d\u4fe1\u3059\u308b\u30d5\u30a3\u30fc\u30c9\u3092\u4f5c\u6210\u3057\u307e\u3059\u3002atshift Fields \u306e\u5024\u3092\u8a2d\u5b9a\u3067\u304d\u307e\u3059\u3002",
-        "\u7d44\u7e54\u3084\u4f1a\u54e1\u30b5\u30a4\u30c8\u306e\u69cb\u7bc9\u3002\u30b5\u30a4\u30c8\u306e\u4f1a\u54e1\u3068\u30b3\u30f3\u30c6\u30f3\u30c4\u3078\u306e\u30a2\u30af\u30bb\u30b9\u3092\u7ba1\u7406\u3057\u307e\u3059\u3002"
+        "サイトのコンテンツを配信するフィードを作成します。atshift Fields の値を設定できます。 Feed Builder 1.1.0 以降では、MCP からフィードを設定・プレビューし、新しい下書きとして保存できます。公開は WordPress の管理画面で行います。",
+        "ユーザープロフィールの項目を追加・整理し、美しく整えます。 User Profile Fields Pro ユーザーの分類、プロフィール一覧、CSV の入出力を追加できます。 Pro 1.4.0 以降では、無料版で作成した項目のうち許可したものを使って、MCP からユーザーを検索・集計できます。プロフィールの変更も提案でき、反映には管理者の承認が必要です。",
+        "WordPress のログイン画面をステキな画面にカスタマイズします。パスキーでのログインにも対応しています。 Freeform Login Pro 動画背景、独自ロゴ、より細かなレイアウト調整が使えます。",
+        "会員登録、アカウント管理、会員限定コンテンツを備えた会員サイトを作れます。 Members Pro 承認フローとお知らせの予約配信を追加できます。 MCP で会員の状況を確認し、担当者の承認が必要な変更を申請できます。",
     ],
 };
 assert.ok(['127.0.0.1', 'localhost'].includes(new URL(base).hostname));
@@ -51,16 +51,23 @@ let browser;
     }
     for (const locale of ['en_US', 'ja']) {
         wp('user', 'meta', 'update', userId, 'locale', locale);
-        for (const width of [1440, 820, 375]) {
+        for (const width of [1440, 820, 375, 320]) {
             await page.setViewportSize({ width, height: 1000 });
             await page.goto(`${base}/wp-admin/edit.php?post_type=atshift_cfs`);
             const panel = page.locator('#wpbody-content > .wrap > #atshift-cfs-related');
             await panel.waitFor({ state: 'visible' });
-            const heading = locale === 'ja' ? 'atshift \u306e\u95a2\u9023\u30d7\u30e9\u30b0\u30a4\u30f3' : 'Related atshift plugins';
+            const heading = locale === 'ja' ? '関連する atshift プラグイン' : 'Related atshift plugins';
             assert.equal(await panel.locator('h2').textContent(), heading);
-            assert.deepEqual(await panel.locator('dd').allTextContents(), descriptions[locale], 'Approved product descriptions');
+            const descriptionsShown = await panel.locator('dd').allInnerTexts();
+            assert.deepEqual(descriptionsShown.map(text => text.trim().replace(/\s+/g, ' ')), descriptions[locale], 'Approved product descriptions');
             const prefix = locale === 'ja' ? 'https://plugins.at-shift.net/' : 'https://plugins.at-shift.net/en/';
-            assert.deepEqual(await panel.locator('dl a').evaluateAll(nodes => nodes.map(node => node.href)), ['user-profile-fields', 'freeform-login', 'feed-builder', 'members'].map(slug => prefix + slug + '/'));
+            assert.deepEqual(await panel.locator('dt a').allTextContents(), ['atshift Feed Builder', 'atshift User Profile Fields', 'atshift Freeform Login', 'atshift Members']);
+            assert.deepEqual(await panel.locator('dl a').evaluateAll(nodes => nodes.map(node => node.href)), [
+                'feed-builder/', 'user-profile-fields/', 'user-profile-fields/pro/', 'freeform-login/',
+                'freeform-login/#pricing', 'members/', 'members/pro/',
+            ].map(path => prefix + path));
+            assert.deepEqual(await panel.locator('dl > div').evaluateAll(nodes => nodes.map(node => node.querySelector('.atshift-cfs-related-pro a')?.textContent || null)), [null, 'User Profile Fields Pro', 'Freeform Login Pro', 'Members Pro']);
+            assert.equal(await panel.locator('dl').evaluate(node => getComputedStyle(node).gridTemplateColumns.split(' ').length), width > 782 ? 2 : 1);
             const guides = panel.locator('.atshift-cfs-guide-links');
             assert.deepEqual(await guides.locator('a').allTextContents(), guideLabels[locale]);
             assert.deepEqual(await guides.locator('a').evaluateAll(nodes => nodes.map(node => node.href)), ['guide', 'output', 'ai'].map(slug => prefix + 'fields/' + slug + '/'));
@@ -71,7 +78,7 @@ let browser;
                 belowTable: node.getBoundingClientRect().top >= document.querySelector('#posts-filter').getBoundingClientRect().bottom,
             }));
             assert.ok(geometry.width > 100 && geometry.overflow <= 1 && geometry.belowTable, JSON.stringify(geometry));
-            assert.ok(await panel.locator('dd').evaluateAll(nodes => nodes.every(node => node.scrollWidth <= node.clientWidth + 1)), 'Descriptions fit their columns');
+            assert.ok(await panel.locator('dt, dd, .atshift-cfs-related-pro').evaluateAll(nodes => nodes.every(node => node.scrollWidth <= node.clientWidth + 1)), 'Labels and descriptions fit their columns');
             await panel.scrollIntoViewIfNeeded();
             if (process.env.SCREENSHOT_DIR) await panel.screenshot({ path: path.join(process.env.SCREENSHOT_DIR, `related-${locale}-${width}.png`) });
             console.log(`PASS: ${locale} / ${width}px, three documentation links above four related plugins`);

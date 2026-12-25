@@ -29,6 +29,11 @@ try {
     }
     $check( strpos( $html, 'atshift-cfs-guide-links' ) < strpos( $html, '<h2 id="atshift-cfs-related-heading"' ), 'Documentation precedes related plugins' );
     $check( 4 === substr_count( $html, '<dt><a href=' ), 'Field Groups list contains four product links' );
+    $check( 3 === substr_count( $html, 'class="atshift-cfs-related-pro"' ), 'Three Pro editions listed' );
+    foreach ( [ 'user-profile-fields/pro/', 'freeform-login/#pricing', 'members/pro/' ] as $path ) {
+        $check( false !== strpos( $html, $path ), 'Pro detail link: ' . $path );
+    }
+    $check( 3 === substr_count( $html, 'MCP' ), 'MCP descriptions for Feed Builder, User Profile Fields Pro and Members Pro' );
     foreach ( [ 'user-profile-fields', 'freeform-login', 'feed-builder', 'members' ] as $slug ) {
         $check( false !== strpos( $html, $slug . '/' ), 'Product detail link: ' . $slug );
     }

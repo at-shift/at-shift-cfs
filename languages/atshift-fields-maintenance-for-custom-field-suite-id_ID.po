@@ -1134,20 +1134,44 @@ msgid "Related atshift plugins"
 msgstr "Plugin atshift terkait"
 
 #: ../templates/credits.php
-msgid "Add and organize user profile fields in an attractive layout."
-msgstr "Tambahkan dan atur bidang profil pengguna dalam tata letak yang menarik."
-
-#: ../templates/credits.php
-msgid "Customize your WordPress login screen with a stylish design."
-msgstr "Sesuaikan layar masuk WordPress dengan desain yang menarik."
-
-#: ../templates/credits.php
 msgid "Create feeds for your site content. Include values from atshift Fields."
 msgstr "Buat feed untuk konten situs Anda. Sertakan nilai dari atshift Fields."
 
 #: ../templates/credits.php
-msgid "Build organization and membership sites. Manage site members and access to content."
-msgstr "Buat situs organisasi dan keanggotaan. Kelola anggota situs dan akses ke konten."
+msgid "With Feed Builder 1.1.0 or later, use MCP to configure and preview feeds and save new drafts. Publish them in WordPress."
+msgstr "Mulai Feed Builder 1.1.0, Anda dapat mengatur feed melalui MCP, melihat pratinjaunya, dan menyimpannya sebagai draf baru. Terbitkan feed di WordPress."
+
+#: ../templates/credits.php
+msgid "Add and organize user profile fields in an attractive layout."
+msgstr "Tambahkan dan atur bidang profil pengguna dalam tata letak yang menarik."
+
+#: ../templates/credits.php
+msgid "Add user classifications, profile directories, and CSV tools."
+msgstr "Tambahkan klasifikasi pengguna, direktori profil, dan alat CSV."
+
+#: ../templates/credits.php
+msgid "With Pro 1.4.0 or later, use MCP to search and count users by selected fields created in the free version and propose profile changes for administrator approval."
+msgstr "Dengan Pro 1.4.0 atau yang lebih baru, gunakan MCP untuk mencari dan menghitung pengguna berdasarkan bidang terpilih dari versi gratis serta mengusulkan perubahan profil untuk disetujui administrator."
+
+#: ../templates/credits.php
+msgid "Customize the WordPress login screen and enable passkey sign-in."
+msgstr "Sesuaikan layar masuk WordPress dan aktifkan masuk dengan passkey."
+
+#: ../templates/credits.php
+msgid "Add video backgrounds, custom logos, and more layout controls."
+msgstr "Tambahkan latar video, logo khusus, dan lebih banyak pengaturan tata letak."
+
+#: ../templates/credits.php
+msgid "Build a membership site with registration, member accounts, and protected content."
+msgstr "Buat situs keanggotaan dengan pendaftaran, akun anggota, serta konten terlindungi."
+
+#: ../templates/credits.php
+msgid "Add approval workflows and scheduled announcements."
+msgstr "Tambahkan alur persetujuan dan pengumuman terjadwal."
+
+#: ../templates/credits.php
+msgid "Use MCP to check membership status and request changes for human approval."
+msgstr "Gunakan MCP untuk memeriksa status keanggotaan dan mengajukan perubahan yang memerlukan persetujuan petugas."
 
 msgid "Box Group"
 msgstr "Grup Kotak"

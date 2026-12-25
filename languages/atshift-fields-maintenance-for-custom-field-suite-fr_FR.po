@@ -1159,20 +1159,44 @@ msgid "Related atshift plugins"
 msgstr "Extensions atshift associées"
 
 #: ../templates/credits.php
-msgid "Add and organize user profile fields in an attractive layout."
-msgstr "Ajoutez et organisez les champs des profils utilisateurs dans une mise en page soignée."
-
-#: ../templates/credits.php
-msgid "Customize your WordPress login screen with a stylish design."
-msgstr "Personnalisez l'écran de connexion de WordPress avec un design élégant."
-
-#: ../templates/credits.php
 msgid "Create feeds for your site content. Include values from atshift Fields."
 msgstr "Créez des flux pour le contenu de votre site. Intégrez-y les valeurs d'atshift Fields."
 
 #: ../templates/credits.php
-msgid "Build organization and membership sites. Manage site members and access to content."
-msgstr "Créez des sites pour les organisations et les communautés de membres. Gérez les membres du site et l'accès au contenu."
+msgid "With Feed Builder 1.1.0 or later, use MCP to configure and preview feeds and save new drafts. Publish them in WordPress."
+msgstr "À partir de Feed Builder 1.1.0, utilisez MCP pour configurer et prévisualiser les flux, puis les enregistrer comme nouveaux brouillons. Publiez-les dans WordPress."
+
+#: ../templates/credits.php
+msgid "Add and organize user profile fields in an attractive layout."
+msgstr "Ajoutez et organisez les champs des profils utilisateurs dans une mise en page soignée."
+
+#: ../templates/credits.php
+msgid "Add user classifications, profile directories, and CSV tools."
+msgstr "Ajoutez des classifications d’utilisateurs, des annuaires de profils et des outils CSV."
+
+#: ../templates/credits.php
+msgid "With Pro 1.4.0 or later, use MCP to search and count users by selected fields created in the free version and propose profile changes for administrator approval."
+msgstr "À partir de Pro 1.4.0, MCP permet de rechercher et de compter les utilisateurs par champs sélectionnés de la version gratuite, et de proposer des modifications de profil à faire approuver par un administrateur."
+
+#: ../templates/credits.php
+msgid "Customize the WordPress login screen and enable passkey sign-in."
+msgstr "Personnalisez l’écran de connexion WordPress et activez la connexion avec des clés d’accès."
+
+#: ../templates/credits.php
+msgid "Add video backgrounds, custom logos, and more layout controls."
+msgstr "Ajoutez des arrière-plans vidéo, des logos personnalisés et davantage de réglages de mise en page."
+
+#: ../templates/credits.php
+msgid "Build a membership site with registration, member accounts, and protected content."
+msgstr "Créez un site réservé aux membres avec inscription, comptes et contenus protégés."
+
+#: ../templates/credits.php
+msgid "Add approval workflows and scheduled announcements."
+msgstr "Ajoutez des circuits d’approbation et des annonces programmées."
+
+#: ../templates/credits.php
+msgid "Use MCP to check membership status and request changes for human approval."
+msgstr "Utilisez MCP pour vérifier le statut des membres et soumettre des demandes de modification à une personne habilitée."
 
 msgid "Box Group"
 msgstr "Groupe encadré"

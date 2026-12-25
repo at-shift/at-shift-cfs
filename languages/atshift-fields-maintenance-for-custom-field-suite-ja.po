@@ -1133,23 +1133,47 @@ msgstr "アコーディオン (開閉グループ)"
 
 #: ../templates/credits.php
 msgid "Related atshift plugins"
-msgstr "atshift の関連プラグイン"
-
-#: ../templates/credits.php
-msgid "Add and organize user profile fields in an attractive layout."
-msgstr "ユーザープロフィールの項目を追加・整理し美しく整えます。"
-
-#: ../templates/credits.php
-msgid "Customize your WordPress login screen with a stylish design."
-msgstr "WordPress のログイン画面をステキな画面にカスタマイズします。"
+msgstr "関連する atshift プラグイン"
 
 #: ../templates/credits.php
 msgid "Create feeds for your site content. Include values from atshift Fields."
 msgstr "サイトのコンテンツを配信するフィードを作成します。atshift Fields の値を設定できます。"
 
 #: ../templates/credits.php
-msgid "Build organization and membership sites. Manage site members and access to content."
-msgstr "組織や会員サイトの構築。サイトの会員とコンテンツへのアクセスを管理します。"
+msgid "With Feed Builder 1.1.0 or later, use MCP to configure and preview feeds and save new drafts. Publish them in WordPress."
+msgstr "Feed Builder 1.1.0 以降では、MCP からフィードを設定・プレビューし、新しい下書きとして保存できます。公開は WordPress の管理画面で行います。"
+
+#: ../templates/credits.php
+msgid "Add and organize user profile fields in an attractive layout."
+msgstr "ユーザープロフィールの項目を追加・整理し、美しく整えます。"
+
+#: ../templates/credits.php
+msgid "Add user classifications, profile directories, and CSV tools."
+msgstr "ユーザーの分類、プロフィール一覧、CSV の入出力を追加できます。"
+
+#: ../templates/credits.php
+msgid "With Pro 1.4.0 or later, use MCP to search and count users by selected fields created in the free version and propose profile changes for administrator approval."
+msgstr "Pro 1.4.0 以降では、無料版で作成した項目のうち許可したものを使って、MCP からユーザーを検索・集計できます。プロフィールの変更も提案でき、反映には管理者の承認が必要です。"
+
+#: ../templates/credits.php
+msgid "Customize the WordPress login screen and enable passkey sign-in."
+msgstr "WordPress のログイン画面をステキな画面にカスタマイズします。パスキーでのログインにも対応しています。"
+
+#: ../templates/credits.php
+msgid "Add video backgrounds, custom logos, and more layout controls."
+msgstr "動画背景、独自ロゴ、より細かなレイアウト調整が使えます。"
+
+#: ../templates/credits.php
+msgid "Build a membership site with registration, member accounts, and protected content."
+msgstr "会員登録、アカウント管理、会員限定コンテンツを備えた会員サイトを作れます。"
+
+#: ../templates/credits.php
+msgid "Add approval workflows and scheduled announcements."
+msgstr "承認フローとお知らせの予約配信を追加できます。"
+
+#: ../templates/credits.php
+msgid "Use MCP to check membership status and request changes for human approval."
+msgstr "MCP で会員の状況を確認し、担当者の承認が必要な変更を申請できます。"
 
 msgid "Box Group"
 msgstr "ボックスグループ"

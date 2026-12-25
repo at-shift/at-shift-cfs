@@ -93,9 +93,10 @@ For field-specific examples and context-appropriate escaping, see the [field out
 
 ## Related Projects
 
-- [atshift Feed Builder](https://wordpress.org/plugins/atshift-feed-builder/) builds flexible feeds from WordPress content and supported atshift data sources.
-- [atshift User Profile Fields](https://wordpress.org/plugins/atshift-user-profile-fields/) organizes WordPress user profile fields with a similar field-building experience.
-- [atshift Freeform Login](https://wordpress.org/plugins/atshift-freeform-login/) designs the WordPress login screen and provides a matching login form shortcode for site pages.
+- [atshift Feed Builder](https://wordpress.org/plugins/atshift-feed-builder/) includes Fields values in feeds. In 1.1.0 and later, use MCP to configure and preview feeds and save new drafts. Review and publish them in WordPress.
+- [atshift User Profile Fields](https://wordpress.org/plugins/atshift-user-profile-fields/) organizes user profile fields. [User Profile Fields Pro](https://plugins.at-shift.net/en/user-profile-fields/pro/) 1.4.0 and later supports MCP searches and counts using permitted fields, and profile change proposals for administrator approval.
+- [atshift Freeform Login](https://wordpress.org/plugins/atshift-freeform-login/) customizes the login screen and supports passkeys. [Freeform Login Pro](https://plugins.at-shift.net/en/freeform-login/#pricing) adds video backgrounds, custom logos, and more layout controls.
+- [atshift Members](https://wordpress.org/plugins/atshift-members/) manages registration, accounts, and protected content. [Members Pro](https://plugins.at-shift.net/en/members/pro/) supports membership status checks and change requests via MCP, with human approval.
 
 ## AI Field Editing
 
@@ -135,6 +136,11 @@ field types are read-only. There is no unrestricted WordPress or field-definitio
 editor. See the [operation guide](docs/MCP-LOOP-WRITES.md) for limits and workflow.
 
 ## Maintenance Release Notes
+
+### 3.1.1
+
+- Updated the related plugins section on the Field Groups screen with Pro features and MCP support in Feed Builder 1.1.0, User Profile Fields Pro, and Members Pro.
+- Updated all 18 bundled translations.
 
 ### 3.1.0
 
